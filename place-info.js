@@ -12,6 +12,7 @@ window.PLACE_INFO = {
       { zh: "順道逛附近的傳法院通，有不少老店", en: "Browse the old shops on Denboin-dori nearby" }
     ],
     tips: [
+      { zh: "22 日上午的參觀：經雷門及仲見世通", en: "The morning visit on 22 Dec: via Kaminarimon and Nakamise" },
       { zh: "免費入場。早上 9 時前人流少得多", en: "Free. Far quieter before 9am" },
       { zh: "本堂冬季約早上 6 時半開放、下午 5 時關閉；外圍範圍全日開放", en: "Main hall roughly 6:30–17:00 in winter; grounds always open" }
     ]
@@ -36,6 +37,7 @@ window.PLACE_INFO = {
       { zh: "下塔後在 Solamachi 購物、用餐，另設水族館", en: "Shop and eat in Solamachi below; there's also an aquarium" }
     ],
     tips: [
+      { zh: "視野良好才前往（約 16:00）；之後乘都營淺草線，由押上到東銀座", en: "Go only if visibility is good (around 16:00); then take the Toei Asakusa Line from Oshiage to Higashi-ginza" },
       { zh: "網上購票可選擇時段，黃昏時分最多人", en: "Buy timed tickets online; sunset slots are busiest" },
       { zh: "冬季空氣清新，看見富士山的機會最高", en: "Winter air is clearest, the best chance of seeing Fuji" }
     ]
@@ -57,23 +59,28 @@ window.PLACE_INFO = {
     todo: [
       { zh: "沿大道漫步，欣賞名店建築", en: "Walk the avenue and admire the flagship architecture" },
       { zh: "逛 Omotesando Hills 商場", en: "Browse Omotesando Hills" },
-      { zh: "轉入「裏原宿」橫街，有不少小咖啡店和小店", en: "Duck into the Ura-Harajuku backstreets for small cafés and shops" }
+      { zh: "轉入「裏原宿」橫街，有不少小咖啡店和小店", en: "Duck into the Ura-Harajuku backstreets for small cafés and shops" },
+      { zh: "貓街：連接原宿與澀谷的小街，兩旁是個性小店及咖啡店", en: "Cat Street: a small street linking Harajuku and Shibuya, lined with independent shops and cafés" }
     ],
     tips: [
       { zh: "由原宿站步行約 10 分鐘", en: "About 10 minutes on foot from Harajuku Station" }
+    ],
+    season: [
+      { zh: "表參道的櫸樹燈飾（12 月 1–25 日，黃昏至 22:00）在黃昏後才亮起，日間行程未必看到；可另選一晚前往。", en: "The zelkova-avenue lights (1–25 Dec, dusk to 22:00) come on after dusk, so a daytime walk may not catch them; they suit another evening.", link: "omotesandolights" }
     ]
   },
   shibuya: {
     about: { zh: "全球最繁忙的十字路口，一次綠燈便有成千上萬人同時過馬路，四周盡是巨型電視牆和商場。", en: "The world's busiest pedestrian crossing, with thousands crossing on a single green light, surrounded by giant screens and malls." },
     todo: [
       { zh: "親身走一次十字路口", en: "Walk the scramble crossing yourself" },
-      { zh: "登上 Shibuya Sky 天台欣賞夜景", en: "See the night view from the Shibuya Sky rooftop" },
-      { zh: "與忠犬八公銅像合照", en: "Photo with the Hachiko statue" },
-      { zh: "逛 Scramble Square、PARCO 等商場", en: "Shop at Scramble Square, PARCO and others" }
+            { zh: "與忠犬八公銅像合照", en: "Photo with the Hachiko statue" },
+      { zh: "逛中央街；PARCO 時間許可才逛（可選）", en: "Stroll Center Gai; PARCO only if time allows (optional)" }
     ],
     tips: [
       { zh: "晚上燈光最漂亮", en: "Best at night with the lights" },
-      { zh: "Shibuya Sky 宜及早網上預訂，日落時段最熱門", en: "Book Shibuya Sky online early; sunset slots go fast" }
+    ],
+    season: [
+      { zh: "藍洞 SHIBUYA（12 月 11–27 日，17:00–22:00）是由澀谷步行約 10 分鐘的藍色燈飾大道，屬可選的傍晚散步，並非在十字路口便能看到。", en: "Blue Cave SHIBUYA (11–27 Dec, 17:00–22:00) is a blue-lit avenue about 10 minutes' walk from the station: an optional evening walk, not something seen at the crossing.", link: "bluecave" }
     ]
   },
   tsukiji: {
@@ -98,7 +105,11 @@ window.PLACE_INFO = {
       { zh: "伊東屋：大型文具店", en: "Itoya, a huge stationery store" }
     ],
     tips: [
+      { zh: "銀座三越位於銀座四丁目十字路口，近東銀座站，距北福步行數分鐘；時間緊便略過", en: "Ginza Mitsukoshi sits at the main Ginza 4-chome crossing, near Higashi-ginza and a short walk from Kitafuku; skip it if time is tight" },
       { zh: "星期六、日中午至黃昏，中央通封路成為行人專用區", en: "Chuo-dori becomes pedestrian-only on weekend afternoons" }
+    ],
+    season: [
+      { zh: "12 月的百貨公司設有聖誕櫥窗及裝飾，逛街時順道欣賞即可。", en: "The department stores have Christmas windows and decorations in December; enjoy them while shopping." }
     ]
   },
   marunouchi: {
@@ -111,6 +122,9 @@ window.PLACE_INFO = {
     ],
     tips: [
       { zh: "晚上燈飾最漂亮；KITTE 天台免費開放", en: "Best after dark; the KITTE rooftop is free" }
+    ],
+    season: [
+      { zh: "丸之內仲通約 1.2 公里的香檳金色樹燈（11 月 12 日至 2 月 14 日），亮燈至深夜，由 THE BLOSSOM HIBIYA 步行約 10 分鐘。", en: "About 1.2 km of champagne-gold tree lights along Naka-dori (12 Nov–14 Feb), lit late into the night, roughly 10 minutes' walk from THE BLOSSOM HIBIYA." }
     ]
   },
   toyosu: {
@@ -390,8 +404,12 @@ window.PLACE_INFO = {
       { zh: "新宿御苑散步（日間）", en: "Stroll Shinjuku Gyoen garden (daytime)" }
     ],
     tips: [
+      { zh: "26 日約 14:00 經新宿三丁目抵達，至約 19:45；店舖稍後以 Google 地圖清單整理，歌舞伎町霓虹或遊戲機可隨興", en: "On 26 Dec we arrive around 14:00 via Shinjuku-sanchome and stay until about 19:45; shops will be listed later in a Google Maps list, and Kabukicho neon or an arcade can be spontaneous" },
       { zh: "車站範圍很大，與人相約時須說明在哪個出口會合", en: "The station is huge; agree on a specific exit when meeting" },
       { zh: "前往箱根的浪漫特快亦由新宿出發", en: "The Romancecar to Hakone also leaves from here" }
+    ],
+    season: [
+      { zh: "新宿站南口的 Minamilumi 燈飾（11 月 11 日至 2 月 14 日，16:30–24:00）就在車站旁，富士回遊列車抵達時順路。", en: "The Minamilumi lights at the station's south exit (11 Nov–14 Feb, 16:30–24:00) are right beside the station, handy on arriving from the Fuji train.", link: "minamilumi" }
     ]
   },
   omotesandolights: {
@@ -432,6 +450,7 @@ window.PLACE_INFO = {
       { zh: "參觀 teamLab Borderless 前後順道前往", en: "Fit it in before or after teamLab Borderless" }
     ],
     tips: [
+      { zh: "麻布台之丘中央廣場，免費入場，11 月 21 日至 12 月 25 日，約 11:00–21:00", en: "Azabudai Hills central plaza, free entry, 21 Nov–25 Dec, about 11:00–21:00" },
       { zh: "2026 年 11 月 21 日至 12 月 25 日，11:00–21:00", en: "21 Nov to 25 Dec 2026, 11:00–21:00" },
       { zh: "免費入場", en: "Free entry" }
     ]
@@ -442,6 +461,7 @@ window.PLACE_INFO = {
       { zh: "沿河散步欣賞燈飾", en: "Walk along the river under the lights" }
     ],
     tips: [
+      { zh: "12 月初至 1 月 31 日；由惠比壽乘 JR 山手線兩個站", en: "Early December to 31 Jan; two stops from Ebisu on the JR Yamanote Line" },
       { zh: "2026 年 12 月 4 日至 2027 年 1 月 31 日，17:00–22:00", en: "4 Dec 2026 to 31 Jan 2027, 17:00–22:00" },
       { zh: "主要會場為五反田觸水廣場一帶；由惠比壽乘 JR 山手線兩個站到五反田", en: "Centred on Gotanda Fureai Mizube Hiroba; two stops from Ebisu to Gotanda on the JR Yamanote Line" }
     ]
@@ -463,6 +483,7 @@ window.PLACE_INFO = {
       { zh: "逛六本木之丘的商店", en: "Browse the Roppongi Hills shops" }
     ],
     tips: [
+      { zh: "櫸木坂「SNOW & BLUE」燈飾 17:00–22:00，至 12 月 25 日；大屋根廣場的六本木聖誕市集（11:00–21:00）可選", en: "Keyakizaka \"SNOW & BLUE\" lights 17:00–22:00 until 25 Dec; the Roppongi Christmas market in the Ōyane Plaza (11:00–21:00) is optional" },
       { zh: "櫸木坂燈飾 2026 年 11 月 5 日至 12 月 25 日，17:00–22:00；聖誕市集 11 月 21 日至 12 月 25 日，11:00–21:00", en: "Keyakizaka lights 5 Nov to 25 Dec 2026, 17:00–22:00; Christmas market 21 Nov to 25 Dec, 11:00–21:00" },
       { zh: "由麻布台之丘步行或乘的士約 10 分鐘", en: "About 10 minutes from Azabudai Hills on foot or by taxi" }
     ]
@@ -497,6 +518,7 @@ window.PLACE_INFO = {
       { zh: "在車站附近晚餐", en: "Dinner near the station" }
     ],
     tips: [
+      { zh: "部分燈飾至 2 月 28 日；Baccarat 水晶吊燈展至 1 月 11 日", en: "Some lights until 28 Feb; the Baccarat chandelier is on until 11 Jan" },
       { zh: "由代官山步行前往亦很近", en: "Easy walk from Daikanyama" }
     ]
   },
@@ -522,14 +544,31 @@ window.PLACE_INFO = {
     ]
   },
   hibiya: {
-    about: { zh: "東京中城日比谷是酒店附近的商場，冬季戶外有聖誕燈飾，對面是日比谷公園及皇居。", en: "Tokyo Midtown Hibiya is the mall near the hotel, with Christmas lights outside in winter; Hibiya Park and the Imperial Palace are opposite." },
+    about: { zh: "東京中城日比谷是商場，冬季戶外設聖誕燈飾，對面是日比谷公園及皇居。商場與 THE BLOSSOM HIBIYA 是不同地點，步行約 10–15 分鐘（估計）。", en: "Tokyo Midtown Hibiya is a mall with Christmas lights outside in winter, opposite Hibiya Park and the Imperial Palace. It is separate from THE BLOSSOM HIBIYA, roughly a 10–15 minute walk away (estimate)." },
     todo: [
-      { zh: "欣賞聖誕燈飾（約 16:00–23:00）", en: "See the Christmas lights (around 16:00–23:00)" },
-      { zh: "到 6 樓空中花園眺望皇居", en: "Sixth-floor sky garden with views over the Imperial Palace" },
-      { zh: "逛商場、晚餐", en: "Shops and dinner" }
+      { zh: "欣賞復仇者聯盟主題的八米高聖誕樹及四周燈飾街道（燈飾 16:00–23:00，聖誕樹展至 12 月 25 日）", en: "See the Avengers-themed eight-metre tree and the lit-up street around it (lights 16:00–23:00; the tree is up until 25 Dec)" },
+      { zh: "音樂燈光表演在每個整點及半點開始，約 90 秒；20 日希望趕上 21:30 的一場", en: "Music-and-light sequences start on the hour and half-hour and last about 90 seconds; on the 20th we aim for the 21:30 one" },
+      { zh: "6 樓空中花園可眺望皇居（非必到）", en: "The sixth-floor sky garden looks over the Imperial Palace (not a required stop)" }
     ],
     tips: [
-      { zh: "商店約晚上 8 時關門，餐廳營業至 11 時", en: "Shops close around 20:00, restaurants around 23:00" }
+      { zh: "21:30 為目標場次；表演每個整點及半點開始，非預約", en: "21:30 is the target show; sequences start on the hour and half-hour and are not reserved" },
+      { zh: "在廣場約停留 20–30 分鐘，包括拍照及等候表演；表演時間並非預約，視乎晚餐進度", en: "Allow about 20–30 minutes at the plaza for photos and waiting for a sequence; sequences are not reserved and depend on how dinner goes" },
+      { zh: "商場商店及手作市集約 20:00 關門，甜甜圈攤位約 20:30；晚上主要是看燈飾，不是購物", en: "The mall shops and craft market close around 20:00 and the donut stall around 20:30; the evening visit is for the lights, not shopping" }
+    ],
+    season: [
+      { zh: "HIBIYA Magic Time Illumination：11 月 12 日至 2 月 28 日，16:00–23:00；復仇者聯盟主題聖誕樹展至 12 月 25 日。", en: "HIBIYA Magic Time Illumination: 12 Nov–28 Feb, 16:00–23:00; the Avengers-themed tree is up until 25 Dec." }
+    ]
+  },
+  imperialbar: {
+    about: { zh: "帝國酒店內的歷史酒吧，房間保留了法蘭克・洛伊・萊特 1923 年設計的帝國酒店的大谷石及陶土磚元素，適合安坐喝一杯。", en: "The Imperial Hotel's historic bar. The room incorporates original Ōya stone and terracotta from Frank Lloyd Wright's 1923 Imperial Hotel, a good place to sit down for a quiet drink." },
+    todo: [
+      { zh: "燈飾之後輕鬆坐下，喝一杯睡前酒或無酒精飲品（四人同行，可選）", en: "A relaxed seated nightcap or soft drink after the lights (all four together, optional)" }
+    ],
+    tips: [
+      { zh: "20 日約 21:45–22:00 起前往，視乎行程進度", en: "On 20 Dec, head over from about 21:45–22:00, depending on progress" },
+      { zh: "晚上不設預約，需即場候位，視乎座位；若已客滿或感到疲倦，便返回酒店", en: "No evening reservations, so it is walk-in and depends on seats; if it is full or you are tired, go back to the hotel" },
+      { zh: "無酒精飲品每杯由 ¥1,400 起（含稅及服務費）；具體飲品以店內供應為準", en: "Soft drinks start from ¥1,400 including tax and service; the exact drinks depend on what the bar has" },
+      { zh: "營業至午夜，最後點單 23:30", en: "Open until midnight, last orders 23:30" }
     ]
   },
   yoyogi: {
@@ -549,6 +588,7 @@ window.PLACE_INFO = {
       { zh: "陶瓷碗碟及筷子", en: "Ceramic bowls, plates and chopsticks" }
     ],
     tips: [
+      { zh: "24 日以外的主要停留點：約 13:00–15:00，約兩小時，可多逛；店舖約 10:00–17:00 營業", en: "A main stop on 22 Dec: about 13:00–15:00, two hours with room to linger; shops open about 10:00–17:00" },
       { zh: "多數店舖約 10:00–17:00 營業，部分星期日休息", en: "Most shops open about 10:00–17:00; some close on Sundays" },
       { zh: "由淺草寺步行約 15 分鐘", en: "About 15 minutes on foot from Senso-ji" }
     ]
@@ -586,13 +626,36 @@ window.PLACE_INFO = {
       { zh: "觀光巴士班次不多，須預先查看時間", en: "Sightseeing buses are infrequent; check times ahead" }
     ]
   },
-  onda: {
-    about: { zh: "河口湖站附近的人氣薄餅店，適合抵達後先吃午餐。", en: "A popular pizzeria near Kawaguchiko Station, handy for lunch on arrival." },
+  fujisanstation: {
+    about: { zh: "富士急行線的富士山站，位於富士吉田市。23 日乘富士回遊號在此抵達，24 日由此乘車返回新宿。", en: "Fujisan Station on the Fujikyu line, in Fujiyoshida. The Fuji Excursion arrives here on 23 Dec and leaves from here on 24 Dec." },
     todo: [
-      { zh: "即叫即烤的薄餅", en: "Freshly baked pizza" }
+      { zh: "23 日 12:17 抵達（富士回遊 15 號，新宿 10:30 開出）", en: "Arrive at 12:17 on 23 Dec (Fuji Excursion 15, leaving Shinjuku at 10:30)" },
+      { zh: "24 日 16:56 乘富士回遊 44 號返回新宿，18:48 抵達", en: "Leave at 16:56 on 24 Dec on Fuji Excursion 44, reaching Shinjuku at 18:48" }
     ],
     tips: [
-      { zh: "星期三午餐約 11:30–14:30；逢星期四休息，年底營業時間待確認", en: "Wednesday lunch about 11:30–14:30; closed Thursdays, year-end hours to check" }
+      { zh: "24 日的回程車票須在 23 日於新宿取票；富士山站無法取票", en: "Collect the 24 Dec return tickets at Shinjuku on 23 Dec; Fujisan Station cannot issue them" },
+      { zh: "抵達後致電 Bessho Sasa 可安排免費接送（13:00–18:00）", en: "After arriving, call Bessho Sasa to arrange its free pickup (13:00–18:00)" }
+    ]
+  },
+  oishi: {
+    about: { zh: "河口湖北岸的湖畔公園，步道平坦，可遠眺富士山。", en: "A lakeside park on the north shore of Lake Kawaguchi, with an easy flat promenade and a view of Mt Fuji." },
+    todo: [
+      { zh: "沿湖畔步道散步，拍攝富士山", en: "Stroll the lakeside promenade and photograph Mt Fuji" }
+    ],
+    tips: [
+      { zh: "24 日包車行程的最後一站，約 45 分鐘", en: "The last stop of the 24 Dec car tour, about 45 minutes" },
+      { zh: "冬天湖邊風大，請帶備保暖衣物", en: "It is windy by the lake in winter, so bring warm layers" }
+    ]
+  },
+  bia: {
+    about: { zh: "泰日創意料理餐廳，位於乃木坂／西麻布一帶。", en: "A creative Thai-Japanese restaurant in the Nogizaka / Nishi-Azabu area." },
+    todo: [
+      { zh: "品嚐餐廳的創意泰日菜式（套餐內容尚待確認）", en: "Creative Thai-Japanese dishes (the course is still to be confirmed)" }
+    ],
+    tips: [
+      { zh: "26 日 20:30，四人，已訂位", en: "20:30 on 26 Dec for all four; reserved" },
+      { zh: "套餐、價錢、付款方式及取消條款尚待確認", en: "Course, price, payment and cancellation terms are still to be confirmed" },
+      { zh: "由酒店休息後乘的士前往，請預留充足車程時間", en: "Take a taxi from the hotel after resting, leaving comfortable travel time" }
     ]
   },
   honcho: {
@@ -658,18 +721,6 @@ window.PLACE_INFO = {
       { zh: "早上 9 時前以專業買手優先", en: "Professional buyers have priority before 9:00" }
     ]
   },
-  chazen: {
-    about: { zh: "歌舞伎座旁的茶道體驗，約 45 分鐘：品嚐和菓子、觀看茶道示範，再親手打一碗抹茶。提供英語及日語講解。", en: "A 45-minute tea ceremony beside Kabukiza: Japanese sweets, a demonstration, then whisking your own matcha. In English or Japanese." },
-    todo: [
-      { zh: "品嚐和菓子", en: "Eat traditional sweets" },
-      { zh: "觀看茶道示範", en: "Watch the ceremony" },
-      { zh: "親手打抹茶", en: "Whisk your own matcha" }
-    ],
-    tips: [
-      { zh: "須預約時段；需跪坐一段時間，膝蓋不適可詢問是否提供椅子", en: "Book a time slot; there's some kneeling, so ask about chairs if knees are a concern" },
-      { zh: "共用席每位 ¥3,500；包場每位 ¥5,000（兩位起）", en: "Shared seating ¥3,500 pp; private ¥5,000 pp (2+)" }
-    ]
-  },
   artaquarium: {
     about: { zh: "位於銀座三越內的金魚美術館：數千條真金魚配合燈光與藝術裝置，十分漂亮，非常適合拍照。", en: "A goldfish art museum inside Ginza Mitsukoshi: thousands of live goldfish in lit art installations. Beautiful and very photogenic." },
     todo: [
@@ -719,17 +770,6 @@ window.PLACE_INFO = {
   },
 
   // Restaurant cards: short, decision-friendly descriptions for the itinerary.
-  shibuyaSky: {
-    about: { zh: "澀谷 Scramble Square 頂層的露天觀景台，可俯瞰澀谷十字路口及整個東京，天晴時可見富士山。", en: "The open-air rooftop on top of Shibuya Scramble Square, looking down on the Shibuya crossing and across Tokyo, with Mt Fuji on clear days." },
-    todo: [
-      { zh: "黃昏看日落，再看東京夜景", en: "Catch the sunset, then the city lights" },
-      { zh: "從高處看十字路口的人潮", en: "Watch the crossing crowds from above" }
-    ],
-    tips: [
-      { zh: "門票按時段發售，日落時段最快售罄，宜早買", en: "Tickets are sold by time slot; sunset slots sell out first, so buy early" },
-      { zh: "天台風大；手袋等物品須先放儲物櫃", en: "It's windy up top; bags have to go in lockers first" }
-    ]
-  },
   asakusaObservation: {
     about: { zh: "雷門對面由隈研吾設計的遊客中心，8 樓設免費展望台。", en: "The Kengo Kuma-designed tourist centre opposite Kaminarimon, with a free 8th-floor viewing terrace." },
     todo: [
@@ -768,25 +808,15 @@ window.PLACE_INFO = {
       { zh: "My CUPNOODLES Factory 須預約時段", en: "My CUPNOODLES Factory needs a timed booking" }
     ]
   },
-  sassa: {
-    about: { zh: "廣尾的日本料理，以懷石形式的 omakase 為主，只有八個吧枱座位，晚餐於 18:00 全店同時開始。", en: "Japanese cuisine in Hiroo: a kaiseki-style omakase at an eight-seat counter, with everyone starting dinner together at 18:00." },
+  sushiyu: {
+    about: { zh: "銀座一丁目的壽司店，位於 VORT 銀座 briller 8 樓。", en: "A sushi restaurant in Ginza 1-chome, on the 8th floor of VORT Ginza briller." },
     todo: [
-      { zh: "品嚐按季節編排的多道菜 omakase", en: "A seasonal multi-course omakase" }
+      { zh: "品嚐壽司（套餐內容及價錢尚未有資料）", en: "Sushi (the course and price are not yet known)" }
     ],
     tips: [
-      { zh: "21 日 Ben 與 Christine 的晚餐目標；尚未訂位", en: "The target dinner for Ben and Christine on 21 Dec; not booked yet" },
-      { zh: "每位 ¥35,200（含稅）+ 10% 服務費；逢星期日及不定期休息", en: "¥35,200 pp incl. tax + 10% service; closed Sundays and some irregular days" },
-      { zh: "請準時於 18:00 前到達；地址：廣尾 5-13-6 ARISTO 廣尾 1 樓", en: "Arrive before 18:00; address: ARISTO Hiroo 1F, 5-13-6 Hiroo" }
-    ]
-  },
-  ugai: {
-    about: { zh: "銀座 1 丁目的傳統日本懷石料理，只有七個吧枱座位，按季節編排多道菜。", en: "Traditional Japanese kaiseki in Ginza 1-chome: a seven-seat counter serving a seasonal multi-course meal." },
-    todo: [
-      { zh: "在吧枱前品嚐按季節編排的懷石套餐", en: "A seasonal kaiseki course served at the counter" }
-    ],
-    tips: [
-      { zh: "26 日四人晚餐；尚未訂位，套餐價錢待確認", en: "Four-person dinner on 26 Dec; not booked yet, course price TBC" },
-      { zh: "地址：銀座 1-4-6 地庫 1 樓", en: "Address: B1F, 1-4-6 Ginza" }
+      { zh: "21 日 17:30，Ben 與 Christine 兩位，已訂位", en: "17:30 on 21 Dec for Ben and Christine, two people; booked" },
+      { zh: "餐廳資料列明每節約兩小時，預計用餐至約 19:30", en: "The restaurant's listing describes two-hour sittings, so expect to finish around 19:30" },
+      { zh: "地址：銀座 1-14-6 VORT 銀座 briller 8 樓；座位安排、付款方式及取消條款待確認", en: "Address: VORT Ginza briller 8F, 1-14-6 Ginza. Seating, payment and cancellation terms are still to be confirmed" }
     ]
   },
   kitafuku: {
@@ -807,6 +837,7 @@ window.PLACE_INFO = {
       { zh: "配搭清酒或葡萄酒", en: "Pair the tasting course with sake or wine" }
     ],
     tips: [
+      { zh: "三人或以上的訂位用餐時限為 2.5 小時", en: "Parties of three or more have a 2.5-hour seating limit" },
       { zh: "已訂 20 日 18:30 四人，Q 套餐每位 ¥22,500，已預付", en: "Booked for four at 18:30 on 20 Dec; Q course ¥22,500 pp, prepaid" },
       { zh: "地址：銀座 7-7-7 777 大廈 6 樓", en: "Address: 777 Bldg 6F, 7-7-7 Ginza" }
     ]

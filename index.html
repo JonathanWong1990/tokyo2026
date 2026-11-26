@@ -147,6 +147,8 @@ h1 { font-family: var(--f-display); font-weight: 300; font-size: var(--s-xl); le
 .flag.tbd .k { color: var(--ochre); }
 .flag.note { background: var(--bronze-soft); }
 .flag.note .k { color: var(--bronze); }
+.flag.alert { background: var(--ochre-soft); border: 1.5px solid var(--ochre); font-weight: 600; }
+.flag.alert .k { color: var(--ochre); }
 .chev { width: 18px; height: 18px; stroke: var(--muted); fill: none; stroke-width: 1.8; flex: none; }
 
 /* Link rows (a place, a restaurant, a hotel) */
@@ -418,9 +420,9 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   </div>
 </div>
 
-<script src="trip-data.js?v=34"></script>
-<script src="place-info.js?v=34"></script>
-<script src="place-img.js?v=34"></script>
+<script src="trip-data.js?v=41"></script>
+<script src="place-info.js?v=41"></script>
+<script src="place-img.js?v=41"></script>
 <script>
 (function () {
   var T = window.TRIP, INFO = window.PLACE_INFO || {}, IMG = window.PLACE_IMG || {};
@@ -532,7 +534,11 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
     var p = T.places[it.place];
     var t = it.time ? '<span class="t">' + bi(it.time) + '</span>' : '';
     var inner = '<span class="w">' + t + '<b>' + (p ? bi(p) : bi(it.name)) + '</b>' + badge(it.status) + (it.optional ? OPT : '') + (it.sub ? '<small>' + bi(it.sub) + '</small>' : '') + '</span>';
-    if (!p) return '<div class="lrow slim">' + inner + '</div>';
+    if (!p) {
+      var tid = it.thumb, tim = tid && IMG[tid];
+      var th = tim ? '<img class="th" src="' + esc(small(tim)) + '" alt="" loading="lazy">' : '<span class="th ph" aria-hidden="true">' + svg(it.icon || 'map') + '</span>';
+      return '<div class="lrow">' + th + inner + '<span></span></div>';
+    }
     return '<a class="lrow" href="#/place/' + esc(it.place) + '">' + thumb(it.place) + inner + svg('chev', 'chev') + '</a>';
   }
   function foodRow(r) {
@@ -561,9 +567,9 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
             return (k && !split ? '<div class="fork-or"><span class="zh">或</span><span class="en">or</span></div>' : '') +
               '<div class="fork-opt"><div class="fork-lbl">' + (split ? '' : '<span class="fork-n">' + (k + 1) + '</span>') + bi(o.label) + '</div>' + renderItems(o.items) + '</div>';
           }).join('') + '</div>';
-      } else if (it.type === 'tbd' || it.type === 'note') {
+      } else if (it.type === 'tbd' || it.type === 'note' || it.type === 'alert') {
         flush();
-        var k = it.type === 'tbd' ? '<span class="zh">未決定</span><span class="en">Undecided</span>' : '<span class="zh">留意</span><span class="en">Note</span>';
+        var k = it.type === 'tbd' ? '<span class="zh">未決定</span><span class="en">Undecided</span>' : it.type === 'alert' ? '<span class="zh">重要</span><span class="en">Important</span>' : '<span class="zh">留意</span><span class="en">Note</span>';
         out += '<div class="flag ' + it.type + '"><span class="k">' + k + '</span><span>' + bi(it.text) + '</span></div>';
       } else {
         buf.push(placeRow(it));
@@ -720,18 +726,16 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   screens.day = function (date) {
     var i = dayIndex(date), c = T.calendar[i];
     if (!c) return screens.notfound();
-    var im = dayImage(c);
-    var h = (im ? '<div class="hero"><img src="' + esc(im.src) + '" alt=""></div>' + credit(im) : '') +
-      '<div class="title-block"><div class="ja">' + bi(dateLabel(c)) + '</div><h1>' + bi(c.title) + '</h1>' +
+    var h = '<div class="title-block"><div class="ja">' + bi(dateLabel(c)) + '</div><h1>' + bi(c.title) + '</h1>' +
       '<div class="facts-row">' + whoTag(c) + '</div></div>';
     if (c.notes && c.notes.length) h += '<div class="sec stack">' + c.notes.map(function (n) { return '<div class="flag note"><span class="k"><span class="zh">留意</span><span class="en">Note</span></span><span>' + bi(n) + '</span></div>'; }).join('') + '</div>';
     if (c.items && c.items.length) h += '<div class="sec">' + renderItems(c.items) + '</div>';
-    if (c.xmas && c.xmas.length) h += '<div class="sec"><h2 class="sec-title"><span class="zh">聖誕燈飾及市集</span><span class="en">Christmas lights &amp; markets</span></h2>' + renderItems(c.xmas) + '</div>';
     var x = c.plan ? ideaByCode[c.plan] : null;
     if (x) {
       var eats = foodRows.filter(function (f) { return f.plan === x.code; });
       if (eats.length) h += '<div class="sec"><h2 class="sec-title"><span class="zh">附近美食</span><span class="en">Food nearby</span></h2><div class="card rows">' + eats.map(function (f) { return foodRow(f.r); }).join('') + '</div></div>';
     }
+    if (c.maps) h += '<div class="sec"><a class="btn" target="_blank" rel="noopener" href="' + esc(c.maps.url) + '">' + svg('map') + '<span>' + bi(c.maps.label) + '</span></a></div>';
     var prev = T.calendar[i - 1], next = T.calendar[i + 1];
     h += '<div class="sec daynav">' +
       (prev ? '<a class="btn" data-replace href="#/day/' + prev.date + '">' + svg('back') + '<span>' + md(parse(prev.date)) + ' · <span class="zh">前一日</span><span class="en">Previous</span></span></a>' : '<span></span>') +
@@ -823,6 +827,13 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
     if (info && info.todo && info.todo.length) {
       h += '<div class="sec"><h2 class="sec-title">' + (food ? '<span class="zh">招牌／值得點甚麼</span><span class="en">Signature / what to try</span>' : '<span class="zh">可以做甚麼</span><span class="en">What to do</span>') + '</h2><ul class="card blist">' +
         info.todo.map(function (t) { return '<li><span>' + bi(t) + '</span></li>'; }).join('') + '</ul></div>';
+    }
+    if (info && info.season && info.season.length) {
+      h += '<div class="sec"><h2 class="sec-title"><span class="zh">季節燈飾及活動</span><span class="en">Seasonal lights &amp; events</span></h2><ul class="card blist">' +
+        info.season.map(function (t) {
+          var lp = t.link && T.places[t.link];
+          return '<li><span>' + bi(t) + (lp ? ' <a href="#/place/' + esc(t.link) + '"><b>' + bi(lp) + '</b></a>' : '') + '</span></li>';
+        }).join('') + '</ul></div>';
     }
     if (info && info.tips && info.tips.length) {
       h += '<div class="sec"><h2 class="sec-title"><span class="zh">小貼士</span><span class="en">Tips</span></h2><ul class="card blist tips">' +
