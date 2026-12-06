@@ -5,6 +5,7 @@ window.PLACE_IMG = {
   skytree: {"src": "img/skytree.jpg", "by": "Basile Morin", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon,_Sumida-ku,_Tokyo,_Japan.jpg"},
   meiji: {"src": "img/meiji.jpg", "by": "Asanagi", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Meiji_Shrine_Minami-tamagaki-torii_2023-01-26.jpg"},
   omotesando: {"src": "img/omotesando.jpg", "by": "gog.creator", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Omotesando_Avenue_at_sunset_from_pedestrian_bridge,_Jingumae,_Shibuya,_Tokyo.jpg"},
+  shibuyaSky: {"src": "img/shibuyasky.jpg", "by": "Kakidai", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Shibuya_Scramble_Square_-_SHIBUYA_SKY_10.jpg"},
   shibuya: {"src": "img/shibuya.jpg", "by": "Syced", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Shibuya_scramble_crossing_during_Halloween_2023,_actually_less_crowded_than_usual,_high_police_presence_2.jpg"},
   tsukiji: {"src": "img/tsukiji.jpg", "by": "Aw1805", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Tsukiji_Outer_Market_2.jpg"},
   sushiyu: {"src": "img/ginza.jpg", "by": "Supanut Arunoprayote", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Ginza_Wako_20241021.jpg", "note": {"zh": "相片為銀座一帶，並非餐廳本身", "en": "Photo shows the Ginza area, not the restaurant"}},

@@ -647,15 +647,28 @@ window.PLACE_INFO = {
       { zh: "冬天湖邊風大，請帶備保暖衣物", en: "It is windy by the lake in winter, so bring warm layers" }
     ]
   },
+  shibuyaSky: {
+    about: { zh: "澀谷 Scramble Square 頂層的露天觀景台，高約 229 米，可俯瞰澀谷十字路口及整個東京。", en: "An open-air rooftop deck on top of Shibuya Scramble Square, about 229m up, looking down on the Scramble Crossing and across Tokyo." },
+    todo: [
+      { zh: "在頂層露天觀景台看東京全景", en: "Take in the Tokyo panorama from the open-air rooftop" },
+      { zh: "在轉角位置俯瞰澀谷十字路口", en: "Look straight down on the Scramble Crossing from the corner" }
+    ],
+    tips: [
+      { zh: "入口在 Scramble Square 14 樓，請提早到達", en: "The entrance is on 14F of Scramble Square; arrive early" },
+      { zh: "門票按時段發售，21 日的門票於兩星期前開售", en: "Tickets are sold by time slot; 21 Dec tickets go on sale two weeks before" },
+      { zh: "天氣惡劣時露天觀景台可能關閉；日落約 16:30", en: "The rooftop may close in bad weather; sunset is around 16:30" }
+    ]
+  },
   bia: {
     about: { zh: "泰日創意料理餐廳，位於乃木坂／西麻布一帶。", en: "A creative Thai-Japanese restaurant in the Nogizaka / Nishi-Azabu area." },
     todo: [
-      { zh: "品嚐餐廳的創意泰日菜式（套餐內容尚待確認）", en: "Creative Thai-Japanese dishes (the course is still to be confirmed)" }
+      { zh: "主廚品嚐套餐，在包廂用餐", en: "The chef's tasting course, in a private room" }
     ],
     tips: [
       { zh: "26 日 20:30，四人，已訂位", en: "20:30 on 26 Dec for all four; reserved" },
-      { zh: "套餐、價錢、付款方式及取消條款尚待確認", en: "Course, price, payment and cancellation terms are still to be confirmed" },
-      { zh: "由酒店休息後乘的士前往，請預留充足車程時間", en: "Take a taxi from the hotel after resting, leaving comfortable travel time" }
+      { zh: "地址：六本木 7-3-21 北山大樓 2 樓（乃木坂站附近）", en: "Address: Kitayama Building 2F, 7-3-21 Roppongi (near Nogizaka Station)" },
+      { zh: "價錢、付款方式及取消條款尚待確認", en: "Price, payment and cancellation terms are still to be confirmed" },
+      { zh: "約 19:45 由新宿乘的士或鐵路前往", en: "Leave Shinjuku around 19:45 by taxi or train" }
     ]
   },
   honcho: {
@@ -859,7 +872,8 @@ window.PLACE_INFO = {
       { zh: "餐後步行到日比谷／丸之內看燈飾", en: "Walk toward Hibiya or Marunouchi lights afterwards" }
     ],
     tips: [
-      { zh: "聖誕套餐約 ¥28,600／位（未計服務費）；25 日四人仍未訂位", en: "Christmas course is about ¥28,600 per person before service; four seats on 25 Dec are not booked" }
+      { zh: "25 日 19:30，四人，已訂位；聖誕套餐每位 ¥28,600（未計服務費）", en: "19:30 on 25 Dec for all four; booked. Christmas menu ¥28,600 per person before service" },
+      { zh: "地址：霞關 3-2-6 東京俱樂部大樓 2 樓", en: "Address: Tokyo Club Building 2F, 3-2-6 Kasumigaseki" }
     ]
   },
   sezanne: {
