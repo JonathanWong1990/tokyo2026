@@ -18,8 +18,8 @@
 //   leg dur:    "80 min", "~40m", "~45–60m" (~ = approx, shown as 約), "2.5h"
 
 window.TRIP = {
-  version: 42,
-  updated: "2026-12-06",
+  version: 43,
+  updated: "2026-12-07",
   status: { zh: "計劃中 · 東京酒店及富士住宿已訂", en: "Still planning · Tokyo hotel and Fuji stay booked" },
   base: "blossom",
   start: "2026-12-20",
@@ -51,12 +51,18 @@ window.TRIP = {
     meiji:     { zh: "明治神宮", en: "Meiji Jingu", ja: "明治神宮", q: "Meiji Jingu" },
     omotesando:{ zh: "表參道", en: "Omotesando", ja: "表参道駅", q: "Omotesando" },
     shibuya:   { zh: "澀谷", en: "Shibuya", ja: "渋谷駅", q: "Shibuya Scramble Crossing" },
+    morethan:  { zh: "MORETHAN BAKERY", en: "MORETHAN BAKERY", ja: "MORETHAN BAKERY（ホテル ザ ノット 東京新宿）", q: "MORETHAN BAKERY Hotel The Knot Shinjuku", url: "https://mothers-place.com/shop/morethan_bakery/" },
+    seeen:     { zh: "seeen 原宿", en: "seeen Harajuku", ja: "seeen 原宿", addr: "東京都渋谷区神宮前6-1-7", q: "seeen Harajuku 神宮前6-1-7", url: "https://seeen.jp/harajuku/about" },
+    timburton: { zh: "Tim Burton's Labyrinth（CREVIA BASE Tokyo）", en: "Tim Burton's Labyrinth (CREVIA BASE Tokyo)", ja: "CREVIA BASE Tokyo（豊洲）", q: "CREVIA BASE Tokyo Toyosu", url: "https://feverup.com/m/739562/en" },
     shibuyaSky:{ zh: "SHIBUYA SKY", en: "SHIBUYA SKY observation deck", ja: "渋谷スクランブルスクエア SHIBUYA SKY（14階入口）", addr: "東京都渋谷区渋谷2-24-12", q: "SHIBUYA SKY", url: "https://www.shibuya-scramble-square.com/sky/" },
     // C · Central
     tsukiji:   { zh: "築地場外市場", en: "Tsukiji Outer Market", ja: "築地場外市場", q: "Tsukiji Outer Market" },
     kappabashi:{ zh: "合羽橋道具街", en: "Kappabashi Kitchenware Town", ja: "かっぱ橋道具街", q: "Kappabashi Kitchenware Town", url: "https://www.kappabashi.or.jp/" },
     asakusaUnderground:{ zh: "淺草地下街", en: "Asakusa Underground Street", ja: "浅草地下街", q: "Asakusa Underground Shopping Street" },
     asakusaObservation:{ zh: "淺草文化觀光中心展望台", en: "Asakusa Culture Tourist Information Center observation deck", ja: "浅草文化観光センター 展望テラス", q: "Asakusa Culture Tourist Information Center observation deck", url: "https://www.city.taito.lg.jp/bunka_kanko/kankoinfo/info/oyakudachi/kankocenter/a-tic-gaiyo.html" },
+    hamarikyuTl:{ zh: "teamLab 濱離宮恩賜庭園", en: "teamLab Hama-rikyu Gardens", ja: "浜離宮恩賜庭園 大手門口", q: "Hamarikyu Gardens Otemon Gate", url: "https://www.teamlab.art/e/hamarikyu/" },
+    sawamura:  { zh: "Bakery & Restaurant Sawamura（NEWoMan 新宿 2 樓）", en: "Bakery & Restaurant Sawamura (NEWoMan Shinjuku 2F)", ja: "ベーカリー＆レストラン 沢村 NEWoMan新宿 2F", q: "Bakery & Restaurant Sawamura NEWoMan Shinjuku", url: "https://b-sawamura.com/shop/shinjuku/" },
+    berrick:   { zh: "元町公園・山手西洋館（貝里克廳）", en: "Motomachi Park · Yamate Western houses (Berrick Hall)", ja: "ベーリック・ホール（元町公園）", q: "Berrick Hall Yokohama" },
     ginza:     { zh: "銀座", en: "Ginza", ja: "銀座四丁目交差点", q: "Ginza 4-chome" },
     nihombashi:{ zh: "日本橋三越本店", en: "Nihombashi Mitsukoshi main store", ja: "日本橋三越本店", q: "Nihombashi Mitsukoshi Main Store", url: "https://www.mistore.jp/store/nihombashi.html" },
     takashimaya:{ zh: "日本橋高島屋", en: "Nihombashi Takashimaya", ja: "日本橋高島屋", q: "Nihombashi Takashimaya S.C.", url: "https://www.takashimaya.co.jp/nihombashi/" },
@@ -189,9 +195,11 @@ window.TRIP = {
     { date: "2026-12-21", who: "all", title: { zh: "明治神宮、原宿、表參道及澀谷", en: "Meiji Jingu, Harajuku, Omotesando and Shibuya" },
       maps: { label: { zh: "Google 地圖清單：表參道及青山（私人清單，須以 John 的 Google 帳戶開啟）", en: "Google Maps list: Omotesando & Aoyama (private list; opens only with John's Google account)" }, url: "https://www.google.com/maps/@35.6649173,139.7080342,17z/data=!4m7!1m3!11m2!2sHUX6ZI4ShGIlWLRBQP-N3w!3e3!11m2!2sHUX6ZI4ShGIlWLRBQP-N3w!3e3?entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D" },
       items: [
+        { time: { zh: "08:00 起", en: "From 08:00" }, place: "morethan", sub: { zh: "西新宿早餐；如前往，明治神宮順延開始", en: "Breakfast in Nishi-Shinjuku; if we go, Meiji Jingu starts later" }, optional: true },
         { time: { zh: "09:00–10:15", en: "09:00–10:15" }, place: "meiji", sub: { zh: "約一小時多，連往返參道", en: "A little over an hour, including the approach" } },
         { time: { zh: "10:15–11:00", en: "10:15–11:00" }, name: { zh: "竹下通", en: "Takeshita Street" }, sub: { zh: "快速走過", en: "A quick walk-through" }, thumb: "omotesando" },
         { time: { zh: "11:00–14:00", en: "11:00–14:00" }, place: "omotesando", sub: { zh: "表參道之丘一帶逛街及午餐；可到 CHAVATY（茶及司康）或 Higuma Doughnuts（咖啡及冬甩）小休", en: "Browsing and lunch around Omotesando Hills; a break at CHAVATY (tea and scones) or Higuma Doughnuts (coffee and doughnuts)" } },
+        { time: { zh: "時間許可", en: "If time allows" }, place: "seeen", sub: { zh: "往貓街前看建築；內部開放視乎展覽", en: "Architecture stop before Cat Street; going inside depends on the exhibition" }, optional: true },
         { time: { zh: "約 14:00", en: "About 14:00" }, name: { zh: "貓街至 Kith（宮下公園北）", en: "Cat Street to Kith (Miyashita Park North)" }, sub: { zh: "14:00 前結束購物，沿貓街往澀谷", en: "Finish browsing by 14:00 and walk down Cat Street towards Shibuya" }, thumb: "shibuya", icon: "map" },
         { time: { zh: "時間許可", en: "If time allows" }, name: { zh: "TOWER VINYL SHIBUYA", en: "TOWER VINYL SHIBUYA" }, sub: { zh: "Ben 看黑膠唱片", en: "Vinyl for Ben" }, thumb: "shibuya", optional: true },
         { time: { zh: "約 14:40", en: "About 14:40" }, name: { zh: "到達澀谷 Scramble Square", en: "Arrive at Shibuya Scramble Square" }, sub: { zh: "SHIBUYA SKY 入口在 14 樓", en: "The SHIBUYA SKY entrance is on 14F" }, thumb: "shibuyaSky" },
@@ -204,8 +212,9 @@ window.TRIP = {
           ] },
           { label: { zh: "John 與 Vanjai", en: "John and Vanjai" }, items: [
             { time: { zh: "約 16:15", en: "About 16:15" }, name: { zh: "Puppet Sunsun（澀谷 Hikarie ShinQs 2 樓）", en: "Puppet Sunsun (Shibuya Hikarie ShinQs 2F)" }, sub: { zh: "當日入場安排待確認", en: "Entry arrangements for the day still to be checked" }, thumb: "shibuya" },
-            { time: { zh: "晚餐", en: "Dinner" }, name: { zh: "澀谷就近晚餐", en: "Dinner nearby in Shibuya" }, thumb: "shibuya", icon: "food" },
-            { time: { zh: "晚上", en: "Evening" }, place: "namcotokyo", sub: { zh: "夾公仔機及夜景", en: "Crane games and night lights" }, optional: true }
+            { time: { zh: "約 17:30", en: "About 17:30" }, name: { zh: "由澀谷前往豐洲", en: "Shibuya to Toyosu" }, sub: { zh: "目標 18:45 前到達", en: "Aim to arrive by 18:45" }, thumb: "timburton" },
+            { time: { zh: "19:00", en: "19:00" }, place: "timburton", sub: { zh: "兩位；19:00 入場", en: "Two people; 19:00 entry" }, status: "tobook" },
+            { time: { zh: "晚餐", en: "Dinner" }, name: { zh: "豐洲一帶晚餐", en: "Dinner around Toyosu" }, sub: { zh: "在展覽前後安排", en: "Before or after the exhibition" }, thumb: "timburton", icon: "food" }
           ] }
         ] }
       ] },
@@ -218,13 +227,16 @@ window.TRIP = {
         { time: { zh: "約 13:00–15:00", en: "About 13:00–15:00" }, place: "kappabashi", sub: { zh: "約兩小時，可多逛", en: "About two hours, with room to linger" } },
         { time: { zh: "約 16:00", en: "About 16:00" }, place: "skytree", sub: { zh: "視野良好才前往", en: "Only if visibility is good" } },
         { time: { zh: "傍晚", en: "Early evening" }, name: { zh: "乘都營淺草線往銀座", en: "Toei Asakusa Line to Ginza" }, sub: { zh: "押上 → 東銀座；目標約 18:00 抵達銀座", en: "Oshiage → Higashi-ginza; aiming to reach Ginza around 18:00" }, thumb: "ginza" },
-        { time: { zh: "約 18:00", en: "About 18:00" }, place: "ginza", sub: { zh: "銀座三越為唯一可選的購物站；時間緊便略過", en: "Ginza Mitsukoshi is the one optional shopping stop; skip it if time is tight" }, optional: true },
+        { time: { zh: "約 18:00", en: "About 18:00" }, place: "ginza", sub: { zh: "銀座三越為可選購物站；如前往濱離宮，縮短或略過", en: "Ginza Mitsukoshi is the optional shopping stop; shorten or skip it for Hama-rikyu" }, optional: true },
+        { time: { zh: "18:30–19:40", en: "18:30–19:40" }, place: "hamarikyuTl", sub: { zh: "大手門入口；18:30 到達，19:40 前離開往晚餐", en: "Otemon Gate; arrive 18:30 and leave by 19:40 for dinner" }, status: "tobook", optional: true },
         { time: { zh: "20:30", en: "20:30" }, place: "kitafuku", sub: { zh: "四人", en: "Four people" }, status: "booked" },
-        { type: "note", text: { zh: "視野欠佳的話，在合羽橋多留一會，直接前往銀座。", en: "If visibility is poor, stay longer in Kappabashi and head straight to Ginza." } }
+        { type: "note", text: { zh: "視野欠佳的話，在合羽橋多留一會，直接前往銀座。", en: "If visibility is poor, stay longer in Kappabashi and head straight to Ginza." } },
+        { type: "note", text: { zh: "Google 地圖上另有兩個可選地點，不在時間表內：合羽橋的元祖食品サンプル屋（食物模型），以及淺草橋的貴和製作所本店（手工藝材料批發區）。", en: "Two optional Google Maps pins, outside the timed plan: Ganso Shokuhin Sample-ya in Kappabashi (food models), and Kiwa Seisakujo's main store in Asakusabashi (the wholesale craft-supply district)." } }
       ] },
     { date: "2026-12-23", who: "all", stay: "besshosasa", title: { zh: "前往富士吉田，入住溫泉旅館", en: "To Fujiyoshida for a night at the ryokan" },
       items: [
         { type: "alert", text: { zh: "24 日回程的車票須在離開東京前於新宿取票。Klook 表示無法在富士山站取票；取票方式請查閱電子憑證。", en: "Collect the 24 Dec return tickets at Shinjuku before leaving Tokyo. Klook says they cannot be collected at Fujisan Station; check the voucher for the exact procedure." } },
+        { time: { zh: "08:45–09:30", en: "08:45–09:30" }, place: "sawamura", sub: { zh: "早餐；09:30 最後點餐，排隊便外帶", en: "Breakfast; last orders 09:30, take away if there's a queue" } },
         { time: { zh: "10:30 前", en: "Before 10:30" }, name: { zh: "在新宿取 24 日回程車票", en: "Collect the 24 Dec return tickets at Shinjuku" }, sub: { zh: "上車前先取票", en: "Before boarding" }, thumb: "shinjuku" },
         { time: { zh: "10:30–12:17", en: "10:30–12:17" }, name: { zh: "富士回遊 15 號：新宿 → 富士山站", en: "Fuji Excursion 15: Shinjuku → Fujisan Station" }, sub: { zh: "車票已出票；10 號月台", en: "Tickets issued; platform 10" }, status: "booked", thumb: "fujisanstation" },
         { time: { zh: "12:17", en: "12:17" }, place: "fujisanstation", sub: { zh: "抵達", en: "Arrive" } },
@@ -274,6 +286,7 @@ window.TRIP = {
             { time: { zh: "10:30–12:30", en: "10:30–12:30" }, place: "ramenmuseum", sub: { zh: "拉麵午餐", en: "Ramen lunch" } },
             { time: { zh: "下午", en: "Afternoon" }, place: "cupnoodles", sub: { zh: "可親手設計杯麵", en: "Design your own cup" }, optional: true },
             { time: { zh: "下午", en: "Afternoon" }, place: "chinatown", sub: { zh: "散步及小食", en: "A stroll and snacks" } },
+            { time: { zh: "下午", en: "Afternoon" }, place: "berrick", sub: { zh: "元町公園一帶的西洋館", en: "Western-style houses around Motomachi Park" } },
             { time: { zh: "下午較後", en: "Late afternoon" }, place: "yamashita", sub: { zh: "海濱公園", en: "Waterfront park" }, optional: true },
             { type: "leg", from: { zh: "橫濱", en: "Yokohama" }, to: { zh: "銀座", en: "Ginza" }, via: { zh: "乘鐵路返回東京", en: "Train back to Tokyo" }, dur: "~45–60m" }
           ] }

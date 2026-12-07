@@ -647,6 +647,43 @@ window.PLACE_INFO = {
       { zh: "冬天湖邊風大，請帶備保暖衣物", en: "It is windy by the lake in winter, so bring warm layers" }
     ]
   },
+  morethan: {
+    about: { zh: "西新宿 Hotel The Knot 地面層的麵包店，早上 8 時開門。", en: "A bakery on the ground floor of Hotel The Knot in Nishi-Shinjuku, open from 8am." },
+    todo: [ { zh: "出發往明治神宮前吃早餐", en: "Breakfast before heading to Meiji Jingu" } ],
+    tips: [ { zh: "由日比谷需要繞道前往；如去，明治神宮順延開始", en: "A detour from Hibiya; if we go, Meiji Jingu starts later" } ]
+  },
+  seeen: {
+    about: { zh: "原宿神宮前的新建築，外牆設計獨特，內部用作展覽空間。", en: "A new building in Jingumae, Harajuku, with a distinctive facade; inside is an exhibition space." },
+    todo: [ { zh: "在街上欣賞建築外觀", en: "See the building from the street" } ],
+    tips: [ { zh: "地址：神宮前 6-1-7", en: "Address: 6-1-7 Jingumae" }, { zh: "能否入內視乎當時的展覽", en: "Whether you can go inside depends on the exhibition" } ]
+  },
+  timburton: {
+    about: { zh: "豐洲 CREVIA BASE Tokyo 的沉浸式展覽，走進 Tim Burton 電影的奇幻世界。", en: "An immersive exhibition at CREVIA BASE Tokyo in Toyosu, walking through the worlds of Tim Burton's films." },
+    todo: [ { zh: "John 與 Vanjai 參觀展覽", en: "John and Vanjai visit the exhibition" } ],
+    tips: [
+      { zh: "21 日 19:00 入場，兩位，未訂票；查看時兩張普通門票共 ¥8,800", en: "19:00 entry on 21 Dec for two; not booked. Two general tickets came to ¥8,800 when checked" },
+      { zh: "約 17:30 由澀谷出發，18:45 前到達", en: "Leave Shibuya around 17:30 to arrive by 18:45" }
+    ]
+  },
+  hamarikyuTl: {
+    about: { zh: "teamLab 在濱離宮恩賜庭園的夜間戶外展覽，把江戶時代的庭園化為光影作品。", en: "teamLab's night-time outdoor exhibition in Hama-rikyu Gardens, turning the Edo-period garden into light artworks." },
+    todo: [ { zh: "晚餐前在庭園散步看光影作品", en: "A walk through the lit garden before dinner" } ],
+    tips: [
+      { zh: "由大手門入場；門票按半小時時段發售，時段是加入排隊的時間", en: "Enter at Otemon Gate; tickets are sold in half-hour slots, which tell you when to join the entry queue" },
+      { zh: "22 日目標 18:30 到達，19:40 前離開往銀座晚餐；未訂票", en: "On 22 Dec, aim to arrive 18:30 and leave by 19:40 for dinner in Ginza; not booked" },
+      { zh: "開放至 21:15", en: "Open until 21:15" }
+    ]
+  },
+  sawamura: {
+    about: { zh: "新宿 NEWoMan 2 樓的麵包店兼餐廳，位於新南口外。", en: "A bakery and restaurant on NEWoMan 2F, just outside Shinjuku's New South Gate." },
+    todo: [ { zh: "乘富士回遊前吃早餐", en: "Breakfast before the Fuji Excursion" } ],
+    tips: [ { zh: "09:30 最後點餐；排隊的話便買外帶", en: "Last orders 09:30; take away if there's a queue" }, { zh: "預留時間在上車前取 24 日回程車票", en: "Leave time to collect the 24 Dec return tickets before boarding" } ]
+  },
+  berrick: {
+    about: { zh: "橫濱山手的元町公園一帶保留多座西洋館，貝里克廳是其中最大的一座，附近還有艾利斯曼邸及山手 234 番館。", en: "Motomachi Park in Yokohama's Yamate area is surrounded by Western-style houses; Berrick Hall is the largest, with the Ehrismann Residence and Yamate 234 nearby." },
+    todo: [ { zh: "參觀貝里克廳及附近西洋館", en: "Visit Berrick Hall and the houses nearby" } ],
+    tips: [ { zh: "屬 26 日橫濱後備行程", en: "Part of the 26 Dec Yokohama backup" } ]
+  },
   shibuyaSky: {
     about: { zh: "澀谷 Scramble Square 頂層的露天觀景台，高約 229 米，可俯瞰澀谷十字路口及整個東京。", en: "An open-air rooftop deck on top of Shibuya Scramble Square, about 229m up, looking down on the Scramble Crossing and across Tokyo." },
     todo: [
