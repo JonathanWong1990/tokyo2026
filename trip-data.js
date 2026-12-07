@@ -18,7 +18,7 @@
 //   leg dur:    "80 min", "~40m", "~45–60m" (~ = approx, shown as 約), "2.5h"
 
 window.TRIP = {
-  version: 43,
+  version: 44,
   updated: "2026-12-07",
   status: { zh: "計劃中 · 東京酒店及富士住宿已訂", en: "Still planning · Tokyo hotel and Fuji stay booked" },
   base: "blossom",
@@ -192,15 +192,12 @@ window.TRIP = {
         { time: { zh: "晚餐後", en: "After dinner" }, place: "hibiya", sub: { zh: "目標趕上 21:30 的燈光表演（非預約）；停留約 20–30 分鐘", en: "Aiming for the 21:30 light show (not reserved); about 20–30 minutes" } },
         { time: { zh: "約 21:45–22:00 起", en: "From about 21:45–22:00" }, place: "imperialbar", sub: { zh: "四人同行；可選，即場候位，視乎座位。設無酒精飲品", en: "All four together; optional walk-in, subject to seats. Soft drinks available" }, optional: true }
       ] },
-    { date: "2026-12-21", who: "all", title: { zh: "明治神宮、原宿、表參道及澀谷", en: "Meiji Jingu, Harajuku, Omotesando and Shibuya" },
-      maps: { label: { zh: "Google 地圖清單：表參道及青山（私人清單，須以 John 的 Google 帳戶開啟）", en: "Google Maps list: Omotesando & Aoyama (private list; opens only with John's Google account)" }, url: "https://www.google.com/maps/@35.6649173,139.7080342,17z/data=!4m7!1m3!11m2!2sHUX6ZI4ShGIlWLRBQP-N3w!3e3!11m2!2sHUX6ZI4ShGIlWLRBQP-N3w!3e3?entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D" },
+    { date: "2026-12-21", who: "all", title: { zh: "明治神宮及澀谷", en: "Meiji Jingu and Shibuya" },
       items: [
         { time: { zh: "08:00 起", en: "From 08:00" }, place: "morethan", sub: { zh: "西新宿早餐；如前往，明治神宮順延開始", en: "Breakfast in Nishi-Shinjuku; if we go, Meiji Jingu starts later" }, optional: true },
         { time: { zh: "09:00–10:15", en: "09:00–10:15" }, place: "meiji", sub: { zh: "約一小時多，連往返參道", en: "A little over an hour, including the approach" } },
-        { time: { zh: "10:15–11:00", en: "10:15–11:00" }, name: { zh: "竹下通", en: "Takeshita Street" }, sub: { zh: "快速走過", en: "A quick walk-through" }, thumb: "omotesando" },
-        { time: { zh: "11:00–14:00", en: "11:00–14:00" }, place: "omotesando", sub: { zh: "表參道之丘一帶逛街及午餐；可到 CHAVATY（茶及司康）或 Higuma Doughnuts（咖啡及冬甩）小休", en: "Browsing and lunch around Omotesando Hills; a break at CHAVATY (tea and scones) or Higuma Doughnuts (coffee and doughnuts)" } },
-        { time: { zh: "時間許可", en: "If time allows" }, place: "seeen", sub: { zh: "往貓街前看建築；內部開放視乎展覽", en: "Architecture stop before Cat Street; going inside depends on the exhibition" }, optional: true },
-        { time: { zh: "約 14:00", en: "About 14:00" }, name: { zh: "貓街至 Kith（宮下公園北）", en: "Cat Street to Kith (Miyashita Park North)" }, sub: { zh: "14:00 前結束購物，沿貓街往澀谷", en: "Finish browsing by 14:00 and walk down Cat Street towards Shibuya" }, thumb: "shibuya", icon: "map" },
+        { time: { zh: "約 10:15", en: "About 10:15" }, name: { zh: "JR 山手線：原宿 → 澀谷", en: "JR Yamanote Line: Harajuku → Shibuya" }, sub: { zh: "返回原宿站一側，乘一站", en: "Back to the Harajuku Station side, one stop" }, thumb: "shibuya" },
+        { time: { zh: "上午至下午", en: "Late morning to afternoon" }, place: "shibuya", sub: { zh: "自由逛街及午餐；可去宮下公園北的 Kith", en: "Free time for shopping and lunch; Kith at Miyashita Park North is an option" } },
         { time: { zh: "時間許可", en: "If time allows" }, name: { zh: "TOWER VINYL SHIBUYA", en: "TOWER VINYL SHIBUYA" }, sub: { zh: "Ben 看黑膠唱片", en: "Vinyl for Ben" }, thumb: "shibuya", optional: true },
         { time: { zh: "約 14:40", en: "About 14:40" }, name: { zh: "到達澀谷 Scramble Square", en: "Arrive at Shibuya Scramble Square" }, sub: { zh: "SHIBUYA SKY 入口在 14 樓", en: "The SHIBUYA SKY entrance is on 14F" }, thumb: "shibuyaSky" },
         { time: { zh: "15:00–16:00", en: "15:00–16:00" }, place: "shibuyaSky", sub: { zh: "四人；15:00 入場時段", en: "All four; 15:00 entry slot" }, status: "tobook" },
@@ -211,10 +208,8 @@ window.TRIP = {
             { time: { zh: "晚上", en: "Evening" }, name: { zh: "自由活動", en: "Free evening" }, thumb: "ginza" }
           ] },
           { label: { zh: "John 與 Vanjai", en: "John and Vanjai" }, items: [
-            { time: { zh: "約 16:15", en: "About 16:15" }, name: { zh: "Puppet Sunsun（澀谷 Hikarie ShinQs 2 樓）", en: "Puppet Sunsun (Shibuya Hikarie ShinQs 2F)" }, sub: { zh: "當日入場安排待確認", en: "Entry arrangements for the day still to be checked" }, thumb: "shibuya" },
-            { time: { zh: "約 17:30", en: "About 17:30" }, name: { zh: "由澀谷前往豐洲", en: "Shibuya to Toyosu" }, sub: { zh: "目標 18:45 前到達", en: "Aim to arrive by 18:45" }, thumb: "timburton" },
-            { time: { zh: "19:00", en: "19:00" }, place: "timburton", sub: { zh: "兩位；19:00 入場", en: "Two people; 19:00 entry" }, status: "tobook" },
-            { time: { zh: "晚餐", en: "Dinner" }, name: { zh: "豐洲一帶晚餐", en: "Dinner around Toyosu" }, sub: { zh: "在展覽前後安排", en: "Before or after the exhibition" }, thumb: "timburton", icon: "food" }
+            { time: { zh: "約 16:15", en: "About 16:15" }, name: { zh: "澀谷 Hikarie 及 Puppet Sunsun（ShinQs 2 樓）", en: "Shibuya Hikarie and Puppet Sunsun (ShinQs 2F)" }, sub: { zh: "Puppet Sunsun 當日入場安排待確認", en: "Puppet Sunsun entry arrangements for the day still to be checked" }, thumb: "shibuya" },
+            { time: { zh: "晚上", en: "Evening" }, name: { zh: "澀谷晚餐及夜遊", en: "Dinner and the evening in Shibuya" }, thumb: "shibuya", icon: "food" }
           ] }
         ] }
       ] },
@@ -293,21 +288,25 @@ window.TRIP = {
         ] },
         { time: { zh: "20:30", en: "20:30" }, place: "bia", sub: { zh: "四人；乃木坂／西麻布一帶", en: "All four; Nogizaka / Nishi-Azabu area" }, status: "booked" }
       ] },
-    { date: "2026-12-27", who: "split", title: { zh: "Ben 與 Christine 回程", en: "Ben and Christine fly home" },
+    { date: "2026-12-27", who: "split", title: { zh: "Ben 與 Christine 回程；John 與 Vanjai 晚餐 mærge", en: "Ben and Christine fly home; John and Vanjai dine at mærge" },
       items: [
-        { type: "note", text: { zh: "Ben 與 Christine 返回香港；John 與 Vanjai 留在東京。", en: "Ben and Christine fly back to Hong Kong; John and Vanjai stay in Tokyo." } }
+        { type: "note", text: { zh: "Ben 與 Christine 返回香港；John 與 Vanjai 留在東京。", en: "Ben and Christine fly back to Hong Kong; John and Vanjai stay in Tokyo." } },
+        { time: { zh: "晚餐", en: "Dinner" }, place: "maerge", sub: { zh: "John 與 Vanjai；時間待確認", en: "John and Vanjai; time to be confirmed" } }
       ] },
-    { date: "2026-12-28", who: "jv", title: { zh: "John 與 Vanjai 自由行", en: "John and Vanjai's own day" },
+    { date: "2026-12-28", who: "jv", title: { zh: "John 與 Vanjai：原宿、表參道及豐洲", en: "John and Vanjai: Harajuku, Omotesando and Toyosu" },
+      maps: { label: { zh: "Google 地圖清單：表參道及青山（私人清單，須以 John 的 Google 帳戶開啟）", en: "Google Maps list: Omotesando & Aoyama (private list; opens only with John's Google account)" }, url: "https://www.google.com/maps/@35.6649173,139.7080342,17z/data=!4m7!1m3!11m2!2sHUX6ZI4ShGIlWLRBQP-N3w!3e3!11m2!2sHUX6ZI4ShGIlWLRBQP-N3w!3e3?entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D" },
       items: [
-        { time: { zh: "28 或 29 日晚餐", en: "Dinner, 28th or 29th" }, place: "maz", sub: { zh: "紀尾井町秘魯創意菜", en: "Creative Peruvian in Kioicho" }, status: "tobook" },
-        { time: { zh: "28 或 29 日晚餐", en: "Dinner, 28th or 29th" }, place: "maerge", sub: { zh: "南青山現代法國菜", en: "Modern French in Minami-Aoyama" }, status: "tobook" },
-        { type: "note", text: { zh: "MAZ 及 mærge 各佔一晚，次序視乎訂位。", en: "MAZ and mærge take one night each; the order depends on bookings." } },
-        { type: "note", text: { zh: "日間由 Vanjai 決定。", en: "Vanjai picks the daytime." } },
-        { time: { zh: "16:00–23:00", en: "16:00–23:00" }, place: "ebisu", sub: { zh: "惠比壽花園廣場冬季燈飾", en: "Yebisu Garden Place winter lights" }, optional: true },
-        { time: { zh: "17:00–22:00", en: "17:00–22:00" }, place: "meguro", sub: { zh: "目黑川沿岸燈飾", en: "Lights along the Meguro River" }, optional: true }
+        { time: { zh: "上午", en: "Morning" }, name: { zh: "竹下通及裏原宿", en: "Takeshita Street and Ura-Harajuku" }, thumb: "omotesando" },
+        { time: { zh: "上午", en: "Morning" }, name: { zh: "BEAMS 及貓街", en: "BEAMS and Cat Street" }, sub: { zh: "逛貓街一帶店舖", en: "Browse the shops along Cat Street" }, thumb: "omotesando" },
+        { time: { zh: "中午", en: "Midday" }, name: { zh: "午餐", en: "Lunch" }, sub: { zh: "原宿／表參道一帶", en: "Around Harajuku / Omotesando" }, thumb: "omotesando", icon: "food" },
+        { time: { zh: "下午", en: "Afternoon" }, place: "omotesando", sub: { zh: "表參道之丘及青山一帶；可到 CHAVATY、Higuma Doughnuts × Coffee Wrights 或 Flying Tiger", en: "Omotesando Hills and Aoyama; options include CHAVATY, Higuma Doughnuts × Coffee Wrights and Flying Tiger" } },
+        { time: { zh: "時間許可", en: "If time allows" }, place: "seeen", sub: { zh: "建築外觀；內部開放視乎展覽", en: "The architecture; going inside depends on the exhibition" }, optional: true },
+        { time: { zh: "傍晚", en: "Early evening" }, name: { zh: "前往豐洲", en: "To Toyosu" }, sub: { zh: "目標 18:45 到達", en: "Aim to arrive by 18:45" }, thumb: "timburton" },
+        { time: { zh: "19:00", en: "19:00" }, place: "timburton", sub: { zh: "兩位；19:00 入場", en: "Two people; 19:00 entry" }, status: "tobook" }
       ] },
     { date: "2026-12-29", who: "jv", title: { zh: "John 與 Vanjai 自由行", en: "John and Vanjai's own day" },
-      items: [ { type: "note", text: { zh: "自由安排；晚餐是 MAZ 或 mærge 其中一間（見 28 日）。", en: "Free to plan; dinner is whichever of MAZ or mærge isn't on the 28th." } },
+      items: [
+        { time: { zh: "晚餐", en: "Dinner" }, place: "maz", sub: { zh: "紀尾井町秘魯創意菜", en: "Creative Peruvian in Kioicho" }, status: "tobook" },
         { time: { zh: "17:00–24:00", en: "17:00–24:00" }, place: "domecity", sub: { zh: "東京巨蛋城冬季燈飾", en: "Tokyo Dome City winter lights" }, optional: true },
         { time: { zh: "16:30–24:00", en: "16:30–24:00" }, place: "minamilumi", sub: { zh: "新宿南口燈飾", en: "Shinjuku south exit lights" }, optional: true }
       ] },
@@ -365,10 +364,10 @@ window.TRIP = {
     },
     {
       title: { zh: "John 與 Vanjai 兩人晚餐", en: "John and Vanjai's dinners" },
-      intro: { zh: "12 月 28 及 29 日，各佔一晚。", en: "28 and 29 Dec, one each." },
+      intro: { zh: "12 月 27 日 mærge，29 日 MAZ。", en: "mærge on 27 Dec, MAZ on 29 Dec." },
       items: [
-        { place: "maz", kind: { zh: "秘魯創意菜 · 紀尾井町", en: "Creative Peruvian · Kioicho" }, price: { zh: "每位 ¥33,000（含稅）+ 10% 服務費", en: "¥33,000 pp incl. tax + 10% service" }, status: "first", note: { zh: "28 或 29 日兩位。", en: "Two people, on the 28th or 29th." } },
-        { place: "maerge", kind: { zh: "現代法國菜 · 南青山", en: "Modern French · Minami-Aoyama" }, status: "first", note: { zh: "逢星期日休息；衣著須半正式。", en: "Closed Sundays; smart dress." } }
+        { place: "maz", kind: { zh: "秘魯創意菜 · 紀尾井町", en: "Creative Peruvian · Kioicho" }, price: { zh: "每位 ¥33,000（含稅）+ 10% 服務費", en: "¥33,000 pp incl. tax + 10% service" }, status: "first", note: { zh: "29 日兩位。", en: "Two people, on 29 Dec." } },
+        { place: "maerge", kind: { zh: "現代法國菜 · 南青山", en: "Modern French · Minami-Aoyama" }, note: { zh: "27 日兩位，時間待確認；衣著須半正式。", en: "Two people on 27 Dec; time to be confirmed. Smart dress." } }
       ]
     },
     {

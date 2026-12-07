@@ -661,8 +661,8 @@ window.PLACE_INFO = {
     about: { zh: "豐洲 CREVIA BASE Tokyo 的沉浸式展覽，走進 Tim Burton 電影的奇幻世界。", en: "An immersive exhibition at CREVIA BASE Tokyo in Toyosu, walking through the worlds of Tim Burton's films." },
     todo: [ { zh: "John 與 Vanjai 參觀展覽", en: "John and Vanjai visit the exhibition" } ],
     tips: [
-      { zh: "21 日 19:00 入場，兩位，未訂票；查看時兩張普通門票共 ¥8,800", en: "19:00 entry on 21 Dec for two; not booked. Two general tickets came to ¥8,800 when checked" },
-      { zh: "約 17:30 由澀谷出發，18:45 前到達", en: "Leave Shibuya around 17:30 to arrive by 18:45" }
+      { zh: "28 日 19:00 入場，兩位，未訂票", en: "19:00 entry on 28 Dec for two; not booked" },
+      { zh: "目標 18:45 到達", en: "Aim to arrive by 18:45" }
     ]
   },
   hamarikyuTl: {
@@ -965,7 +965,7 @@ window.PLACE_INFO = {
     ],
     tips: [
       { zh: "約 ¥33,000／位，另加 10% 服務費；12 月訂位已開放", en: "About ¥33,000 per person plus 10% service; December bookings are open" },
-      { zh: "目標安排 28 或 29 日其中一晚；尚未訂位", en: "Target one of 28 or 29 Dec; not booked" }
+      { zh: "29 日晚餐；尚未訂位", en: "Dinner on 29 Dec; not booked" }
     ]
   },
   maerge: {
@@ -975,8 +975,8 @@ window.PLACE_INFO = {
       { zh: "餐前在表參道散步購物", en: "Walk and shop around Omotesando first" }
     ],
     tips: [
-      { zh: "價格以訂位頁當日套餐為準；12 月訂位預計 11 月 1 日開放", en: "Use the booking page for the current menu price; December reservations are expected to open 1 Nov" },
-      { zh: "星期日及不定期休息；取消政策較嚴格", en: "Closed Sundays and occasional irregular dates; cancellation policy is strict" }
+      { zh: "27 日 John 與 Vanjai 的晚餐，時間待確認", en: "John and Vanjai's dinner on 27 Dec; time to be confirmed" },
+      { zh: "價格以訂位頁當日套餐為準；取消政策較嚴格", en: "Use the booking page for the current menu price; cancellation policy is strict" }
     ]
   },
   yamashina: {
