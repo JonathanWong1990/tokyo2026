@@ -647,6 +647,21 @@ window.PLACE_INFO = {
       { zh: "冬天湖邊風大，請帶備保暖衣物", en: "It is windy by the lake in winter, so bring warm layers" }
     ]
   },
+  kuroki: {
+    about: { zh: "淺草橋的拉麵店，招牌是清淡的鹽味清湯塩そば，獲東京拉麵大賞 (TRY) 鹽味部門選出。", en: "A ramen shop in Asakusabashi known for shio soba, a light salt-seasoned clear broth chosen in TRY's shio category." },
+    todo: [ { zh: "塩そば", en: "Shio soba" } ],
+    tips: [ { zh: "不設預約，四人一起到場輪候", en: "No reservations; all four queue together" }, { zh: "附近是貴和製作所等手工藝材料店", en: "Kiwa and other craft-supply shops are nearby" } ]
+  },
+  maikagura: {
+    about: { zh: "世田谷千歲船橋的拉麵店，以濃厚幼滑的雞白湯聞名，也有醬油拉麵。", en: "A ramen shop in Chitose-Funabashi, Setagaya, known for rich, creamy chicken paitan; it also serves shoyu ramen." },
+    todo: [ { zh: "鶏白湯；想比較可另點醬油拉麵", en: "Chicken paitan; add a shoyu bowl to compare" } ],
+    tips: [ { zh: "只有 11:00 一場可預約；提早 5–10 分鐘到", en: "Only the 11:00 sitting can be booked; arrive 5–10 minutes early" }, { zh: "付現金", en: "Pay in cash" } ]
+  },
+  shima: {
+    about: { zh: "西新宿五丁目的醬油拉麵店，只接受預約。", en: "A shoyu ramen shop in Nishi-Shinjuku-gochome; reservations only." },
+    todo: [ { zh: "醤油らぁ麺；看看當日的雲吞配料", en: "Shoyu ramen; check the day's wonton toppings" } ],
+    tips: [ { zh: "湯底含蝦", en: "The stock contains shrimp" }, { zh: "前一天 08:00（日本）開放預約；取消每人收 ¥2,000", en: "Bookings open the day before at 08:00 Japan time; cancelling costs ¥2,000 per person" } ]
+  },
   morethan: {
     about: { zh: "西新宿 Hotel The Knot 地面層的麵包店，早上 8 時開門。", en: "A bakery on the ground floor of Hotel The Knot in Nishi-Shinjuku, open from 8am." },
     todo: [ { zh: "出發往明治神宮前吃早餐", en: "Breakfast before heading to Meiji Jingu" } ],
@@ -990,21 +1005,19 @@ window.PLACE_INFO = {
     ]
   },
   hachigo: {
-    about: { zh: "銀座八五是六席吧枱的鹽味中華麵，以鴨、雞、貝、昆布等熬成清湯；前法國廚師主理。", en: "Ginza Hachigo is a six-seat counter serving clear shio chuka-soba broth built from duck, chicken, shellfish, kombu and more, led by a former French chef." },
-    todo: [
-      { zh: "品嚐招牌清湯拉麵及餃子", en: "Try the signature clear-broth ramen and gyoza" }
-    ],
+    about: { zh: "東銀座的中華そば名店，清湯借鑑法式高湯，不另加醬汁調味；主理人曾是法國菜廚師。", en: "A chūka soba shop in Higashi-Ginza whose clear broth borrows from French stock, with no separate tare; the chef trained in French cooking." },
+    todo: [ { zh: "原味中華そば，最能嚐到湯底", en: "The classic chūka soba, which shows the broth best" } ],
     tips: [
-      { zh: "約 ¥2,000–3,000；名額少，星期六上午開放下一週訂位", en: "Roughly ¥2,000–3,000; very few seats, with the following week's booking released Saturday morning" }
+      { zh: "每星期六 09:00（日本）開放下星期二至日的預約；預約時段 12:00–16:00", en: "Bookings open every Saturday at 09:00 Japan time for the following Tue–Sun; booked slots 12:00–16:00" },
+      { zh: "座位限時 30 分鐘；11:00 起另有現場輪候", en: "Seats are for 30 minutes; walk-up service from 11:00" }
     ]
   },
   honda: {
-    about: { zh: "Mendokoro Honda 的醬油沾麵，麵條有嚼勁，湯汁濃而帶魚介香；適合 John 在秋葉原／中野日獨自品嚐。", en: "Mendokoro Honda is known for chewy shoyu tsukemen with a rich, seafood-scented dipping broth, ideal for John's solo ramen stop on the Akihabara/Nakano day." },
-    todo: [
-      { zh: "點招牌醬油沾麵", en: "Order the signature shoyu tsukemen" }
-    ],
+    about: { zh: "秋葉原的醬油拉麵名店。特製醬油拉麵是醬油清湯；招牌醬油沾麵獲東京拉麵大賞 (TRY) 獎項。", en: "A well-known shoyu ramen shop in Akihabara. Tokusei shoyu is a soy-seasoned clear broth; the shoyu tsuke dipping noodles won a TRY award." },
+    todo: [ { zh: "特製醬油拉麵或醬油沾麵", en: "Tokusei shoyu ramen or shoyu tsuke" } ],
     tips: [
-      { zh: "約 ¥1,500–2,000；星期三休息，繁忙時段要排隊", en: "Roughly ¥1,500–2,000; closed Wednesdays and queues are likely at busy times" }
+      { zh: "可登記四人優先入場，七天前開放；入座仍可能要等候", en: "Priority entry for four can be registered seven days ahead; there may still be a wait" },
+      { zh: "星期三休息", en: "Closed Wednesdays" }
     ]
   },
   seishin: {
