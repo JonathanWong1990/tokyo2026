@@ -444,10 +444,10 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   </div>
 </div>
 
-<script src="ramen.js?v=45"></script>
-<script src="trip-data.js?v=45"></script>
-<script src="place-info.js?v=45"></script>
-<script src="place-img.js?v=45"></script>
+<script src="ramen.js?v=46"></script>
+<script src="trip-data.js?v=46"></script>
+<script src="place-info.js?v=46"></script>
+<script src="place-img.js?v=46"></script>
 <script>
 (function () {
   var T = window.TRIP, INFO = window.PLACE_INFO || {}, IMG = window.PLACE_IMG || {};
@@ -565,7 +565,7 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   function placeRow(it) {
     var p = T.places[it.place];
     var t = it.time ? '<span class="t">' + bi(it.time) + '</span>' : '';
-    var st = it.ramen && ramenById[it.ramen] && ramenById[it.ramen].open ? ramenById[it.ramen].status : it.status;
+    var st = it.ramen && ramenById[it.ramen] && ramenById[it.ramen].book ? ramenById[it.ramen].status : it.status;
     var inner = '<span class="w">' + t + '<b>' + (p ? bi(p) : bi(it.name)) + '</b>' + badge(st) + (it.optional ? OPT : '') + (it.sub ? '<small>' + bi(it.sub) + '</small>' : '') + showLine(it) + '</span>';
     if (!p) {
       var tid = it.thumb, tim = tid && IMG[tid];
@@ -937,6 +937,10 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
     return { zh: g.month + ' 月 ' + g.day + ' 日（週' + WEEK_ZH[wd] + '）' + g.hour + ':' + g.minute, en: WEEK_EN[wd] + ' ' + g.day + ' Dec, ' + g.hour + ':' + g.minute };
   }
   function openLine(r) {
+    if (!r.open && r.openDay) {
+      var dd = tzParts(new Date(r.openDay + 'T12:00:00+09:00'), 'Asia/Tokyo');
+      return { zh: '日本 ' + dd.zh.replace(/\d\d:\d\d$/, '') + '；開放時刻未公布', en: 'Japan ' + dd.en.replace(/, \d\d:\d\d$/, '') + '; opening hour unpublished' };
+    }
     if (!r.open) return { zh: '不設預約，即場輪候', en: 'No booking: walk up and queue' };
     var d = new Date(r.open), hk = tzParts(d, 'Asia/Hong_Kong'), jp = tzParts(d, 'Asia/Tokyo');
     return { zh: '香港 ' + hk.zh + ' ／ 日本 ' + jp.zh + (r.openEstimate ? '（建議查看時間）' : ''), en: 'HK ' + hk.en + ' / Japan ' + jp.en + (r.openEstimate ? ' (suggested check time)' : '') };
@@ -983,7 +987,7 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   }
   screens.ramen = function () {
     var title = { zh: '拉麵預約', en: 'Ramen bookings' };
-    var h = '<h1>' + bi(title) + '</h1><p class="lede"><span class="zh">四人拉麵午餐。依時間排列；香港比日本慢一小時。訂到後告訴我們，頁面會標示已訂。</span><span class="en">Ramen lunches for four, in date order. Hong Kong is one hour behind Japan. Tell us once a table is booked and the page will show it.</span></p>';
+    var h = '<h1>' + bi(title) + '</h1><p class="lede"><span class="zh">拉麵午餐，依日期排列：大多為四人，29 日為 John 與 Vanjai 兩位。香港比日本慢一小時。訂到後告訴我們，頁面會標示已訂。</span><span class="en">Ramen lunches in date order: most for four, and 29 Dec for John and Vanjai. Hong Kong is one hour behind Japan. Tell us once a table is booked and the page will show it.</span></p>';
     var nr = nextRamen();
     if (nr) h += ramenNextCard(nr, false);
     RAMEN.slots.forEach(function (sl) {

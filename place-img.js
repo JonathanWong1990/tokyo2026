@@ -7,6 +7,8 @@ window.PLACE_IMG = {
   omotesando: {"src": "img/omotesando.jpg", "by": "gog.creator", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Omotesando_Avenue_at_sunset_from_pedestrian_bridge,_Jingumae,_Shibuya,_Tokyo.jpg"},
   kuroki: {"src": "img/kuroki.jpg", "by": "inunami", "lic": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Asakusabashi_20220709054938_(52267434998).jpg", "note": {"zh": "相片為淺草橋一帶", "en": "Shows the Asakusabashi area"}},
   maikagura: {"src": "img/maikagura.jpg", "by": "Nyao148", "lic": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:Chitose-Funabashi-Sta-N.JPG", "note": {"zh": "相片為千歲船橋站", "en": "Shows Chitose-Funabashi Station"}},
+  kabukihall: {"src": "img/kabukihall.jpg", "by": "Kakidai", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Tokyu_Kabukicho_Tower_1.jpg", "note": {"zh": "相片為東急歌舞伎町大廈外觀", "en": "Shows the outside of Tokyu Kabukicho Tower"}},
+  jiku: {"src": "img/jiku.jpg", "by": "Asanagi", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Takaido_Station_north_entrance_(1)_2024-12-08.jpg", "note": {"zh": "相片為高井戶站", "en": "Shows Takaido Station"}},
   shima: {"src": "img/shima.jpg", "by": "Rsa", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Toei-nishi-shinjuku-5chome-A1-entrance.JPG", "note": {"zh": "相片為西新宿五丁目站", "en": "Shows Nishi-Shinjuku-gochome Station"}},
   morethan: {"src": "img/morethan.jpg", "by": "Mother's Place", "lic": {"zh": "© 官方相片", "en": "© official photo"}, "page": "https://mothers-place.com/shop/morethan_bakery/"},
   seeen: {"src": "img/seeen.jpg", "by": "seeen", "lic": {"zh": "© 官方相片", "en": "© official photo"}, "page": "https://seeen.jp/harajuku/about"},

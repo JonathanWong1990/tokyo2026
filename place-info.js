@@ -657,10 +657,45 @@ window.PLACE_INFO = {
     todo: [ { zh: "鶏白湯；想比較可另點醬油拉麵", en: "Chicken paitan; add a shoyu bowl to compare" } ],
     tips: [ { zh: "只有 11:00 一場可預約；提早 5–10 分鐘到", en: "Only the 11:00 sitting can be booked; arrive 5–10 minutes early" }, { zh: "付現金", en: "Pay in cash" } ]
   },
+  gokan: {
+    about: { zh: "池袋的拉麵店，只接受預約，八個座位。", en: "A reservation-only ramen counter in Ikebukuro with eight seats." },
+    todo: [ { zh: "鹽味或醬油拉麵", en: "Shio or shoyu ramen" } ],
+    tips: [ { zh: "池袋站東口步行約 15 分鐘；提早十分鐘到", en: "About 15 minutes on foot from Ikebukuro East Exit; arrive ten minutes early" }, { zh: "只收現金，備千圓紙幣", en: "Cash only; bring ¥1,000 notes" }, { zh: "遲到或當作取消；24 小時內取消每位收 ¥2,000", en: "Arriving late may count as cancelling; cancelling within 24 hours costs ¥2,000 each" } ]
+  },
+  jiku: {
+    about: { zh: "高井戶的塩そば店，湯底為清澈金黃的海鮮昆布湯。", en: "A shio soba shop in Takaido with a clear golden seafood and kelp broth." },
+    todo: [ { zh: "特製塩そば", en: "Tokusei shio soba" }, { zh: "裏醤油只在星期五至日供應", en: "Ura shoyu, Friday to Sunday only" } ],
+    tips: [ { zh: "高井戶站步行約 12 分鐘", en: "About 12 minutes on foot from Takaido Station" }, { zh: "到店後向職員報上姓名；八個座位，每輪 30 分鐘", en: "Give your name to the staff on arrival; eight seats, 30 minutes a sitting" }, { zh: "年底營業日須先確認", en: "Confirm year-end opening first" } ]
+  },
+  kabukihall: {
+    about: { zh: "東急歌舞伎町大廈 2 樓的美食及娛樂大堂，以日本祭典為主題，霓虹燈裝飾，各攤檔售賣日本各地小食。", en: "A food and entertainment hall on 2F of Tokyu Kabukicho Tower, styled as a Japanese festival with neon décor and stalls of food from around Japan." },
+    todo: [ { zh: "看節日裝飾、拍照或喝一杯", en: "Festive décor, photos or a drink" } ],
+    tips: [ { zh: "由 JR 新宿站東口步行前往", en: "Walk from the East Exit of JR Shinjuku Station" }, { zh: "Hotel Gracery 的哥斯拉頭像就在附近", en: "The Godzilla Head at Hotel Gracery is nearby" } ]
+  },
+  suzuya: {
+    about: { zh: "新宿的炸豬排茶漬飯老店。", en: "A long-running Shinjuku restaurant known for tonkatsu chazuke." },
+    todo: [ { zh: "炸豬排茶漬飯", en: "Tonkatsu chazuke" } ], tips: []
+  },
+  mentsudan: {
+    about: { zh: "西新宿的自助式讚岐烏冬店，簡單快捷。", en: "A casual, quick Sanuki udon shop on the west side of Shinjuku." },
+    todo: [ { zh: "讚岐烏冬及天婦羅", en: "Sanuki udon and tempura" } ], tips: []
+  },
+  funabashiya: {
+    about: { zh: "新宿的天婦羅老店。", en: "A long-established tempura restaurant in Shinjuku." },
+    todo: [ { zh: "天婦羅定食", en: "Tempura set" } ], tips: [ { zh: "20:30 截單", en: "Last order 20:30" } ]
+  },
+  banban: {
+    about: { zh: "歌舞伎町地庫的雞肉串燒店，35 個座位。", en: "A basement chicken yakitori bar in Kabukicho with 35 seats." },
+    todo: [ { zh: "雞肉串燒", en: "Chicken yakitori" } ], tips: [ { zh: "只限即場，不設預約", en: "Walk-in only" } ]
+  },
+  ucchan: {
+    about: { zh: "思出橫丁的豬內臟串燒小店，25 個座位。", en: "A small pork-offal skewer bar in Omoide Yokocho with 25 seats." },
+    todo: [ { zh: "豬內臟串燒", en: "Pork offal skewers" } ], tips: [ { zh: "只限即場，不設預約", en: "Walk-in only" } ]
+  },
   shima: {
     about: { zh: "西新宿五丁目的醬油拉麵店，只接受預約。", en: "A shoyu ramen shop in Nishi-Shinjuku-gochome; reservations only." },
     todo: [ { zh: "醤油らぁ麺；看看當日的雲吞配料", en: "Shoyu ramen; check the day's wonton toppings" } ],
-    tips: [ { zh: "湯底含蝦", en: "The stock contains shrimp" }, { zh: "前一天 08:00（日本）開放預約；取消每人收 ¥2,000", en: "Bookings open the day before at 08:00 Japan time; cancelling costs ¥2,000 per person" } ]
+    tips: [ { zh: "湯底含蝦", en: "The stock contains shrimp" }, { zh: "前一天 08:00（日本）開放預約；週末休息；取消連手續費每位 ¥2,390", en: "Bookings open the day before at 08:00 Japan time; closed at weekends; cancelling costs ¥2,390 per person including fees" } ]
   },
   morethan: {
     about: { zh: "西新宿 Hotel The Knot 地面層的麵包店，早上 8 時開門。", en: "A bakery on the ground floor of Hotel The Knot in Nishi-Shinjuku, open from 8am." },
