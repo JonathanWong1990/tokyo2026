@@ -658,8 +658,33 @@ window.PLACE_INFO = {
     tips: [ { zh: "只有 11:00 一場可預約；提早 5–10 分鐘到", en: "Only the 11:00 sitting can be booked; arrive 5–10 minutes early" }, { zh: "付現金", en: "Pay in cash" } ]
   },
   vironShibuya: {
-    about: { zh: "澀谷宇田川町的法式麵包甜點店，1 樓外帶。", en: "A French bakery-pâtisserie in Udagawacho, Shibuya, with takeaway on 1F." },
-    todo: [ { zh: "法式酥餅及甜點外帶", en: "French pastries to take away" } ], tips: [ { zh: "不設預約", en: "No booking" } ]
+    about: { zh: "宇田川町法式麵包店樓上的法式小館，以法包著名。2 樓翻新期間座位減半（2026 年 11 月起）。", en: "A French brasserie above the bakery in Udagawacho, known for its baguettes. 2F is at half capacity during renovation (from Nov 2026)." },
+    todo: [ { zh: "午餐主菜，可免費添法包（每人一份主菜）", en: "A lunch main with free baguette refills (one main per person)" } ],
+    tips: [ { zh: "12:00 後才接受預約，所以 11:15 左右排隊", en: "Bookings only from 12:00, so queue from about 11:15" }, { zh: "¥3,000 以上才收信用卡；不收 AlipayHK、Suica 或 PayPay", en: "Cards only for ¥3,000+; no AlipayHK, Suica or PayPay" }, { zh: "由八公像步行 7–8 分鐘；往 Scramble Square 約 10 分鐘", en: "7–8 minutes' walk from Hachikō; about 10 minutes to Scramble Square" } ]
+  },
+  hachiko: {
+    about: { zh: "澀谷站前的忠犬八公銅像，旁邊就是全球最繁忙的十字路口之一。", en: "The bronze statue of the faithful dog Hachikō outside Shibuya Station, beside one of the world's busiest crossings." },
+    todo: [ { zh: "與八公像合照", en: "A photo with Hachikō" }, { zh: "走一次十字路口", en: "Walk the Scramble Crossing" } ], tips: []
+  },
+  towerrecords: {
+    about: { zh: "澀谷的大型唱片店，6 樓 TOWER VINYL 專售黑膠唱片。", en: "Shibuya's big record store; TOWER VINYL on 6F sells vinyl." },
+    todo: [ { zh: "Ben 看黑膠唱片", en: "Vinyl for Ben" } ], tips: [ { zh: "Kith 及宮下公園就在旁邊", en: "Kith and Miyashita Park are next door" } ]
+  },
+  miyashita: {
+    about: { zh: "建在天台公園下的商場，有時裝店、餐廳及 Kith。", en: "A mall beneath a rooftop park, with fashion, restaurants and Kith." },
+    todo: [ { zh: "Kith（北館）", en: "Kith (North)" }, { zh: "天台公園", en: "The rooftop park" } ], tips: []
+  },
+  loft: {
+    about: { zh: "宇田川町七層高的生活雜貨店，文具、化妝品及家品都有。", en: "A seven-floor lifestyle store in Udagawacho: stationery, beauty and homeware." },
+    todo: [ { zh: "日本文具", en: "Japanese stationery" } ], tips: [ { zh: "每日營業至 21:00", en: "Open daily until 21:00" } ]
+  },
+  megadonki: {
+    about: { zh: "宇田川町的大型唐吉訶德，零食、藥妝及手信一應俱全。", en: "The big Don Quijote in Udagawacho for snacks, pharmacy goods and souvenirs." },
+    todo: [ { zh: "零食及手信", en: "Snacks and souvenirs" } ], tips: [ { zh: "購物滿額可退稅，帶備護照", en: "Bring passports for tax-free shopping" } ]
+  },
+  parco: {
+    about: { zh: "澀谷的時裝及潮流商場，有任天堂及寶可夢專門店。", en: "Shibuya's fashion and pop-culture mall, with the Nintendo and Pokémon stores." },
+    todo: [ { zh: "時裝及潮流店", en: "Fashion and pop-culture shops" } ], tips: [ { zh: "有時間才去", en: "Only if there's time" } ]
   },
   nishimura: {
     about: { zh: "道玄坂的水果甜品店，2 樓設座位。", en: "A fruit parlour on Dogenzaka with seating on 2F." },

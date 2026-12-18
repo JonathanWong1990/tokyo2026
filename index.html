@@ -377,6 +377,10 @@ h1 { font-family: var(--f-display); font-weight: 300; font-size: var(--s-xl); le
 .more summary::after { content: ""; width: 8px; height: 8px; border-right: 1.5px solid var(--bronze); border-bottom: 1.5px solid var(--bronze); transform: rotate(45deg); margin: -4px 4px 0 0; transition: transform .15s; }
 .more[open] summary::after { transform: rotate(-135deg); margin-top: 4px; }
 .more .rows { border-top: 1px solid var(--line); }
+.more.extras { background: transparent; box-shadow: inset 0 0 0 1px var(--line); }
+.more.extras .card.rows { box-shadow: none; border-radius: 0 0 18px 18px; }
+.stops-in { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.stop-chip { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border-radius: 999px; background: var(--bronze-soft); color: inherit; text-decoration: none; font-size: var(--s-xs); }
 
 /* Credits */
 .credits { list-style: none; margin: 0; padding: 4px 16px; font-size: var(--s-xs); color: var(--muted); }
@@ -445,10 +449,10 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   </div>
 </div>
 
-<script src="ramen.js?v=48"></script>
-<script src="trip-data.js?v=48"></script>
-<script src="place-info.js?v=48"></script>
-<script src="place-img.js?v=48"></script>
+<script src="ramen.js?v=49"></script>
+<script src="trip-data.js?v=49"></script>
+<script src="place-info.js?v=49"></script>
+<script src="place-img.js?v=49"></script>
 <script>
 (function () {
   var T = window.TRIP, INFO = window.PLACE_INFO || {}, IMG = window.PLACE_IMG || {};
@@ -560,6 +564,11 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
       : '<span class="th ph" aria-hidden="true">' + svg(foodById[id] ? 'food' : hotelById[id] ? 'hotels' : 'map') + '</span>';
   }
   function small(im) { return im.src.replace(/^img\//, 'img/t/'); }
+  function stopsLine(it) {
+    if (!it.stops || !it.stops.length) return '';
+    return '<span class="stops-in">' + it.stops.filter(function (id) { return T.places[id]; }).map(function (id) {
+      return '<a class="stop-chip" href="#/place/' + esc(id) + '">' + bi(T.places[id]) + '</a>'; }).join('') + '</span>';
+  }
   function showLine(it) {
     return it.show ? '<span class="show">' + svg('ticket') + '<span><b><span class="zh">出示</span><span class="en">Show</span></b> ' + bi(it.show) + '</span></span>' : '';
   }
@@ -567,7 +576,7 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
     var p = T.places[it.place];
     var t = it.time ? '<span class="t">' + bi(it.time) + '</span>' : '';
     var st = it.ramen && ramenById[it.ramen] && ramenById[it.ramen].book ? ramenById[it.ramen].status : it.status;
-    var inner = '<span class="w">' + t + '<b>' + (p ? bi(p) : bi(it.name)) + '</b>' + badge(st) + (it.optional ? OPT : '') + (it.sub ? '<small>' + bi(it.sub) + '</small>' : '') + showLine(it) + '</span>';
+    var inner = '<span class="w">' + t + '<b>' + (p ? bi(p) : bi(it.name)) + '</b>' + badge(st) + (it.optional ? OPT : '') + (it.sub ? '<small>' + bi(it.sub) + '</small>' : '') + stopsLine(it) + showLine(it) + '</span>';
     if (!p) {
       var tid = it.thumb, tim = tid && IMG[tid];
       var th = tim ? '<img class="th" src="' + esc(small(tim)) + '" alt="" loading="lazy">' : '<span class="th ph" aria-hidden="true">' + svg(it.icon || 'map') + '</span>';
@@ -634,7 +643,7 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
     return { zh: '第 ' + (dayIndex(c.date) + 1) + ' 日 · ' + (d.getMonth() + 1) + ' 月 ' + d.getDate() + ' 日（週' + WEEK_ZH[d.getDay()] + '）',
              en: 'Day ' + (dayIndex(c.date) + 1) + ' · ' + WEEK_EN[d.getDay()] + ' ' + d.getDate() + ' Dec' };
   }
-  function daysWith(id) { return T.calendar.filter(function (c) { return flat(c.items || []).some(function (it) { return it.place === id; }); }); }
+  function daysWith(id) { return T.calendar.filter(function (c) { return flat((c.items || []).concat(c.extras || [])).some(function (it) { return it.place === id || (it.stops && it.stops.indexOf(id) >= 0); }); }); }
   function dayChip(c) { var d = parse(c.date); return '<a class="chip" href="#/day/' + c.date + '"><b>' + d.getDate() + '</b><span class="zh">日 · 週' + WEEK_ZH[d.getDay()] + '</span><span class="en">' + WEEK_EN[d.getDay()] + '</span></a>'; }
   function whoTag(c) { return c.who && WHO[c.who] ? '<span class="who who-' + c.who + '">' + bi(WHO[c.who]) + '</span>' : ''; }
 
@@ -766,6 +775,7 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
       '<div class="facts-row">' + whoTag(c) + '</div></div>';
     if (c.notes && c.notes.length) h += '<div class="sec stack">' + c.notes.map(function (n) { return '<div class="flag note"><span class="k"><span class="zh">留意</span><span class="en">Note</span></span><span>' + bi(n) + '</span></div>'; }).join('') + '</div>';
     if (c.items && c.items.length) h += '<div class="sec">' + renderItems(c.items) + '</div>';
+    if (c.extras && c.extras.length) h += '<div class="sec"><details class="more extras"><summary><span><span class="zh">順道 · 可選</span><span class="en">Nearby · optional</span></span><span class="cnt">' + c.extras.length + ' <span class="zh">項</span><span class="en">' + (c.extras.length === 1 ? 'item' : 'items') + '</span></span></summary><div class="card rows">' + c.extras.map(placeRow).join('') + '</div></details></div>';
     var x = c.plan ? ideaByCode[c.plan] : null;
     if (x) {
       var eats = foodRows.filter(function (f) { return f.plan === x.code; });

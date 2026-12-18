@@ -18,6 +18,7 @@ window.PLACE_IMG = {
   berrick: {"src": "img/berrick.jpg", "by": "Kakidai", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Berrick_hall_2024.jpg"},
   shibuyaSky: {"src": "img/shibuyasky.jpg", "by": "Kakidai", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Shibuya_Scramble_Square_-_SHIBUYA_SKY_10.jpg"},
   shibuya: {"src": "img/shibuya.jpg", "by": "Syced", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Shibuya_scramble_crossing_during_Halloween_2023,_actually_less_crowded_than_usual,_high_police_presence_2.jpg"},
+  hachiko: {"src": "img/shibuya.jpg", "by": "Syced", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Shibuya_scramble_crossing_during_Halloween_2023,_actually_less_crowded_than_usual,_high_police_presence_2.jpg"},
   tsukiji: {"src": "img/tsukiji.jpg", "by": "Aw1805", "lic": "CC BY-SA 3.0", "page": "https://commons.wikimedia.org/wiki/File:Tsukiji_Outer_Market_2.jpg"},
   sushiyu: {"src": "img/ginza.jpg", "by": "Supanut Arunoprayote", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Ginza_Wako_20241021.jpg", "note": {"zh": "相片為銀座一帶，並非餐廳本身", "en": "Photo shows the Ginza area, not the restaurant"}},
   fujisanstation: {"src": "img/fujisanstation.jpg", "by": "MaedaAkihiko", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Fujisan-STA_Gate.jpg"},
