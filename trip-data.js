@@ -18,8 +18,8 @@
 //   leg dur:    "80 min", "~40m", "~45–60m" (~ = approx, shown as 約), "2.5h"
 
 window.TRIP = {
-  version: 46,
-  updated: "2026-12-14",
+  version: 47,
+  updated: "2026-12-18",
   status: { zh: "計劃中 · 東京酒店及富士住宿已訂", en: "Still planning · Tokyo hotel and Fuji stay booked" },
   base: "blossom",
   start: "2026-12-20",
@@ -172,6 +172,11 @@ window.TRIP = {
     sakecenter:{ zh: "日本酒資訊中心", en: "Japan Sake and Shochu Information Center", ja: "日本の酒情報館", q: "Japan Sake and Shochu Information Center", url: "https://japansake.or.jp/sake/en/jss/information-center/" },
     oshino:    { zh: "忍野八海", en: "Oshino Hakkai", ja: "忍野八海", q: "Oshino Hakkai" },
     yamanaka:  { zh: "山中湖", en: "Lake Yamanaka", ja: "山中湖", q: "Lake Yamanaka Hirano lakeside" },
+    togawa:    { zh: "吉田うどん とがわ", en: "Yoshida Udon Togawa", ja: "吉田うどん とがわ（Q-STA B1）", q: "吉田うどん とがわ Q-STA", url: "https://q-sta.jp/shop/b101.html" },
+    onda:      { zh: "Pizzeria Onda", en: "Pizzeria Onda", ja: "ピッツェリア オンダ", q: "Pizzeria Onda Kawaguchiko", url: "https://tabelog.com/yamanashi/A1903/A190303/19011964/" },
+    sanrokuen: { zh: "山麓園", en: "Sanrokuen", ja: "山麓園", q: "山麓園 河口湖", url: "https://kawaguchiko-sanrokuen.com/" },
+    hanaterasu:{ zh: "富士大石 Hana Terrace", en: "Fuji Oishi Hana Terrace", ja: "富士大石ハナテラス", q: "富士大石ハナテラス", url: "https://www.fujioishihanaterasu.com/about/" },
+    lawsonkawaguchiko:{ zh: "Lawson 河口湖站前店", en: "Lawson Kawaguchiko Station", ja: "ローソン河口湖駅前店", q: "ローソン河口湖駅前店" },
     fujisanstation:{ zh: "富士山站", en: "Fujisan Station", ja: "富士山駅", q: "Fujisan Station Fujiyoshida" },
     oishi:     { zh: "河口湖大石公園", en: "Oishi Park, Lake Kawaguchi", ja: "河口湖 大石公園", q: "Oishi Park Fujikawaguchiko" },
     bia:       { zh: "美會（Bia）", en: "Bia", ja: "美会", q: "美会 Bia 西麻布", url: "https://tabelog.com/tokyo/A1307/A130701/13270211/" },
@@ -222,24 +227,18 @@ window.TRIP = {
           ] }
         ] }
       ] },
-    { date: "2026-12-22", who: "all", title: { zh: "淺草寺、拉麵、合羽橋、teamLab 濱離宮及銀座", en: "Senso-ji, ramen, Kappabashi, teamLab Hama-rikyu and Ginza" },
+    { date: "2026-12-22", who: "all", title: { zh: "淺草寺、本田拉麵、合羽橋、teamLab 濱離宮及北福", en: "Senso-ji, Honda ramen, Kappabashi, teamLab Hama-rikyu and Kitafuku" },
       items: [
-        { time: { zh: "上午", en: "Morning" }, place: "asakusaObservation", sub: { zh: "雷門對面的免費展望台", en: "Free terrace opposite Kaminarimon" }, optional: true },
-        { time: { zh: "上午", en: "Morning" }, place: "sensoji", sub: { zh: "由雷門經仲見世通", en: "From Kaminarimon along Nakamise" } },
-        { time: { zh: "中午前後", en: "Around midday" }, place: "asakusaUnderground", sub: { zh: "順路經過", en: "On the way" }, optional: true },
-        { type: "branches", mode: "or", head: { zh: "拉麵午餐（二選一）", en: "Ramen lunch (one of two)" }, options: [
-          { label: { zh: "如訂到：麺処ほん田（秋葉原）", en: "If booked: Honda (Akihabara)" }, items: [
-            { time: { zh: "12:00／12:30", en: "12:00 / 12:30" }, place: "honda", sub: { zh: "四人優先入場；入座仍可能要等候", en: "Priority entry for four; there may still be a short wait" }, status: "tobook", ramen: "honda" }
-          ] },
-          { label: { zh: "如未訂到：饗 くろ㐂（淺草橋）", en: "Otherwise: Kuroki (Asakusabashi)" }, items: [
-            { time: { zh: "中午", en: "Midday" }, place: "kuroki", sub: { zh: "四人一起即場輪候；附近是貴和製作所手工藝店", en: "All four queue together; Kiwa's craft store is nearby" }, ramen: "kuroki" }
-          ] }
-        ] },
-        { time: { zh: "下午", en: "Afternoon" }, place: "kappabashi", sub: { zh: "可多逛；元祖食品サンプル屋在附近", en: "Room to linger; the food-model shop is nearby" } },
-        { time: { zh: "時間許可", en: "If time allows" }, place: "ginza", sub: { zh: "合羽橋提早逛完才去；銀座三越可選", en: "Only if Kappabashi finishes early; Ginza Mitsukoshi is an option" }, optional: true },
-        { time: { zh: "18:00–18:30 入場", en: "Entry 18:00–18:30" }, place: "hamarikyuTl", sub: { zh: "大手門入口；四人一同入場", en: "Otemon Gate; all four enter together" }, status: "booked", show: { zh: "17:30 起，用 Vanjai 的手機開 teamLab 確認電郵，按門票連結，再按「チケット表示」。先給職員看畫面，再按圓圈兩次", en: "From 17:30, open the teamLab confirmation email on Vanjai's phone, tap the ticket link, then チケット表示 (show ticket). Show staff the screen first, then tap the circle twice" } },
-        { time: { zh: "20:30", en: "20:30" }, place: "kitafuku", sub: { zh: "四人", en: "Four people" }, status: "booked" },
-        { type: "note", text: { zh: "Google 地圖上另有兩個可選地點：合羽橋的元祖食品サンプル屋（食物模型），以及淺草橋的貴和製作所本店（手工藝材料批發區）。", en: "Two optional Google Maps pins: Ganso Shokuhin Sample-ya in Kappabashi (food models), and Kiwa Seisakujo's main store in Asakusabashi (the wholesale craft-supply district)." } }
+        { time: { zh: "10:00", en: "10:00" }, name: { zh: "由酒店出發", en: "Leave the hotel" }, sub: { zh: "最早 10:00 出發", en: "10:00 at the earliest" }, thumb: "blossom", icon: "taxi" },
+        { time: { zh: "10:40–11:40", en: "10:40–11:40" }, place: "sensoji", sub: { zh: "雷門、仲見世通及淺草寺", en: "Kaminarimon, Nakamise and the temple" } },
+        { time: { zh: "11:45", en: "11:45" }, name: { zh: "乘的士往秋葉原", en: "Taxi to Akihabara" }, sub: { zh: "目標 12:15 到達", en: "Aim to arrive by 12:15" }, thumb: "honda", icon: "taxi" },
+        { time: { zh: "12:30", en: "12:30" }, place: "honda", sub: { zh: "四人；已付優先入場費。到達後直接向職員報到，入座仍可能要等候", en: "All four; priority fee paid. Go straight to the staff on arrival; there may still be a short wait" }, status: "booked", ramen: "honda" },
+        { time: { zh: "13:30–14:15", en: "13:30–14:15" }, name: { zh: "淺草橋手作店", en: "Asakusabashi craft shops" }, sub: { zh: "貴和製作所本店一帶；午餐延誤便略過", en: "Around Kiwa Seisakujo's main store; skip if lunch runs late" }, thumb: "kuroki", icon: "map", optional: true },
+        { time: { zh: "14:15", en: "14:15" }, name: { zh: "乘的士往合羽橋", en: "Taxi to Kappabashi" }, thumb: "kappabashi", icon: "taxi" },
+        { time: { zh: "14:40–16:30", en: "14:40–16:30" }, place: "kappabashi", sub: { zh: "廚具及食物模型；元祖食品サンプル屋在附近", en: "Kitchenware and replica food; Ganso Shokuhin Sample-ya is nearby" } },
+        { time: { zh: "時間充裕才去", en: "Only if well ahead" }, place: "ginza", sub: { zh: "銀座購物", en: "Ginza shopping" }, optional: true },
+        { time: { zh: "18:00–18:30 入場", en: "Entry 18:00–18:30" }, place: "hamarikyuTl", sub: { zh: "由合羽橋直接前往大手門入口；四人一同入場", en: "Straight from Kappabashi to Otemon Gate; all four enter together" }, status: "booked", show: { zh: "17:30 起，用 Vanjai 的手機開 teamLab 確認電郵，按門票連結，再按「チケット表示」。先給職員看畫面，再按圓圈兩次", en: "From 17:30, open the teamLab confirmation email on Vanjai's phone, tap the ticket link, then チケット表示 (show ticket). Show staff the screen first, then tap the circle twice" } },
+        { time: { zh: "20:30", en: "20:30" }, place: "kitafuku", sub: { zh: "四人", en: "Four people" }, status: "booked" }
       ] },
     { date: "2026-12-23", who: "all", stay: "besshosasa", title: { zh: "前往富士吉田，入住溫泉旅館", en: "To Fujiyoshida for a night at the ryokan" },
       items: [
@@ -248,21 +247,33 @@ window.TRIP = {
         { time: { zh: "10:30 前", en: "Before 10:30" }, name: { zh: "在新宿取兩套車票", en: "Collect both sets of tickets at Shinjuku" }, sub: { zh: "每個方向掃描一個團體 QR 碼，每人印出兩張，即每個方向共八張；24 日那一套放在一起保管", en: "Scan one group QR code per direction; each prints two tickets per person, eight per direction. Keep the 24 Dec set together" }, thumb: "shinjuku", show: { zh: "兩份取票 PDF 第 2 頁的 QR 碼：去程富士回遊 15 號及回程富士回遊 44 號", en: "The QR codes on page 2 of both pickup PDFs: Fuji Excursion 15 out and Fuji Excursion 44 back" } },
         { time: { zh: "10:30–12:17", en: "10:30–12:17" }, name: { zh: "富士回遊 15 號：新宿 → 富士山站", en: "Fuji Excursion 15: Shinjuku → Fujisan Station" }, sub: { zh: "已訂位；10 號月台", en: "Booked; platform 10" }, status: "booked", thumb: "fujisanstation" },
         { time: { zh: "12:17", en: "12:17" }, place: "fujisanstation", sub: { zh: "抵達", en: "Arrive" } },
-        { time: { zh: "約 12:30–13:30", en: "About 12:30–13:30" }, name: { zh: "午餐", en: "Lunch" }, sub: { zh: "地點待定", en: "Place to be decided" }, thumb: "honcho", icon: "food" },
+        { type: "branches", mode: "or", head: { zh: "午餐（二選一，不設預約）", en: "Lunch (one of two, no booking)" }, options: [
+          { label: { zh: "首選：富士山站內", en: "Default: inside Fujisan Station" }, items: [
+            { time: { zh: "約 12:30", en: "About 12:30" }, place: "togawa", sub: { zh: "Q-STA 地庫一樓的吉田烏冬", en: "Yoshida udon in Q-STA, basement 1" } }
+          ] },
+          { label: { zh: "另一選擇：河口湖一帶", en: "Alternative: near Kawaguchiko" }, items: [
+            { time: { zh: "約 12:30", en: "About 12:30" }, place: "onda", sub: { zh: "薄餅；須額外乘的士來回", en: "Pizza; needs extra taxi rides" } }
+          ] }
+        ] },
+        { time: { zh: "午餐後", en: "After lunch" }, name: { zh: "前往本町", en: "To Honcho" }, sub: { zh: "乘的士到本町二丁目，或 13:24 往大月方向的普通列車到下吉田（13:30）", en: "Taxi to Honcho 2-chome, or the 13:24 local towards Otsuki to Shimoyoshida (13:30)" }, thumb: "honcho", icon: "taxi" },
         { time: { zh: "約 13:40–14:10", en: "About 13:40–14:10" }, place: "honcho", sub: { zh: "短暫拍照，約 20–30 分鐘", en: "A short photo stop, 20–30 minutes" } },
-        { time: { zh: "約 14:20–15:50", en: "About 14:20–15:50" }, place: "chureito", sub: { zh: "約 400 級樓梯，連上落約 75–90 分鐘", en: "About 400 steps; 75–90 minutes including the descent" } },
-        { time: { zh: "約 16:00 起", en: "From about 16:00" }, place: "besshosasa", sub: { zh: "入住、溫泉及旅館晚餐", en: "Check in, hot spring and ryokan dinner" }, status: "booked" },
-        { type: "note", text: { zh: "下午的時間均為暫定。到達富士山站後可致電旅館安排免費接送（13:00–18:00）。", en: "The afternoon timings are provisional. The ryokan's free pickup (13:00–18:00) can be arranged by phone." } }
+        { time: { zh: "約 14:20–15:50", en: "About 14:20–15:50" }, place: "chureito", sub: { zh: "由本町步行前往；398 級樓梯", en: "Walk from Honcho; 398 steps" } },
+        { time: { zh: "15:54–16:03", en: "15:54–16:03" }, name: { zh: "普通列車返回富士山站", en: "Local train back to Fujisan Station" }, sub: { zh: "取回寄存的行李", en: "Collect any stored bags" }, thumb: "fujisanstation", icon: "map" },
+        { time: { zh: "約 16:00–16:30", en: "About 16:00–16:30" }, place: "besshosasa", sub: { zh: "入住、溫泉及旅館晚餐", en: "Check in, hot spring and ryokan dinner" }, status: "booked" },
+        { type: "note", text: { zh: "23 日不包車。帶輕便行李。到富士山站後致電旅館（0555-22-3168，13:00–18:00）安排免費接送，在紅色鳥居旁等候；如沒有行李寄存在車站，可直接乘的士往旅館。", en: "No charter on 23 Dec; travel light. At Fujisan Station, phone the ryokan (0555-22-3168, 13:00–18:00) for the free shuttle and wait by the red torii. With no bags at the station, a taxi straight to the ryokan also works." } }
       ] },
     { date: "2026-12-24", who: "all", title: { zh: "包車遊山中湖、忍野八海及大石公園，之後返回東京", en: "Lake Yamanaka, Oshino and Oishi Park by car, then back to Tokyo" },
       items: [
-        { time: { zh: "08:00–10:00", en: "08:00–10:00" }, place: "besshosasa", sub: { zh: "早餐及退房", en: "Breakfast and check-out" } },
-        { time: { zh: "10:30", en: "10:30" }, place: "fujicharter", sub: { zh: "在 Hotel Kaneyamaen 上車；七人車一輛，¥44,000（含稅），上車後付現金或信用卡", en: "Pickup at Hotel Kaneyamaen; one minivan, ¥44,000 incl. tax, paid to the driver after boarding (cash or card)" }, status: "booked" },
-        { time: { zh: "11:00–11:45", en: "11:00–11:45" }, place: "yamanaka", sub: { zh: "長池親水公園，約 45 分鐘", en: "Nagaike Shinsui Park, about 45 minutes" } },
-        { time: { zh: "12:00–13:15", en: "12:00–13:15" }, place: "oshino", sub: { zh: "約 60–75 分鐘", en: "About 60–75 minutes" } },
-        { time: { zh: "13:30–14:45", en: "13:30–14:45" }, name: { zh: "餺飥午餐", en: "Hōtō lunch" }, sub: { zh: "ほうとう不動 河口湖本店或 小作 河口湖店；不預約", en: "Hōtō Fudō Kawaguchiko main branch or Kosaku Kawaguchiko; no booking" }, thumb: "kawaguchiko", icon: "food" },
-        { time: { zh: "14:45–15:30", en: "14:45–15:30" }, place: "oishi", sub: { zh: "約 45 分鐘，沿湖邊散步", en: "About 45 minutes, with a lakeside walk" } },
-        { time: { zh: "16:00", en: "16:00" }, place: "fujicharter", sub: { zh: "送到富士山站", en: "Drop-off at Fujisan Station" }, status: "booked" },
+        { type: "alert", text: { zh: "已訂包車：10:30–16:00，七人車一輛，¥44,000（含稅），上車後付現金或信用卡。已向富士急要求延長至 09:30–16:15 並按以下路線行駛，對方未確認前以 10:30 上車為準。以下時間為目標；午餐未訂。", en: "Booked charter: 10:30–16:00, one minivan, ¥44,000 incl. tax, paid to the driver after boarding (cash or card). We've asked to change to 09:30–16:15 on the route below; until Fujikyu agrees, pickup stays at 10:30. Timings below are targets; lunch is not booked." } },
+        { time: { zh: "退房前", en: "Before check-out" }, place: "besshosasa", sub: { zh: "早餐及退房；帶備回程紙車票", en: "Breakfast and check-out; bring the return paper tickets" } },
+        { time: { zh: "09:30（建議）", en: "09:30 (requested)" }, place: "fujicharter", sub: { zh: "在旅館上車；已訂時間為 10:30", en: "Pickup at the ryokan; the booked time is 10:30" }, status: "pending" },
+        { time: { zh: "10:00–10:35", en: "10:00–10:35" }, place: "yamanaka", sub: { zh: "長池親水公園；風平浪靜時可拍富士倒影，陰天便縮短", en: "Nagaike Shinsui Park: Fuji reflection photos if calm; shorten if cloudy" } },
+        { time: { zh: "10:50–12:00", en: "10:50–12:00" }, place: "oshino", sub: { zh: "主要水池、村內散步及小攤", en: "The main ponds, a village stroll and the stalls" } },
+        { time: { zh: "12:35–12:50", en: "12:35–12:50" }, place: "lawsonkawaguchiko", sub: { zh: "買飲品小食；只在准許的地方拍照。遲了、人多或無處安全停車便第一個略過", en: "Drinks and snacks; photos only where allowed. First to skip if late, crowded or there's no safe parking" }, optional: true },
+        { time: { zh: "13:00–14:30", en: "13:00–14:30" }, place: "sanrokuen", sub: { zh: "炭火串燒及餺飥；未訂，須確認四個座位及 90 分鐘。後備：ほうとう不動 河口湖本店或小作 河口湖店", en: "Charcoal skewers and hōtō; not booked, four seats and 90 minutes to be confirmed. Fallback: Hōtō Fudō main branch or Kosaku Kawaguchiko" }, status: "tobook" },
+        { time: { zh: "14:50–15:10", en: "14:50–15:10" }, place: "oishi", sub: { zh: "河口湖畔拍照", en: "Lakeside photos" } },
+        { time: { zh: "15:10–15:35", en: "15:10–15:35" }, place: "hanaterasu", sub: { zh: "就在隔鄰：本地甜點、手工藝品及手信；塞車便縮短", en: "Next door: local sweets, crafts and gifts. Shorten if traffic is heavy" } },
+        { time: { zh: "16:15 前", en: "By 16:15" }, place: "fujisanstation", sub: { zh: "保留上車緩衝時間；不要去河口湖站", en: "Keep a buffer for the train; not Kawaguchiko Station" } },
         { time: { zh: "16:56–18:48", en: "16:56–18:48" }, name: { zh: "富士回遊 44 號：富士山站 → 新宿", en: "Fuji Excursion 44: Fujisan Station → Shinjuku" }, sub: { zh: "已訂位", en: "Booked" }, status: "booked", thumb: "fujisanstation", show: { zh: "23 日在新宿取的回程紙車票", en: "The return paper tickets collected at Shinjuku on 23 Dec" } },
         { type: "alert", text: { zh: "記得帶 23 日在新宿取的回程紙車票；富士山站不能取票。", en: "Bring the return paper tickets collected at Shinjuku on 23 Dec; Fujisan Station cannot issue them." } },
         { type: "note", text: { zh: "晚餐當日決定，視乎大家的喜好及輪候時間。以下各店均為選擇，不設預約；聖誕前夕輪候時間未知。", en: "Decide dinner on the day based on preferences and queues. The places below are alternatives with no booking; Christmas Eve waits are unknown." } },
@@ -279,7 +290,8 @@ window.TRIP = {
       maps: { label: { zh: "Google 地圖清單：表參道及青山（私人清單，須以 John 的 Google 帳戶開啟）", en: "Google Maps list: Omotesando & Aoyama (private list; opens only with John's Google account)" }, url: "https://www.google.com/maps/@35.6649173,139.7080342,17z/data=!4m7!1m3!11m2!2sHUX6ZI4ShGIlWLRBQP-N3w!3e3!11m2!2sHUX6ZI4ShGIlWLRBQP-N3w!3e3?entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D" },
       items: [
         { time: { zh: "08:00 起", en: "From 08:00" }, place: "morethan", sub: { zh: "西新宿早餐", en: "Breakfast in Nishi-Shinjuku" }, optional: true },
-        { time: { zh: "11:00", en: "11:00" }, place: "maikagura", sub: { zh: "四人；提早 5–10 分鐘到，付現金。未訂到可改訂西新宿らぁ麺や 嶋，或在表參道午餐", en: "All four; arrive 5–10 minutes early and pay cash. If not booked, try Ramenya Shima in Nishi-Shinjuku, or lunch in Omotesando" }, status: "tobook", ramen: "maikagura" },
+        { time: { zh: "10:00 準時", en: "10:00 sharp" }, name: { zh: "由酒店出發往千歲船橋", en: "Leave the hotel for Chitose-Funabashi" }, sub: { zh: "最好直接乘的士", en: "Ideally by direct taxi" }, thumb: "maikagura", icon: "taxi" },
+        { time: { zh: "11:00", en: "11:00" }, place: "maikagura", sub: { zh: "四人；目標 10:50 到，在店外等候。只收現金", en: "All four; aim to arrive at 10:50 and wait outside. Cash only" }, status: "booked", ramen: "maikagura" },
         { time: { zh: "中午後", en: "After midday" }, place: "meiji", sub: { zh: "約一小時，連往返參道", en: "About an hour, including the approach" } },
         { time: { zh: "下午", en: "Afternoon" }, name: { zh: "竹下通及原宿", en: "Takeshita Street and Harajuku" }, thumb: "omotesando" },
         { time: { zh: "下午", en: "Afternoon" }, place: "omotesando", sub: { zh: "逛街；可到 CHAVATY、Higuma Doughnuts 或 Flying Tiger", en: "Shopping; options include CHAVATY, Higuma Doughnuts and Flying Tiger" } },

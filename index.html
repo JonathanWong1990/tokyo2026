@@ -209,6 +209,7 @@ h1 { font-family: var(--f-display); font-weight: 300; font-size: var(--s-xl); le
 .rmore p { margin: 0 0 10px; font-size: var(--s-sm); line-height: 1.65; }
 .rlinks a { color: var(--bronze); }
 .badge.b-missed { color: var(--muted); box-shadow: inset 0 0 0 1.5px var(--line); }
+.badge.b-pending { color: var(--ochre); background: var(--bronze-soft); }
 .badge.b-skip { color: var(--muted); background: var(--bronze-soft); }
 .show { display: grid; grid-template-columns: 18px 1fr; gap: 6px; margin-top: 6px; padding: 7px 10px; border-radius: 10px; background: var(--bronze-soft); font-size: var(--s-sm); line-height: 1.55; color: var(--ink); }
 .show svg { width: 18px; height: 18px; stroke: var(--bronze); fill: none; stroke-width: 1.6; margin-top: 2px; }
@@ -444,10 +445,10 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   </div>
 </div>
 
-<script src="ramen.js?v=46"></script>
-<script src="trip-data.js?v=46"></script>
-<script src="place-info.js?v=46"></script>
-<script src="place-img.js?v=46"></script>
+<script src="ramen.js?v=47"></script>
+<script src="trip-data.js?v=47"></script>
+<script src="place-info.js?v=47"></script>
+<script src="place-img.js?v=47"></script>
 <script>
 (function () {
   var T = window.TRIP, INFO = window.PLACE_INFO || {}, IMG = window.PLACE_IMG || {};
@@ -455,8 +456,8 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   var WEEK_ZH = ['日','一','二','三','四','五','六'], WEEK_EN = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
   var PICK = { suggested: { zh: '建議', en: 'Suggested' }, either: { zh: '二選一', en: 'Pick one' }, alt: { zh: '後備', en: 'Backup' } };
   // Two visible states only: booked, or still to book. "idea"/"review" show no tag.
-  var STATUS = { booked: { zh: '✓ 已訂', en: '✓ Booked' }, tobook: { zh: '未訂', en: 'Not booked' }, missed: { zh: '訂不到', en: 'Missed' }, skip: { zh: '不需要', en: 'Not needed' } };
-  var STATUS_OF = { booked: 'booked', tobook: 'tobook', first: 'tobook', missed: 'missed', skip: 'skip' };
+  var STATUS = { booked: { zh: '✓ 已訂', en: '✓ Booked' }, tobook: { zh: '未訂', en: 'Not booked' }, missed: { zh: '訂不到', en: 'Missed' }, skip: { zh: '不需要', en: 'Not needed' }, pending: { zh: '待確認', en: 'Pending' } };
+  var STATUS_OF = { booked: 'booked', tobook: 'tobook', first: 'tobook', missed: 'missed', skip: 'skip', pending: 'pending' };
   var RAMEN = window.RAMEN || { slots: [], shops: [] };
   var ramenById = {}; RAMEN.shops.forEach(function (r) { ramenById[r.id] = r; });
   var ICON = {

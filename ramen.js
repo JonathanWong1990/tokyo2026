@@ -14,14 +14,14 @@ window.RAMEN = {
   ],
   shops: [
     {
-      id: "honda", place: "honda", slot: "d22", status: "tobook",
+      id: "honda", place: "honda", slot: "d22", status: "booked",
       open: "2026-12-15T00:00:00+09:00", openEstimate: true,
-      meal: { zh: "22 日（二）12:00 或 12:30 · 四位", en: "Tue 22 Dec, 12:00 or 12:30 · four people" },
+      meal: { zh: "22 日（二）12:30 · 四位（已付優先費 ¥2,000）", en: "Tue 22 Dec, 12:30 · four people (¥2,000 priority fee paid)" },
       book: "https://www.tablecheck.com/en/shops/mendokoro-honda-akihabara/reserve",
       kind: { zh: "秋葉原 · 醬油 · Tabelog 3.81", en: "Akihabara · shoyu · Tabelog 3.81" },
       how: { zh: "登記四人「優先入場」，七天前開放；開放時刻未公布，零時未見可在早上再查。入座仍可能要等候。", en: "Register priority entry for four, seven days ahead. The release hour is unpublished; if nothing shows at midnight, check again in the morning. There may still be a wait." },
       dish: { zh: "特製醬油拉麵是醬油清湯；招牌「醤油つけ」是醬油沾麵，獲 TRY 獎項。", en: "Tokusei shoyu for a soy-seasoned clear broth; the shoyu tsuke dipping noodles won a TRY award." },
-      plan: { zh: "淺草寺 → 秋葉原午餐 → 淺草橋手作店 → 合羽橋。", en: "Senso-ji → lunch in Akihabara → Asakusabashi craft shops → Kappabashi." },
+      plan: { zh: "淺草寺 → 11:45 乘的士，約 12:15 到 → 12:30 午餐，到達後直接向職員報到 → 淺草橋手作店（可選）→ 合羽橋。", en: "Senso-ji → taxi at 11:45, arriving about 12:15 → lunch at 12:30; go straight to the staff on arrival → Asakusabashi craft shops (optional) → Kappabashi." },
       links: { photo: "https://tokyoramenoftheyear.com/ja/ramen/ramen-00129", menu: "https://tabelog.com/tokyo/A1310/A131001/13246285/dtlmenu/photo/", listing: "https://tabelog.com/tokyo/A1310/A131001/13246285/" }
     },
     {
@@ -35,14 +35,14 @@ window.RAMEN = {
       links: { photo: "https://tabelog.com/tokyo/A1311/A131103/13290780/dtlphotolst/1/smp2/", menu: "https://tabelog.com/tokyo/A1311/A131103/13290780/dtlmenu/photo/", listing: "https://tabelog.com/tokyo/A1311/A131103/13290780/", guide: "https://tokyoramenoftheyear.com/ja/shop/shop-00042" }
     },
     {
-      id: "maikagura", place: "maikagura", slot: "d25", status: "tobook",
+      id: "maikagura", place: "maikagura", slot: "d25", status: "booked",
       open: "2026-12-18T00:00:00+09:00", openEstimate: true,
       meal: { zh: "25 日（五）11:00 · 四位", en: "Fri 25 Dec, 11:00 · four people" },
       book: "https://www.tablecheck.com/en/shops/maikagura/reserve",
       kind: { zh: "千歲船橋 · 雞白湯 · Tabelog 3.86", en: "Chitose-Funabashi · chicken paitan · Tabelog 3.86" },
       how: { zh: "七天前開放，只有 11:00 一場可預約；開放時刻未公布。提早 5–10 分鐘到，付現金。", en: "Opens seven days ahead; only the 11:00 sitting can be booked. Release hour unpublished. Arrive 5–10 minutes early and pay cash." },
       dish: { zh: "首選鶏白湯，濃厚幼滑的雞湯；想比較的話可另點一碗醬油拉麵。", en: "Chicken paitan, a rich creamy chicken broth; add a shoyu bowl to compare." },
-      plan: { zh: "先到世田谷吃麵，再往明治神宮、原宿、表參道及六本木。", en: "Ramen in Setagaya first, then Meiji Jingu, Harajuku, Omotesando and Roppongi." },
+      plan: { zh: "10:00 準時由酒店出發，最好直接乘的士；目標 10:50 到，在店外等候。之後往明治神宮、原宿、表參道及六本木。當天 09:00（日本）後取消，每位或收 ¥1,000。", en: "Leave the hotel at 10:00 sharp, ideally by direct taxi; aim to arrive at 10:50 and wait outside. Then Meiji Jingu, Harajuku, Omotesando and Roppongi. Cancelling after 09:00 Japan time that morning may cost ¥1,000 per person." },
       links: { photo: "https://tabelog.com/tokyo/A1301/A130101/13218425/dtlphotolst/1/smp2/", menu: "https://tabelog.com/tokyo/A1301/A130101/13218425/dtlmenu/photo/", listing: "https://tabelog.com/tokyo/A1301/A130101/13218425/" }
     },
     {

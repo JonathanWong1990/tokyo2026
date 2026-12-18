@@ -657,6 +657,27 @@ window.PLACE_INFO = {
     todo: [ { zh: "鶏白湯；想比較可另點醬油拉麵", en: "Chicken paitan; add a shoyu bowl to compare" } ],
     tips: [ { zh: "只有 11:00 一場可預約；提早 5–10 分鐘到", en: "Only the 11:00 sitting can be booked; arrive 5–10 minutes early" }, { zh: "付現金", en: "Pay in cash" } ]
   },
+  togawa: {
+    about: { zh: "富士山站 Q-STA 地庫的吉田烏冬店；吉田烏冬麵條粗而有嚼勁，是富士吉田的地道食物。", en: "A Yoshida udon counter in the basement of Q-STA at Fujisan Station. Yoshida udon is thick and chewy, Fujiyoshida's local dish." },
+    todo: [ { zh: "吉田烏冬", en: "Yoshida udon" } ], tips: [ { zh: "不設預約", en: "No booking" } ]
+  },
+  onda: {
+    about: { zh: "河口湖一帶的薄餅店。", en: "A pizzeria near Lake Kawaguchi." },
+    todo: [ { zh: "拿坡里薄餅", en: "Neapolitan pizza" } ], tips: [ { zh: "由富士山站往返須額外乘的士", en: "Extra taxi rides needed from Fujisan Station" } ]
+  },
+  sanrokuen: {
+    about: { zh: "河口湖的爐端燒餐廳，圍着地爐燒炭火串燒，亦有餺飥。", en: "A Kawaguchiko irori restaurant: charcoal skewers grilled around a sunken hearth, plus hōtō." },
+    todo: [ { zh: "炭火串燒", en: "Charcoal-grilled skewers" }, { zh: "餺飥", en: "Hōtō" } ],
+    tips: [ { zh: "電話 0555-73-1000", en: "Phone 0555-73-1000" }, { zh: "滿座便改到ほうとう不動 河口湖本店或小作 河口湖店", en: "If full, Hōtō Fudō main branch or Kosaku Kawaguchiko" } ]
+  },
+  hanaterasu: {
+    about: { zh: "大石公園旁的小型商店街，有本地甜點、手工藝品及手信。", en: "A small row of shops next to Oishi Park with local sweets, crafts and gifts." },
+    todo: [ { zh: "本地甜點及手信", en: "Local sweets and gifts" } ], tips: []
+  },
+  lawsonkawaguchiko: {
+    about: { zh: "河口湖站前的便利店，富士山就在屋頂後方，是有名的拍照位置。", en: "The convenience store by Kawaguchiko Station, with Mt Fuji rising behind its roof: a well-known photo spot." },
+    todo: [ { zh: "買飲品小食", en: "Drinks and snacks" } ], tips: [ { zh: "只在准許的地方拍照，不要站在馬路上", en: "Take photos only where allowed, never from the road" } ]
+  },
   gokan: {
     about: { zh: "池袋的拉麵店，只接受預約，八個座位。", en: "A reservation-only ramen counter in Ikebukuro with eight seats." },
     todo: [ { zh: "鹽味或醬油拉麵", en: "Shio or shoyu ramen" } ],
