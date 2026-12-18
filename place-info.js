@@ -657,6 +657,31 @@ window.PLACE_INFO = {
     todo: [ { zh: "鶏白湯；想比較可另點醬油拉麵", en: "Chicken paitan; add a shoyu bowl to compare" } ],
     tips: [ { zh: "只有 11:00 一場可預約；提早 5–10 分鐘到", en: "Only the 11:00 sitting can be booked; arrive 5–10 minutes early" }, { zh: "付現金", en: "Pay in cash" } ]
   },
+  vironShibuya: {
+    about: { zh: "澀谷宇田川町的法式麵包甜點店，1 樓外帶。", en: "A French bakery-pâtisserie in Udagawacho, Shibuya, with takeaway on 1F." },
+    todo: [ { zh: "法式酥餅及甜點外帶", en: "French pastries to take away" } ], tips: [ { zh: "不設預約", en: "No booking" } ]
+  },
+  nishimura: {
+    about: { zh: "道玄坂的水果甜品店，2 樓設座位。", en: "A fruit parlour on Dogenzaka with seating on 2F." },
+    todo: [ { zh: "水果芭菲", en: "Fruit parfait" } ], tips: [ { zh: "即場入座；人龍長便略過", en: "Walk in; skip it if the line is long" } ]
+  },
+  suzukien: {
+    about: { zh: "淺草的老茶舖，雪糕有七種抹茶濃度可選。", en: "An old Asakusa tea shop whose gelato comes in seven matcha strengths." },
+    todo: [ { zh: "抹茶雪糕，由淡到最濃的 No.7", en: "Matcha gelato, from mild to the strongest No. 7" } ], tips: [ { zh: "11:00 起；人龍短才去", en: "From 11:00; only if the line is short" } ]
+  },
+  pierreherme: {
+    about: { zh: "青山的法式甜點店，以馬卡龍著名。", en: "The Aoyama shop of the French pâtissier, known for macarons." },
+    todo: [ { zh: "馬卡龍", en: "Macarons" } ], tips: [ { zh: "聖誕期間存貨視乎當日", en: "Christmas stock varies" } ]
+  },
+  lamaison: {
+    about: { zh: "丸之內的法式朱古力店。", en: "The Marunouchi shop of the French chocolatier." },
+    todo: [ { zh: "朱古力外帶", en: "Chocolates to take away" } ], tips: []
+  },
+  asako: {
+    about: { zh: "世田谷等等力的甜點店，設預約制的現造甜點座位。", en: "A pâtisserie in Todoroki, Setagaya, with a reservation-only counter for plated desserts made to order." },
+    todo: [ { zh: "可查詢 Poire（¥5,720，連茶）", en: "Ask about the Poire (¥5,720 with tea)" } ],
+    tips: [ { zh: "Noël 含酒精", en: "The Noël contains alcohol" }, { zh: "預付；3–2 天前取消收 50%，前一天及當天收全費", en: "Prepaid; cancelling 3–2 days before costs 50%, the day before or on the day 100%" } ]
+  },
   togawa: {
     about: { zh: "富士山站 Q-STA 地庫的吉田烏冬店；吉田烏冬麵條粗而有嚼勁，是富士吉田的地道食物。", en: "A Yoshida udon counter in the basement of Q-STA at Fujisan Station. Yoshida udon is thick and chewy, Fujiyoshida's local dish." },
     todo: [ { zh: "吉田烏冬", en: "Yoshida udon" } ], tips: [ { zh: "不設預約", en: "No booking" } ]
