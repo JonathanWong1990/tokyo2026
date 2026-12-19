@@ -18,7 +18,7 @@
 //   leg dur:    "80 min", "~40m", "~45–60m" (~ = approx, shown as 約), "2.5h"
 
 window.TRIP = {
-  version: 49,
+  version: 50,
   updated: "2026-12-18",
   status: { zh: "計劃中 · 東京酒店及富士住宿已訂", en: "Still planning · Tokyo hotel and Fuji stay booked" },
   base: "blossom",
@@ -226,9 +226,10 @@ window.TRIP = {
       items: [
         { time: { zh: "約 10:15", en: "About 10:15" }, name: { zh: "由酒店出發往澀谷", en: "Leave the hotel for Shibuya" }, sub: { zh: "不用早餐，睡到自然醒。銀座線約 16 分鐘", en: "No breakfast; sleep in. About 16 minutes on the Ginza Line" }, thumb: "blossom", icon: "map" },
         { time: { zh: "10:45", en: "10:45" }, place: "hachiko", sub: { zh: "拍照，再走一次十字路口", en: "Photos, then walk the crossing" } },
-        { time: { zh: "11:15–12:40", en: "11:15–12:40" }, place: "vironShibuya", sub: { zh: "四人早午餐，由 Vanjai 選定。不設預約，約 11:15 在門口排隊，11:30 起供應午餐。主菜可免費添法包；每位約 ¥2,000–3,000。¥3,000 以上才收信用卡，不收 AlipayHK、Suica 或 PayPay。12:45 前離開", en: "Brunch for four (Vanjai's pick). Walk in: queue at the door from about 11:15; lunch from 11:30. Free baguette refills with a main; about ¥2,000–3,000 each. Cards only for ¥3,000+, no AlipayHK, Suica or PayPay. Leave by 12:45" } },
-        { time: { zh: "13:05 前", en: "By 13:05" }, name: { zh: "到達澀谷 Scramble Square 14 樓", en: "Reach Shibuya Scramble Square 14F" }, sub: { zh: "SHIBUYA SKY 入口；四人均須帶登記的護照", en: "The SHIBUYA SKY entrance; all four bring the passport registered with the booking" }, thumb: "shibuyaSky" },
-        { time: { zh: "13:20–13:39 入場", en: "Entry 13:20–13:39" }, place: "shibuyaSky", sub: { zh: "四人；職員會核對護照及憑證 QR 碼", en: "All four; staff check passports and the voucher QR code" }, status: "booked", show: { zh: "SHIBUYA SKY 憑證 PDF 上的 QR 碼，以及四人的護照", en: "The QR code on the SHIBUYA SKY voucher PDF, plus all four passports" } },
+        { time: { zh: "約 11:00–12:20", en: "About 11:00–12:20" }, name: { zh: "澀谷隨意逛", en: "Free time in Shibuya" }, sub: { zh: "餐廳樓下的 VIRON 麵包店可先買麵包（可選）", en: "The VIRON bakery downstairs is an option for bread first" }, thumb: "shibuya", icon: "map" },
+        { time: { zh: "12:30", en: "12:30" }, place: "vironShibuya", sub: { zh: "四人午餐，禁煙枱，即場點餐（不設套餐）。餐廳在 2 樓，宇田川町 33-8", en: "Lunch for four, non-smoking table, order at the table (no set course). The restaurant is on 2F, Udagawacho 33-8" }, status: "booked", warn: { zh: "時間緊迫：入座時告知店員要趕去 SHIBUYA SKY，盡量 13:00 前離開", en: "Tight timing: tell staff on arrival you need to reach SHIBUYA SKY, and aim to leave by 13:00" } },
+        { time: { zh: "13:00", en: "13:00" }, name: { zh: "步行往澀谷 Scramble Square 14 樓", en: "Walk to Shibuya Scramble Square 14F" }, sub: { zh: "SHIBUYA SKY 入口；步行約 10 分鐘，另預留排隊乘升降機的時間。四人均須帶登記的護照", en: "The SHIBUYA SKY entrance; about 10 minutes' walk, plus time for the lift. All four bring the passport registered with the booking" }, thumb: "shibuyaSky" },
+        { time: { zh: "13:20–13:39 入場", en: "Entry 13:20–13:39" }, place: "shibuyaSky", sub: { zh: "四人；職員會核對護照及憑證 QR 碼", en: "All four; staff check passports and the voucher QR code" }, status: "booked", warn: { zh: "時間緊迫：12:30 午餐後只有 50 分鐘；13:39 後不能入場", en: "Tight timing: only 50 minutes after the 12:30 lunch; no entry after 13:39" }, show: { zh: "SHIBUYA SKY 憑證 PDF 上的 QR 碼，以及四人的護照", en: "The QR code on the SHIBUYA SKY voucher PDF, plus all four passports" } },
         { time: { zh: "約 14:30–16:00", en: "About 14:30–16:00" }, name: { zh: "澀谷購物", en: "Shopping in Shibuya" }, sub: { zh: "依次序：Tower Records 6 樓 TOWER VINYL 給 Ben 看黑膠；有時間才去 PARCO", en: "In this order: TOWER VINYL on 6F of Tower Records for Ben; PARCO only if there's time" }, thumb: "shibuya", icon: "map", stops: ["towerrecords", "miyashita", "loft", "megadonki", "parco"] },
         { type: "branches", mode: "split", head: { zh: "傍晚分頭活動", en: "Separate evenings" }, options: [
           { label: { zh: "Ben 與 Christine", en: "Ben and Christine" }, items: [
@@ -243,7 +244,6 @@ window.TRIP = {
         ] }
       ],
       extras: [
-        { name: { zh: "早午餐其他選擇", en: "Other brunch options" }, sub: { zh: "Brasserie VIRON 人龍太長便在 Scramble Square 附近隨意午餐；亦考慮過銀座木村家 3 樓（10:00 起取號）及新丸之內大廈地庫的 Point et Ligne", en: "If the VIRON queue is too long, any lunch near Scramble Square. Also considered: Ginza Kimuraya 3F (numbered tickets from 10:00) and Point et Ligne, Shin-Marunouchi B1" }, thumb: "shibuya", icon: "food" },
         { place: "peterbar", sub: { zh: "Ben 與 Christine 壽司後；半島酒店 24 樓，城市夜景、葡萄酒及雞尾酒。只限即場，不收服務費。開放時間請先致電 +81 3-6270-2888 確認", en: "Ben and Christine after sushi: Peninsula 24F, city views, wine and cocktails. Walk-in only, no cover charge. Phone +81 3-6270-2888 to confirm hours" } },
         { name: { zh: "Kith", en: "Kith" }, sub: { zh: "宮下公園北，Tower Records 隔鄰", en: "Miyashita Park North, next to Tower Records" }, thumb: "shibuya", icon: "map" },
         { place: "timburton", sub: { zh: "John 與 Vanjai 晚上的另一選擇（見 28 日）", en: "An evening alternative for John and Vanjai (see 28 Dec)" }, status: "tobook" }

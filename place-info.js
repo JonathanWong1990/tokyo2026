@@ -659,8 +659,8 @@ window.PLACE_INFO = {
   },
   vironShibuya: {
     about: { zh: "宇田川町法式麵包店樓上的法式小館，以法包著名。2 樓翻新期間座位減半（2026 年 11 月起）。", en: "A French brasserie above the bakery in Udagawacho, known for its baguettes. 2F is at half capacity during renovation (from Nov 2026)." },
-    todo: [ { zh: "午餐主菜，可免費添法包（每人一份主菜）", en: "A lunch main with free baguette refills (one main per person)" } ],
-    tips: [ { zh: "12:00 後才接受預約，所以 11:15 左右排隊", en: "Bookings only from 12:00, so queue from about 11:15" }, { zh: "¥3,000 以上才收信用卡；不收 AlipayHK、Suica 或 PayPay", en: "Cards only for ¥3,000+; no AlipayHK, Suica or PayPay" }, { zh: "由八公像步行 7–8 分鐘；往 Scramble Square 約 10 分鐘", en: "7–8 minutes' walk from Hachikō; about 10 minutes to Scramble Square" } ]
+    todo: [ { zh: "21 日 12:30 四人午餐，已訂位；主菜可免費添法包", en: "Lunch for four at 12:30 on 21 Dec, booked; free baguette refills with a main" } ],
+    tips: [ { zh: "餐廳在 2 樓；樓下是麵包店", en: "The restaurant is on 2F; the bakery is downstairs" }, { zh: "入座時告知店員要趕去 SHIBUYA SKY，盡量 13:00 前離開", en: "Tell staff on arrival you need to reach SHIBUYA SKY; aim to leave by 13:00" }, { zh: "¥3,000 以上才收信用卡；不收 AlipayHK、Suica 或 PayPay", en: "Cards only for ¥3,000+; no AlipayHK, Suica or PayPay" }, { zh: "由八公像步行 7–8 分鐘；往 Scramble Square 約 10 分鐘", en: "7–8 minutes' walk from Hachikō; about 10 minutes to Scramble Square" } ]
   },
   hachiko: {
     about: { zh: "澀谷站前的忠犬八公銅像，旁邊就是全球最繁忙的十字路口之一。", en: "The bronze statue of the faithful dog Hachikō outside Shibuya Station, beside one of the world's busiest crossings." },

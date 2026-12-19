@@ -149,6 +149,7 @@ h1 { font-family: var(--f-display); font-weight: 300; font-size: var(--s-xl); le
 .flag.note .k { color: var(--bronze); }
 .flag.alert { background: var(--ochre-soft); border: 1.5px solid var(--ochre); font-weight: 600; }
 .flag.alert .k { color: var(--ochre); }
+.warn-in { display: block; margin-top: 6px; padding: 6px 9px; border-radius: 8px; background: var(--ochre-soft); border-left: 3px solid var(--ochre); font-size: .86em; font-weight: 600; }
 .chev { width: 18px; height: 18px; stroke: var(--muted); fill: none; stroke-width: 1.8; flex: none; }
 
 /* Link rows (a place, a restaurant, a hotel) */
@@ -449,10 +450,10 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   </div>
 </div>
 
-<script src="ramen.js?v=49"></script>
-<script src="trip-data.js?v=49"></script>
-<script src="place-info.js?v=49"></script>
-<script src="place-img.js?v=49"></script>
+<script src="ramen.js?v=50"></script>
+<script src="trip-data.js?v=50"></script>
+<script src="place-info.js?v=50"></script>
+<script src="place-img.js?v=50"></script>
 <script>
 (function () {
   var T = window.TRIP, INFO = window.PLACE_INFO || {}, IMG = window.PLACE_IMG || {};
@@ -576,7 +577,7 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
     var p = T.places[it.place];
     var t = it.time ? '<span class="t">' + bi(it.time) + '</span>' : '';
     var st = it.ramen && ramenById[it.ramen] && ramenById[it.ramen].book ? ramenById[it.ramen].status : it.status;
-    var inner = '<span class="w">' + t + '<b>' + (p ? bi(p) : bi(it.name)) + '</b>' + badge(st) + (it.optional ? OPT : '') + (it.sub ? '<small>' + bi(it.sub) + '</small>' : '') + stopsLine(it) + showLine(it) + '</span>';
+    var inner = '<span class="w">' + t + '<b>' + (p ? bi(p) : bi(it.name)) + '</b>' + badge(st) + (it.optional ? OPT : '') + (it.sub ? '<small>' + bi(it.sub) + '</small>' : '') + (it.warn ? '<span class="warn-in">' + bi(it.warn) + '</span>' : '') + stopsLine(it) + showLine(it) + '</span>';
     if (!p) {
       var tid = it.thumb, tim = tid && IMG[tid];
       var th = tim ? '<img class="th" src="' + esc(small(tim)) + '" alt="" loading="lazy">' : '<span class="th ph" aria-hidden="true">' + svg(it.icon || 'map') + '</span>';
