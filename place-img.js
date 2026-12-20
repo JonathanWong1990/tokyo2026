@@ -1,5 +1,6 @@
 // Photos: free-licensed from Wikimedia Commons, resized and stored in img/. Credit is shown under each photo.
 window.PLACE_IMG = {
+  shinobazu: {"src": "img/shinobazu.jpg", "by": "Real Estate Japan", "lic": "CC BY 2.0", "page": "https://commons.wikimedia.org/wiki/File:Shinobazu_no_Ike_Bentend%C5%8D_in_Ueno_Park_(50786252291).jpg"},
   sensoji: {"src": "img/sensoji.jpg", "by": "Zairon", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Senso-ji_Kaminarimon_6.jpg"},
   sumida: {"src": "img/sumida.jpg", "by": "Suicasmo", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_20170208.jpg"},
   skytree: {"src": "img/skytree.jpg", "by": "Basile Morin", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon,_Sumida-ku,_Tokyo,_Japan.jpg"},

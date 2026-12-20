@@ -68,14 +68,14 @@ window.RAMEN = {
       links: { photo: "https://tabelog.com/tokyo/A1304/A130401/13247487/dtlphotolst/1/smp2/", menu: "https://tabelog.com/tokyo/A1304/A130401/13247487/dtlmenu/photo/", listing: "https://tabelog.com/tokyo/A1304/A130401/13247487/" }
     },
     {
-      id: "gokan", place: "gokan", slot: "d26", status: "tobook",
+      id: "gokan", place: "gokan", slot: "d26", status: "booked",
       open: "2026-12-20T10:00:00+09:00", openEstimate: false,
-      meal: { zh: "26 日（六）午餐 · 四位", en: "Sat 26 Dec, lunch · four people" },
+      meal: { zh: "26 日（六）14:00 · 四位", en: "Sat 26 Dec, 14:00 · four people" },
       book: "https://www.tablecheck.com/en/shops/ramen-gokan/reserve",
       kind: { zh: "池袋 · 鹽味或醬油 · Tabelog 3.94", en: "Ikebukuro · shio or shoyu · Tabelog 3.94" },
-      how: { zh: "只接受預約。每星期日 10:00（日本）開放下星期三至日。香港時間 20 日 09:00 開放，距預定起飛只有五分鐘，請在登機前準備好。八個座位，每輪 30 分鐘，四人可能分開坐。每位 ¥390 不設退款；24 小時內取消每位另收 ¥2,000，遲到或當作取消。", en: "Reservations only. Every Sunday at 10:00 Japan time for the following Wed–Sun. That is 09:00 HK on 20 Dec, five minutes before the scheduled takeoff, so be ready before boarding. Eight seats, 30 minutes a sitting; the four of us may be seated apart. ¥390 each, non-refundable; cancelling within 24 hours costs another ¥2,000 each, and arriving late may count as cancelling." },
+      how: { zh: "已訂；已付每位 ¥390 訂位費（合共 ¥1,560，不設退款）。24 小時內取消每位另收 ¥2,000，遲到或當作取消。", en: "Booked; the ¥390-a-head booking fee is paid (¥1,560 in all, non-refundable). Cancelling within 24 hours costs another ¥2,000 each, and arriving late may count as cancelling." },
       dish: { zh: "鹽味或醬油拉麵。", en: "Shio or shoyu ramen." },
-      plan: { zh: "26 日四人在池袋午餐，再往新宿；由東京站出發需預留轉車時間。池袋站東口步行約 15 分鐘。提早十分鐘到，付現金，備千圓紙幣。如情況許可，亦可考慮 25 日四人或 27 日兩位。", en: "Lunch for four in Ikebukuro on 26 Dec, then on to Shinjuku; allow for the detour from Tokyo Station. About 15 minutes on foot from Ikebukuro East Exit. Arrive ten minutes early and pay cash with ¥1,000 notes. 25 Dec for four or 27 Dec for two are also possible if they fit." },
+      plan: { zh: "12:30 由東京站乘丸之內線往池袋，13:50 四人在店外集合。只收現金，備千圓紙幣，在售票機買票；每人一碗。午餐後乘 JR 往新宿。", en: "12:30 Marunouchi Line from Tokyo Station to Ikebukuro; all four outside the shop at 13:50. Cash only: bring ¥1,000 notes and buy tickets at the machine; one bowl each. JR to Shinjuku afterwards." },
       links: { photo: "https://tabelog.com/tokyo/A1305/A130501/13284009/dtlphotolst/1/smp2/", menu: "https://tabelog.com/tokyo/A1305/A130501/13284009/dtlmenu/photo/", listing: "https://tabelog.com/tokyo/A1305/A130501/13284009/" }
     },
     {

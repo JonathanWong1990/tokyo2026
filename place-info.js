@@ -12,7 +12,7 @@ window.PLACE_INFO = {
       { zh: "順道逛附近的傳法院通，有不少老店", en: "Browse the old shops on Denboin-dori nearby" }
     ],
     tips: [
-      { zh: "22 日上午的參觀：經雷門及仲見世通", en: "The morning visit on 22 Dec: via Kaminarimon and Nakamise" },
+      { zh: "22 日下午的參觀：經雷門及仲見世通", en: "The afternoon visit on 22 Dec: via Kaminarimon and Nakamise" },
       { zh: "免費入場。早上 9 時前人流少得多", en: "Free. Far quieter before 9am" },
       { zh: "本堂冬季約早上 6 時半開放、下午 5 時關閉；外圍範圍全日開放", en: "Main hall roughly 6:30–17:00 in winter; grounds always open" }
     ]
@@ -404,7 +404,7 @@ window.PLACE_INFO = {
       { zh: "新宿御苑散步（日間）", en: "Stroll Shinjuku Gyoen garden (daytime)" }
     ],
     tips: [
-      { zh: "26 日約 14:00 經新宿三丁目抵達，至約 19:45；店舖稍後以 Google 地圖清單整理，歌舞伎町霓虹或遊戲機可隨興", en: "On 26 Dec we arrive around 14:00 via Shinjuku-sanchome and stay until about 19:45; shops will be listed later in a Google Maps list, and Kabukicho neon or an arcade can be spontaneous" },
+      { zh: "26 日午餐後約 15:30 由池袋乘 JR 抵達，至約 19:45；歌舞伎町霓虹或遊戲機可隨興", en: "On 26 Dec we arrive around 15:30 by JR from Ikebukuro after lunch and stay until about 19:45; Kabukicho neon or an arcade as the mood takes us" },
       { zh: "車站範圍很大，與人相約時須說明在哪個出口會合", en: "The station is huge; agree on a specific exit when meeting" },
       { zh: "前往箱根的浪漫特快亦由新宿出發", en: "The Romancecar to Hakone also leaves from here" }
     ],
@@ -659,8 +659,8 @@ window.PLACE_INFO = {
   },
   vironShibuya: {
     about: { zh: "宇田川町法式麵包店樓上的法式小館，以法包著名。2 樓翻新期間座位減半（2026 年 11 月起）。", en: "A French brasserie above the bakery in Udagawacho, known for its baguettes. 2F is at half capacity during renovation (from Nov 2026)." },
-    todo: [ { zh: "21 日 12:30 四人午餐，已訂位；主菜可免費添法包", en: "Lunch for four at 12:30 on 21 Dec, booked; free baguette refills with a main" } ],
-    tips: [ { zh: "餐廳在 2 樓；樓下是麵包店", en: "The restaurant is on 2F; the bakery is downstairs" }, { zh: "入座時告知店員要趕去 SHIBUYA SKY，盡量 13:00 前離開", en: "Tell staff on arrival you need to reach SHIBUYA SKY; aim to leave by 13:00" }, { zh: "¥3,000 以上才收信用卡；不收 AlipayHK、Suica 或 PayPay", en: "Cards only for ¥3,000+; no AlipayHK, Suica or PayPay" }, { zh: "由八公像步行 7–8 分鐘；往 Scramble Square 約 10 分鐘", en: "7–8 minutes' walk from Hachikō; about 10 minutes to Scramble Square" } ]
+    todo: [ { zh: "21 日 10:00 四人早餐，不設預約", en: "Walk-in breakfast for four at 10:00 on 21 Dec" } ],
+    tips: [ { zh: "餐廳在 2 樓；人龍太長便在樓下麵包店買", en: "The restaurant is on 2F; if the queue is too long, buy from the bakery downstairs" }, { zh: "¥3,000 以上才收信用卡；不收 AlipayHK、Suica 或 PayPay", en: "Cards only for ¥3,000+; no AlipayHK, Suica or PayPay" }, { zh: "由八公像步行 7–8 分鐘；往 Scramble Square 約 10 分鐘", en: "7–8 minutes' walk from Hachikō; about 10 minutes to Scramble Square" } ]
   },
   hachiko: {
     about: { zh: "澀谷站前的忠犬八公銅像，旁邊就是全球最繁忙的十字路口之一。", en: "The bronze statue of the faithful dog Hachikō outside Shibuya Station, beside one of the world's busiest crossings." },
@@ -728,6 +728,14 @@ window.PLACE_INFO = {
     about: { zh: "河口湖站前的便利店，富士山就在屋頂後方，是有名的拍照位置。", en: "The convenience store by Kawaguchiko Station, with Mt Fuji rising behind its roof: a well-known photo spot." },
     todo: [ { zh: "買飲品小食", en: "Drinks and snacks" } ], tips: [ { zh: "只在准許的地方拍照，不要站在馬路上", en: "Take photos only where allowed, never from the road" } ]
   },
+  shinobazu: {
+    about: { zh: "上野公園內的大池塘，池中小島上有供奉弁財天的弁天堂。", en: "The large pond in Ueno Park, with Bentendō, a temple to the goddess Benzaiten, on its island." },
+    todo: [ { zh: "沿池邊短程散步", en: "A short stroll by the water" }, { zh: "過堤道到弁天堂", en: "Cross the causeway to Bentendō" } ], tips: [ { zh: "不用繞池一周；11:40 前往 JR 上野站", en: "No need to walk the full loop; head for JR Ueno by 11:40" } ]
+  },
+  tamashii: {
+    about: { zh: "萬代 TAMASHII NATIONS 的旗艦店，展示及出售模型及可動人偶。", en: "Bandai's TAMASHII NATIONS flagship, showing and selling figures and collectibles." },
+    todo: [ { zh: "看模型及可動人偶展品", en: "Browse the figure displays" } ], tips: [ { zh: "近秋葉原站電氣街口；午餐延誤便略過", en: "Near Akihabara's Electric Town exit; skip if lunch runs late" } ]
+  },
   gokan: {
     about: { zh: "池袋的拉麵店，只接受預約，八個座位。", en: "A reservation-only ramen counter in Ikebukuro with eight seats." },
     todo: [ { zh: "鹽味或醬油拉麵", en: "Shio or shoyu ramen" } ],
@@ -791,7 +799,7 @@ window.PLACE_INFO = {
     todo: [ { zh: "晚餐前在庭園散步看光影作品", en: "A walk through the lit garden before dinner" } ],
     tips: [
       { zh: "由大手門入場；門票按半小時時段發售，時段是加入排隊的時間", en: "Enter at Otemon Gate; tickets are sold in half-hour slots, which tell you when to join the entry queue" },
-      { zh: "22 日目標 18:30 到達，19:40 前離開往銀座晚餐；未訂票", en: "On 22 Dec, aim to arrive 18:30 and leave by 19:40 for dinner in Ginza; not booked" },
+      { zh: "22 日 18:00–18:30 入場，四人，已訂票；約 19:30 離開往銀座晚餐", en: "Entry 18:00–18:30 on 22 Dec for all four, booked; leave about 19:30 for dinner in Ginza" },
       { zh: "開放至 21:15", en: "Open until 21:15" }
     ]
   },
@@ -803,7 +811,7 @@ window.PLACE_INFO = {
   berrick: {
     about: { zh: "橫濱山手的元町公園一帶保留多座西洋館，貝里克廳是其中最大的一座，附近還有艾利斯曼邸及山手 234 番館。", en: "Motomachi Park in Yokohama's Yamate area is surrounded by Western-style houses; Berrick Hall is the largest, with the Ehrismann Residence and Yamate 234 nearby." },
     todo: [ { zh: "參觀貝里克廳及附近西洋館", en: "Visit Berrick Hall and the houses nearby" } ],
-    tips: [ { zh: "屬 26 日橫濱後備行程", en: "Part of the 26 Dec Yokohama backup" } ]
+    tips: []
   },
   shibuyaSky: {
     about: { zh: "澀谷 Scramble Square 頂層的露天觀景台，高約 229 米，可俯瞰澀谷十字路口及整個東京。", en: "An open-air rooftop deck on top of Shibuya Scramble Square, about 229m up, looking down on the Scramble Crossing and across Tokyo." },
