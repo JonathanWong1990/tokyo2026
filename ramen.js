@@ -9,7 +9,7 @@ window.RAMEN = {
   slots: [
     { id: "d22", date: "2026-12-22", label: { zh: "22 日午餐 · 二選一", en: "Lunch, 22 Dec · one of two" } },
     { id: "d25", date: "2026-12-25", label: { zh: "25 日午餐 · 二選一", en: "Lunch, 25 Dec · one of two" } },
-    { id: "d26", date: "2026-12-26", label: { zh: "26 日午餐 · 二選一", en: "Lunch, 26 Dec · one of two" } },
+    { id: "d26", date: "2026-12-26", label: { zh: "26 日午餐", en: "Lunch, 26 Dec" } },
     { id: "d29", date: "2026-12-29", label: { zh: "29 日午餐 · John 與 Vanjai", en: "Lunch, 29 Dec · John and Vanjai" } }
   ],
   shops: [
@@ -46,14 +46,14 @@ window.RAMEN = {
       links: { photo: "https://tabelog.com/tokyo/A1301/A130101/13218425/dtlphotolst/1/smp2/", menu: "https://tabelog.com/tokyo/A1301/A130101/13218425/dtlmenu/photo/", listing: "https://tabelog.com/tokyo/A1301/A130101/13218425/" }
     },
     {
-      id: "hachigo", place: "hachigo", slot: "d26", status: "tobook",
+      id: "hachigo", place: "hachigo", slot: "d26", status: "missed",
       open: "2026-12-19T09:00:00+09:00", openEstimate: false,
       meal: { zh: "26 日（六）12:00 · 四位", en: "Sat 26 Dec, 12:00 · four people" },
       book: "https://www.tablecheck.com/en/shops/ginza-hachigou/reserve",
       kind: { zh: "東銀座 · 中華そば · Tabelog 3.95", en: "Higashi-Ginza · chūka soba · Tabelog 3.95" },
       how: { zh: "每星期六 09:00（日本）開放下星期二至日；預約時段 12:00–16:00，11:00 起另有現場輪候。座位限時 30 分鐘。27 日同時開放，可一併查看，但須預留往機場的時間。", en: "Every Saturday at 09:00 Japan time for the following Tue–Sun. Booked slots 12:00–16:00; walk-up from 11:00. Seats are for 30 minutes. 27 Dec opens at the same time and can be checked too, allowing time to reach the airport." },
       dish: { zh: "中華そば的清湯借鑑法式高湯，不另加醬汁調味；選原味最能嚐到湯底。", en: "The chūka soba's clear broth borrows from French stock, with no separate tare; the classic bowl shows it best." },
-      plan: { zh: "皇居東御苑、東京站之後的午餐，再往新宿。", en: "Lunch after the East Gardens and Tokyo Station, then on to Shinjuku." },
+      plan: { zh: "未能訂到 26 日四人座位。", en: "Could not get a table for four on 26 Dec." },
       links: { photo: "https://tabelog.com/tokyo/A1301/A130101/13228602/dtlphotolst/1/smp2/", menu: "https://katsumoto-japan.com/ja/ginza_hachigou.html", listing: "https://tabelog.com/tokyo/A1301/A130101/13228602/" }
     },
     {
@@ -70,12 +70,12 @@ window.RAMEN = {
     {
       id: "gokan", place: "gokan", slot: "d26", status: "tobook",
       open: "2026-12-20T10:00:00+09:00", openEstimate: false,
-      meal: { zh: "26 日（六）午餐 · 四位（如未訂到八五）", en: "Sat 26 Dec, lunch · four people (if Hachigō falls through)" },
+      meal: { zh: "26 日（六）午餐 · 四位", en: "Sat 26 Dec, lunch · four people" },
       book: "https://www.tablecheck.com/en/shops/ramen-gokan/reserve",
       kind: { zh: "池袋 · 鹽味或醬油 · Tabelog 3.94", en: "Ikebukuro · shio or shoyu · Tabelog 3.94" },
       how: { zh: "只接受預約。每星期日 10:00（日本）開放下星期三至日。香港時間 20 日 09:00 開放，距預定起飛只有五分鐘，請在登機前準備好。八個座位，每輪 30 分鐘，四人可能分開坐。每位 ¥390 不設退款；24 小時內取消每位另收 ¥2,000，遲到或當作取消。", en: "Reservations only. Every Sunday at 10:00 Japan time for the following Wed–Sun. That is 09:00 HK on 20 Dec, five minutes before the scheduled takeoff, so be ready before boarding. Eight seats, 30 minutes a sitting; the four of us may be seated apart. ¥390 each, non-refundable; cancelling within 24 hours costs another ¥2,000 each, and arriving late may count as cancelling." },
       dish: { zh: "鹽味或醬油拉麵。", en: "Shio or shoyu ramen." },
-      plan: { zh: "如未訂到八五，26 日四人在池袋午餐，再往新宿；由東京站出發需預留轉車時間。池袋站東口步行約 15 分鐘。提早十分鐘到，付現金，備千圓紙幣。如情況許可，亦可考慮 25 日四人或 27 日兩位。", en: "If Hachigō falls through, lunch for four in Ikebukuro on 26 Dec, then on to Shinjuku; allow for the detour from Tokyo Station. About 15 minutes on foot from Ikebukuro East Exit. Arrive ten minutes early and pay cash with ¥1,000 notes. 25 Dec for four or 27 Dec for two are also possible if they fit." },
+      plan: { zh: "26 日四人在池袋午餐，再往新宿；由東京站出發需預留轉車時間。池袋站東口步行約 15 分鐘。提早十分鐘到，付現金，備千圓紙幣。如情況許可，亦可考慮 25 日四人或 27 日兩位。", en: "Lunch for four in Ikebukuro on 26 Dec, then on to Shinjuku; allow for the detour from Tokyo Station. About 15 minutes on foot from Ikebukuro East Exit. Arrive ten minutes early and pay cash with ¥1,000 notes. 25 Dec for four or 27 Dec for two are also possible if they fit." },
       links: { photo: "https://tabelog.com/tokyo/A1305/A130501/13284009/dtlphotolst/1/smp2/", menu: "https://tabelog.com/tokyo/A1305/A130501/13284009/dtlmenu/photo/", listing: "https://tabelog.com/tokyo/A1305/A130501/13284009/" }
     },
     {

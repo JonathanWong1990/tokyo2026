@@ -18,7 +18,7 @@
 //   leg dur:    "80 min", "~40m", "~45–60m" (~ = approx, shown as 約), "2.5h"
 
 window.TRIP = {
-  version: 50,
+  version: 51,
   updated: "2026-12-18",
   status: { zh: "計劃中 · 東京酒店及富士住宿已訂", en: "Still planning · Tokyo hotel and Fuji stay booked" },
   base: "blossom",
@@ -339,7 +339,7 @@ window.TRIP = {
           { label: { zh: "主要：皇居、東京站及新宿", en: "Plan: the Imperial Palace, Tokyo Station and Shinjuku" }, items: [
             { time: { zh: "09:30–10:45", en: "09:30–10:45" }, place: "eastgardens", sub: { zh: "由酒店乘的士到大手門", en: "Taxi from the hotel to Ōte-mon" } },
             { time: { zh: "約 11:05", en: "About 11:05" }, place: "marunouchi", sub: { zh: "步行至東京站丸之內側，看紅磚站舍", en: "Walk to the Marunouchi side for the red-brick facade" } },
-            { time: { zh: "12:00", en: "12:00" }, place: "hachigo", sub: { zh: "四人拉麵午餐；如未訂到，可改訂池袋 Japanese Ramen 五感（之後往新宿），或在八重洲一帶午餐", en: "Ramen lunch for four. If not booked, try Japanese Ramen Gokan in Ikebukuro (then on to Shinjuku), or eat around Yaesu" }, status: "tobook", ramen: "hachigo" },
+            { time: { zh: "約 12:00", en: "About 12:00" }, name: { zh: "午餐（未定）", en: "Lunch (open)" }, sub: { zh: "在東京站或八重洲一帶午餐，再往新宿；如訂到池袋 Japanese Ramen 五感，則改往池袋", en: "Eat around Tokyo Station or Yaesu, then on to Shinjuku. If Japanese Ramen Gokan in Ikebukuro is booked, go there instead" }, thumb: "marunouchi", icon: "food" },
             { time: { zh: "約 13:30", en: "About 13:30" }, name: { zh: "丸之內線往新宿三丁目", en: "Marunouchi Line to Shinjuku-sanchome" }, sub: { zh: "目標約 14:00 抵達", en: "Aiming to arrive around 14:00" }, thumb: "shinjuku" },
             { time: { zh: "約 14:00–19:45", en: "About 14:00–19:45" }, place: "shinjuku", sub: { zh: "購物及夜間散步；歌舞伎町霓虹或遊戲機可隨興", en: "Shopping and an evening walk; Kabukicho neon or an arcade, as the mood takes us" } },
             { time: { zh: "約 19:45", en: "About 19:45" }, name: { zh: "由新宿出發往 Bia", en: "Leave Shinjuku for Bia" }, sub: { zh: "乘的士或鐵路；19:45 為出發目標，已預留緩衝", en: "Taxi or train; 19:45 is a departure target with buffer built in" }, thumb: "bia", icon: "taxi" }
