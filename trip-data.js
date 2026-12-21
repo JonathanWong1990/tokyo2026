@@ -18,8 +18,8 @@
 //   leg dur:    "80 min", "~40m", "~45–60m" (~ = approx, shown as 約), "2.5h"
 
 window.TRIP = {
-  version: 52,
-  updated: "2026-12-18",
+  version: 53,
+  updated: "2026-12-22",
   status: { zh: "計劃中 · 東京酒店及富士住宿已訂", en: "Still planning · Tokyo hotel and Fuji stay booked" },
   base: "blossom",
   start: "2026-12-20",
@@ -29,6 +29,11 @@ window.TRIP = {
 
   places: {
     // A · Old Tokyo
+    ginzaMitsu: {"zh": "銀座三越", "en": "Ginza Mitsukoshi", "ja": "銀座三越", "q": "銀座三越 銀座4丁目", "url": "https://www.mistore.jp/store/ginza.html"},
+    ginzaSix: {"zh": "GINZA SIX", "en": "GINZA SIX", "ja": "ギンザ シックス", "q": "GINZA SIX 銀座6丁目", "url": "https://ginza6.tokyo/shops/"},
+    kaminarimon: {"zh": "雷門", "en": "Kaminarimon Gate", "ja": "浅草寺 雷門", "q": "浅草寺 雷門"},
+    sampleya: {"zh": "元祖食品模型店（合羽橋）", "en": "Ganso Shokuhin Sample-ya", "ja": "元祖食品サンプル屋 合羽橋店", "q": "元祖食品サンプル屋 合羽橋店", "url": "https://www.ganso-sample.com/shop/kappabashi/"},
+    kikumaru: {"zh": "甘味茶房 菊丸", "en": "Kikumaru", "ja": "甘味茶房 菊丸", "q": "甘味茶房 菊丸 西浅草2-4-1", "url": "https://kanmidokoro-kikumaru.com/menu/"},
     shinobazu: { zh: "上野不忍池・弁天堂", en: "Shinobazu Pond and Bentendō, Ueno", ja: "不忍池弁天堂", q: "Shinobazunoike Bentendo", addr: "東京都台東区上野公園2-1" },
     tamashii:  { zh: "TAMASHII NATIONS STORE TOKYO", en: "TAMASHII NATIONS STORE TOKYO", ja: "TAMASHII NATIONS STORE TOKYO（秋葉原）", q: "TAMASHII NATIONS STORE TOKYO Akihabara", url: "https://tamashii.jp/tamashii_nations_store_tokyo/" },
     sensoji:   { zh: "淺草寺", en: "Senso-ji, Asakusa", ja: "浅草寺", q: "Senso-ji Temple" },
@@ -249,17 +254,21 @@ window.TRIP = {
         { name: { zh: "Kith", en: "Kith" }, sub: { zh: "宮下公園北，Tower Records 隔鄰", en: "Miyashita Park North, next to Tower Records" }, thumb: "shibuya", icon: "map" },
         { place: "timburton", sub: { zh: "John 與 Vanjai 晚上的另一選擇（見 28 日）", en: "An evening alternative for John and Vanjai (see 28 Dec)" }, status: "tobook" }
       ] },
-    { date: "2026-12-22", who: "all", title: { zh: "上野、本田拉麵、淺草寺、合羽橋、teamLab 濱離宮及北福", en: "Ueno, Honda ramen, Senso-ji, Kappabashi, teamLab Hama-rikyu and Kitafuku" },
+    { date: "2026-12-22", who: "all", title: { zh: "銀座、本田拉麵、淺草寺、合羽橋、teamLab 濱離宮及北福", en: "Ginza, Honda ramen, Senso-ji, Kappabashi, teamLab Hama-rikyu and Kitafuku" },
       items: [
-        { time: { zh: "10:00", en: "10:00" }, name: { zh: "由酒店出發往上野", en: "Leave the hotel for Ueno" }, sub: { zh: "由新橋乘銀座線往上野，或乘的士到不忍池", en: "Ginza Line from Shimbashi to Ueno, or a taxi to Shinobazu Pond" }, thumb: "blossom", icon: "taxi" },
-        { time: { zh: "10:35–11:40", en: "10:35–11:40" }, place: "shinobazu", sub: { zh: "池邊短程散步及弁天堂，不用繞池一周", en: "A short waterside stroll and Bentendō; no need to walk the full loop" } },
-        { time: { zh: "11:40", en: "11:40" }, name: { zh: "步行至 JR 上野站，乘兩個站到秋葉原", en: "Walk to JR Ueno, two stops to Akihabara" }, sub: { zh: "目標 12:15 到本田", en: "Aim to reach Honda by 12:15" }, thumb: "honda", icon: "map" },
+        {"time": {"zh": "09:50", "en": "09:50"}, "sub": {"zh": "由酒店出發，目標 10:00 到達。", "en": "Leave the hotel and aim to arrive by 10:00."}, "name": {"zh": "乘的士往銀座三越", "en": "Taxi to Ginza Mitsukoshi"}, "thumb": "blossom", "icon": "taxi"},
+        {"time": {"zh": "10:00–10:45", "en": "10:00–10:45"}, "place": "ginzaMitsu", "sub": {"zh": "逛地庫美食部及化妝品專櫃，然後沿中央通向南步行約五分鐘。", "en": "Browse the food halls and cosmetics, then walk south along Chuo-dori for about five minutes."}},
+        {"time": {"zh": "10:50–11:40", "en": "10:50–11:40"}, "place": "ginzaSix", "sub": {"zh": "逛名店及六樓蔦屋書店，11:40 到樓下會合。", "en": "Browse the boutiques and Tsutaya Books on 6F. Meet downstairs at 11:40."}},
+        {"time": {"zh": "11:45", "en": "11:45"}, "sub": {"zh": "目標 12:15 到達麵處本田，近 JR 秋葉原站中央閘口。", "en": "Aim to reach Honda by 12:15, near the JR Akihabara Central Gate."}, "name": {"zh": "乘的士往秋葉原", "en": "Taxi to Akihabara"}, "thumb": "honda", "icon": "taxi"},
         { time: { zh: "12:30", en: "12:30" }, place: "honda", sub: { zh: "四人；已付優先入場費。到達後直接向職員報到，入座仍可能要等候", en: "All four; priority fee paid. Go straight to the staff on arrival; there may still be a short wait" }, status: "booked", ramen: "honda" },
-        { time: { zh: "13:20–13:45", en: "13:20–13:45" }, place: "tamashii", sub: { zh: "電氣街口附近；午餐延誤便略過", en: "Near the Electric Town exit; skip if lunch runs late" }, optional: true },
-        { time: { zh: "13:45", en: "13:45" }, name: { zh: "乘的士往雷門", en: "Taxi to Kaminarimon" }, thumb: "sensoji", icon: "taxi" },
-        { time: { zh: "14:10–15:00", en: "14:10–15:00" }, place: "sensoji", sub: { zh: "雷門、仲見世通及淺草寺，之後向西步行往合羽橋", en: "Kaminarimon, Nakamise and the temple, then walk west to Kappabashi" } },
-        { time: { zh: "15:20–16:50", en: "15:20–16:50" }, place: "kappabashi", sub: { zh: "元祖食品サンプル屋（食物模型店）及廚具店，一路向南逛往田原町", en: "Ganso Shokuhin Sample-ya (replica food) and kitchenware shops, working south toward Tawaramachi" } },
-        { time: { zh: "16:50", en: "16:50" }, name: { zh: "由田原町乘銀座線往新橋", en: "Ginza Line from Tawaramachi to Shimbashi" }, sub: { zh: "再步行至濱離宮恩賜庭園大手門", en: "Then walk to the Otemon Gate of Hama-rikyu Gardens" }, thumb: "hamarikyuTl", icon: "map" },
+        {"time": {"zh": "13:20–13:45", "en": "13:20–13:45"}, "place": "tamashii", "sub": {"zh": "由本田步行約五分鐘至電氣街口附近。午餐如有延誤，請縮短逗留時間。", "en": "Walk about five minutes from Honda towards the Electric Town exit. Keep the visit short if lunch runs late."}},
+        {"time": {"zh": "13:45", "en": "13:45"}, "sub": {"zh": "約 14:05 到達，從大紅燈籠下出發。", "en": "Aim to arrive around 14:05 and start at the red lantern."}, "name": {"zh": "乘的士往淺草雷門", "en": "Taxi to Kaminarimon"}, "thumb": "sensoji", "icon": "taxi", "stops": ["kaminarimon"]},
+        {"time": {"zh": "14:05–14:45", "en": "14:05–14:45"}, "place": "sensoji", "sub": {"zh": "由雷門沿仲見世通步行至寶藏門及本堂。", "en": "Walk from Kaminarimon along Nakamise to Hozomon and the main hall."}},
+        {"time": {"zh": "14:50–15:10", "en": "14:50–15:10"}, "place": "suzukien", "sub": {"zh": "本堂後方步行約五分鐘。等候超過十分鐘便略過，直接往合羽橋。", "en": "About five minutes behind the main hall. Skip the gelato if the wait exceeds ten minutes and head straight to Kitchen Street."}, "optional": true},
+        {"time": {"zh": "15:10", "en": "15:10"}, "sub": {"zh": "向西步行約二十分鐘，先到合羽橋十字路口附近的食品模型店。", "en": "Walk west for about 20 minutes to the replica food shop near Kappabashi crossing."}, "name": {"zh": "步行往合羽橋", "en": "Walk to Kappabashi"}, "thumb": "kappabashi", "icon": "map"},
+        {"time": {"zh": "15:30–16:10", "en": "15:30–16:10"}, "place": "kappabashi", "sub": {"zh": "先看食品模型，再沿道具街向南逛廚具及餐具店，預留數分鐘步行至菊丸。", "en": "Start with replica food, then browse cookware and ceramics heading south. Allow a few minutes to walk to Kikumaru."}, "stops": ["sampleya"]},
+        {"time": {"zh": "16:10–16:45", "en": "16:10–16:45"}, "place": "kikumaru", "sub": {"zh": "坐下休息，品嚐抹茶芭菲。只收現金。若 16:20 仍未入座便略過。", "en": "Rest over a matcha parfait. Cash only. Skip if the four of us cannot sit down by 16:20."}, "optional": true},
+        {"time": {"zh": "16:45", "en": "16:45"}, "sub": {"zh": "最遲 16:45 出發，步行至田原町站，乘銀座線到新橋，再步行至濱離宮恩賜庭園大手門。", "en": "Leave by 16:45. Walk to Tawaramachi Station, take the Ginza Line to Shimbashi and walk to Otemon Gate."}, "name": {"zh": "前往濱離宮恩賜庭園", "en": "Head to Hama-rikyu Gardens"}, "thumb": "hamarikyuTl", "icon": "map"},
         { time: { zh: "18:00–18:30 入場", en: "Entry 18:00–18:30" }, place: "hamarikyuTl", sub: { zh: "四人一同入場；不可再次進場", en: "All four enter together; no re-entry" }, status: "booked", show: { zh: "17:30 起，用 Vanjai 的手機開 teamLab 確認電郵，按門票連結，再按「チケット表示」。先給職員看畫面，再按圓圈兩次", en: "From 17:30, open the teamLab confirmation email on Vanjai's phone, tap the ticket link, then チケット表示 (show ticket). Show staff the screen first, then tap the circle twice" } },
         { time: { zh: "約 19:30", en: "About 19:30" }, name: { zh: "離開前往晚餐", en: "Leave for dinner" }, thumb: "kitafuku", icon: "taxi" },
         { time: { zh: "20:30", en: "20:30" }, place: "kitafuku", sub: { zh: "四人", en: "Four people" }, status: "booked" }

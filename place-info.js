@@ -3,6 +3,11 @@
 // Keep facts general and stable; date-specific hours belong in trip-data.js notes.
 
 window.PLACE_INFO = {
+  ginzaMitsu: {"about": {"zh": "地庫美食部有日式糕點、茶葉及清酒。", "en": "Browse Japanese sweets, tea and sake in the basement food halls."}, "tips": [{"zh": "化妝品在地庫一樓。沿中央通向南步行約五分鐘到 GINZA SIX。", "en": "Cosmetics are on B1. Walk south along Chuo-dori for about five minutes to GINZA SIX."}]},
+  ginzaSix: {"about": {"zh": "中央通的購物中心，設有名店及銀座蔦屋書店。", "en": "A shopping centre on Chuo-dori with designer boutiques and Ginza Tsutaya Books."}, "tips": [{"zh": "六樓蔦屋書店有藝術書籍和文具。", "en": "Visit Tsutaya Books on 6F for art books and stationery."}]},
+  kaminarimon: {"about": {"zh": "淺草寺南面的入口，門前掛有大紅燈籠。", "en": "The southern gate of Senso-ji, with its giant red lantern."}, "tips": [{"zh": "穿過雷門，沿仲見世通前往本堂。", "en": "Walk through the gate and follow Nakamise to the main hall."}]},
+  sampleya: {"about": {"zh": "店內有仿真食物模型及小巧手信。", "en": "Look for realistic replica food and miniature souvenirs."}, "tips": [{"zh": "由合羽橋十字路口向南逛廚具店。", "en": "Browse kitchenware shops south of the Kappabashi crossing."}]},
+  kikumaru: {"about": {"zh": "合羽橋附近的小店，供應日式甜品。", "en": "A small Japanese dessert café near Kitchen Street."}, "tips": [{"zh": "可選濃抹茶或焙茶芭菲。只收現金，步行至田原町站約五至七分鐘。", "en": "Try a matcha or hojicha parfait. Cash only. Allow five to seven minutes to walk to Tawaramachi Station."}]},
   sensoji: {
     about: { zh: "東京最古老的寺廟，入口是掛著大紅燈籠的「雷門」。從雷門走到本堂，沿途兩旁是老街小吃店。", en: "Tokyo's oldest temple. You enter through Kaminarimon, the gate with the giant red lantern, then walk a street of old snack shops to the main hall." },
     todo: [
@@ -588,7 +593,6 @@ window.PLACE_INFO = {
       { zh: "陶瓷碗碟及筷子", en: "Ceramic bowls, plates and chopsticks" }
     ],
     tips: [
-      { zh: "24 日以外的主要停留點：約 13:00–15:00，約兩小時，可多逛；店舖約 10:00–17:00 營業", en: "A main stop on 22 Dec: about 13:00–15:00, two hours with room to linger; shops open about 10:00–17:00" },
       { zh: "多數店舖約 10:00–17:00 營業，部分星期日休息", en: "Most shops open about 10:00–17:00; some close on Sundays" },
       { zh: "由淺草寺步行約 15 分鐘", en: "About 15 minutes on foot from Senso-ji" }
     ]
@@ -734,7 +738,7 @@ window.PLACE_INFO = {
   },
   tamashii: {
     about: { zh: "萬代 TAMASHII NATIONS 的旗艦店，展示及出售模型及可動人偶。", en: "Bandai's TAMASHII NATIONS flagship, showing and selling figures and collectibles." },
-    todo: [ { zh: "看模型及可動人偶展品", en: "Browse the figure displays" } ], tips: [ { zh: "近秋葉原站電氣街口；午餐延誤便略過", en: "Near Akihabara's Electric Town exit; skip if lunch runs late" } ]
+    todo: [ { zh: "看模型及可動人偶展品", en: "Browse the figure displays" } ], tips: [ { zh: "近秋葉原站電氣街口；13:45 乘的士往雷門", en: "Near Akihabara's Electric Town exit; take a taxi to Kaminarimon at 13:45" } ]
   },
   gokan: {
     about: { zh: "池袋的拉麵店，只接受預約，八個座位。", en: "A reservation-only ramen counter in Ikebukuro with eight seats." },

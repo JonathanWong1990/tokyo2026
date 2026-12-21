@@ -19,9 +19,9 @@ window.RAMEN = {
       meal: { zh: "22 日（二）12:30 · 四位（已付優先費 ¥2,000）", en: "Tue 22 Dec, 12:30 · four people (¥2,000 priority fee paid)" },
       book: "https://www.tablecheck.com/en/shops/mendokoro-honda-akihabara/reserve",
       kind: { zh: "秋葉原 · 醬油 · Tabelog 3.81", en: "Akihabara · shoyu · Tabelog 3.81" },
-      how: { zh: "登記四人「優先入場」，七天前開放；開放時刻未公布，零時未見可在早上再查。入座仍可能要等候。", en: "Register priority entry for four, seven days ahead. The release hour is unpublished; if nothing shows at midnight, check again in the morning. There may still be a wait." },
+      how: {"zh": "已付四人優先入場費。到達後請直接向職員報到，仍可能需要等候。", "en": "Priority entry is paid for four. Check in with staff on arrival. There may still be a wait."},
       dish: { zh: "特製醬油拉麵是醬油清湯；招牌「醤油つけ」是醬油沾麵，獲 TRY 獎項。", en: "Tokusei shoyu for a soy-seasoned clear broth; the shoyu tsuke dipping noodles won a TRY award." },
-      plan: { zh: "淺草寺 → 11:45 乘的士，約 12:15 到 → 12:30 午餐，到達後直接向職員報到 → 淺草橋手作店（可選）→ 合羽橋。", en: "Senso-ji → taxi at 11:45, arriving about 12:15 → lunch at 12:30; go straight to the staff on arrival → Asakusabashi craft shops (optional) → Kappabashi." },
+      plan: {"zh": "11:45 從銀座乘的士出發，目標 12:15 到達。12:30 午餐後步行至 TAMASHII NATIONS，13:45 乘的士往雷門。", "en": "Leave Ginza by taxi at 11:45 and aim to arrive at 12:15. After the 12:30 lunch, walk to TAMASHII NATIONS. Take a taxi to Kaminarimon at 13:45."},
       links: { photo: "https://tokyoramenoftheyear.com/ja/ramen/ramen-00129", menu: "https://tabelog.com/tokyo/A1310/A131001/13246285/dtlmenu/photo/", listing: "https://tabelog.com/tokyo/A1310/A131001/13246285/" }
     },
     {
