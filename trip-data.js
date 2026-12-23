@@ -18,7 +18,7 @@
 //   leg dur:    "80 min", "~40m", "~45–60m" (~ = approx, shown as 約), "2.5h"
 
 window.TRIP = {
-  version: 54,
+  version: 55,
   updated: "2026-12-23",
   status: { zh: "計劃中 · 東京酒店及富士住宿已訂", en: "Still planning · Tokyo hotel and Fuji stay booked" },
   base: "blossom",
@@ -192,6 +192,7 @@ window.TRIP = {
     oshino:    { zh: "忍野八海", en: "Oshino Hakkai", ja: "忍野八海", q: "Oshino Hakkai" },
     yamanaka:  { zh: "山中湖", en: "Lake Yamanaka", ja: "山中湖", q: "Lake Yamanaka Hirano lakeside" },
     fujiTerrace: { zh: "富士山站天台觀景台", en: "Fujisan Rooftop Terrace", ja: "富士山駅 Q-STA 6階 展望デッキ", addr: "山梨県富士吉田市上吉田2-5-1", q: "富士山駅 Q-STA 富士山展望デッキ", url: "https://www.q-sta.jp/shop/6f03.html" },
+    sakurai: { zh: "櫻井烏冬", en: "Sakurai Udon", ja: "桜井うどん", kana: "さくらいうどん", addr: "山梨県富士吉田市下吉田5-1-33", drop: "小池時計店の近くの桜井うどんまでお願いします。", q: "桜井うどん 山梨県富士吉田市下吉田5-1-33", url: "https://tabelog.com/yamanashi/A1903/A190301/19000357/" },
     togawa:    { addr: "山梨県富士吉田市上吉田2-5-1", zh: "吉田うどん とがわ", en: "Yoshida Udon Togawa", ja: "吉田うどん とがわ（Q-STA B1）", q: "吉田うどん とがわ Q-STA", url: "https://q-sta.jp/shop/b101.html" },
     onda:      { zh: "Pizzeria Onda", en: "Pizzeria Onda", ja: "ピッツェリア オンダ", q: "Pizzeria Onda Kawaguchiko", url: "https://tabelog.com/yamanashi/A1903/A190303/19011964/" },
     sanrokuen: { zh: "山麓園", en: "Sanrokuen", ja: "山麓園", q: "山麓園 河口湖", url: "https://kawaguchiko-sanrokuen.com/" },
@@ -282,9 +283,18 @@ window.TRIP = {
         { time: { zh: "10:30–12:17", en: "10:30–12:17" }, name: { zh: "富士回遊 15 號：新宿 → 富士山站", en: "Fuji Excursion 15: Shinjuku → Fujisan Station" }, sub: { zh: "已訂位；10 號月台", en: "Booked; platform 10" }, status: "booked", thumb: "fujisanstation" },
         { time: { zh: "12:17", en: "12:17" }, place: "fujisanstation", sub: { zh: "先找儲物櫃寄存行李，拍下櫃號。回程車票及貴重物品隨身攜帶。", en: "Store bags in station lockers if available. Photograph the locker number. Keep return tickets and valuables with you." } },
         { time: { zh: "12:30–12:45", en: "12:30–12:45" }, place: "fujiTerrace", sub: { zh: "車站大樓 Q-STA 六樓，免費入場。先看看能否看見富士山。", en: "Free entry on 6F of Q-STA in the station building. Check whether Mt Fuji is visible." } },
-        { time: { zh: "12:45–13:25", en: "12:45–13:25" }, place: "togawa", sub: { zh: "到 Q-STA 地庫一樓吃吉田烏冬，現場入座。", en: "Yoshida udon on B1 of Q-STA. Walk in for lunch." } },
-        { type: "note", text: { zh: "如富士山被雲遮蓋、沒有空櫃或大家想休息，午餐後可略過本町。取齊行李後，13:00 起可致電旅館安排接送。", en: "If Fuji is hidden, lockers are full or everyone wants a rest, skip Honchō. Collect all bags after lunch and call for the hotel shuttle from 13:00." } },
-        { time: { zh: "13:30", en: "13:30" }, name: { zh: "乘的士往下吉田觀光案內所", en: "Taxi to Shimoyoshida Tourist Information Center" }, sub: { zh: "在本町二丁目交通燈附近下車。下車前與司機商量 14:10 回程的上車地點。", en: "Get out near the Honchō 2-chōme lights. Ask the driver about a 14:10 pickup and agree on a meeting point." }, taxiTo: "honcho", thumb: "honcho", optional: true },
+        { type: "branches", mode: "or", head: { zh: "午餐二選一", en: "Choose one lunch" }, options: [
+          { label: { zh: "櫻井烏冬，再步行至本町拍照", en: "Sakurai Udon and a walk to the Fuji photo spot" }, items: [
+            { time: { zh: "12:45", en: "12:45" }, name: { zh: "乘的士往櫻井烏冬", en: "Taxi to Sakurai Udon" }, taxiTo: "sakurai", sub: { zh: "可先與司機商量 14:10 在下吉田觀光案內所附近接載大家回站。", en: "Ask whether the driver can pick you up near Shimoyoshida Tourist Information Center at 14:10." } },
+            { time: { zh: "12:55–13:25", en: "12:55–13:25" }, place: "sakurai", sub: { zh: "食べログ 3.62。只收現金。可選熱湯烏冬或冷烏冬配蘸汁。14:30 關門，售完即止。", en: "Tabelog 3.62. Cash only. Hot soup or cold dipping udon. Closes at 14:30 or when sold out." } },
+            { time: { zh: "13:25–13:40", en: "13:25–13:40" }, name: { zh: "步行至本町二丁目", en: "Walk to Honchō 2-chōme" }, sub: { zh: "經小池時計店返回本町通，沿下坡走向下吉田觀光案內所。預留約 10 至 15 分鐘。回頭便是富士山方向。", en: "Return to Honcho Street at Koike Clock Shop. Allow 10–15 minutes downhill toward Shimoyoshida Tourist Information Center. Look back for Fuji." }, stops: ["honcho"] }
+          ] },
+          { label: { zh: "後備方案：在車站吃烏冬", en: "Backup lunch at the station" }, backup: true, items: [
+            { time: { zh: "12:45–13:25", en: "12:45–13:25" }, place: "togawa", sub: { zh: "到 Q-STA 地庫一樓吃吉田烏冬，現場入座。", en: "Yoshida udon on B1 of Q-STA. Walk in for lunch." } },
+            { type: "note", text: { zh: "如富士山被雲遮蓋、沒有空櫃或大家想休息，午餐後可略過本町。取齊行李後，13:00 起可致電旅館安排接送。", en: "If Fuji is hidden, lockers are full or everyone wants a rest, skip Honchō. Collect all bags after lunch and call for the hotel shuttle from 13:00." } },
+            { time: { zh: "13:30", en: "13:30" }, name: { zh: "乘的士往下吉田觀光案內所", en: "Taxi to Shimoyoshida Tourist Information Center" }, sub: { zh: "在本町二丁目交通燈附近下車。下車前與司機商量 14:10 回程的上車地點。", en: "Get out near the Honchō 2-chōme lights. Ask the driver about a 14:10 pickup and agree on a meeting point." }, taxiTo: "honcho", thumb: "honcho", optional: true },
+          ] }
+        ] },
         { time: { zh: "13:40–14:10", en: "13:40–14:10" }, place: "honcho", optional: true, sub: { zh: "在人行道上拍攝富士山與老店招牌。有時間可到西裏小巷走走，再回到約定地點。", en: "Photograph Fuji above the old shop signs from the pavement. Peek into Nishiura if time allows, then return to the pickup point." } },
         { time: { zh: "14:10–14:25", en: "14:10–14:25" }, name: { zh: "乘的士返回富士山站", en: "Taxi back to Fujisan Station" }, sub: { zh: "先取回儲物櫃內所有行李，再致電旅館。", en: "Empty the lockers before calling the hotel." }, taxiTo: "fujisanstation", thumb: "fujisanstation", optional: true },
         { time: { zh: "約 14:25", en: "About 14:25" }, name: { zh: "致電旅館安排免費接送", en: "Call for the free hotel shuttle" }, sub: { zh: "13:00–18:00 可致電 0555-22-3168，告知訂房姓名及四位乘客，在站前紅色鳥居旁等候。", en: "Call 0555-22-3168 between 13:00 and 18:00. Give the reservation name and party of four. Wait by the red torii outside the station." }, call: "0555223168", thumb: "fujisanstation" },

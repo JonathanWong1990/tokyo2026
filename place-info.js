@@ -715,6 +715,11 @@ window.PLACE_INFO = {
     todo: [ { zh: "可查詢 Poire（¥5,720，連茶）", en: "Ask about the Poire (¥5,720 with tea)" } ],
     tips: [ { zh: "Noël 含酒精", en: "The Noël contains alcohol" }, { zh: "預付；3–2 天前取消收 50%，前一天及當天收全費", en: "Prepaid; cancelling 3–2 days before costs 50%, the day before or on the day 100%" } ]
   },
+  sakurai: {
+    about: { zh: "本町通小池時計店附近的吉田烏冬老店，入選 2024 年食べログ東日本烏冬百名店。", en: "A Yoshida udon shop just off Honcho Street by Koike Clock Shop. A 2024 Tabelog Udon East Top 100 pick." },
+    todo: [ { zh: "熱湯烏冬配椰菜和油揚", en: "Hot udon with cabbage and fried tofu" } ],
+    tips: [ { zh: "只收現金。星期一至六 10:00–14:30，售完即止。", en: "Cash only. Mon–Sat 10:00–14:30 or until sold out." } ]
+  },
   togawa: {
     about: { zh: "富士山站 Q-STA 地庫的吉田烏冬店；吉田烏冬麵條粗而有嚼勁，是富士吉田的地道食物。", en: "A Yoshida udon counter in the basement of Q-STA at Fujisan Station. Yoshida udon is thick and chewy, Fujiyoshida's local dish." },
     todo: [ { zh: "吉田烏冬", en: "Yoshida udon" } ], tips: [ { zh: "不設預約", en: "No booking" } ]
