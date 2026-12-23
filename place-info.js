@@ -630,6 +630,10 @@ window.PLACE_INFO = {
       { zh: "觀光巴士班次不多，須預先查看時間", en: "Sightseeing buses are infrequent; check times ahead" }
     ]
   },
+  fujiTerrace: {
+    about: { zh: "富士山站 Q-STA 六樓的露天觀景台，可眺望富士山和列車。", en: "An open-air terrace above Fujisan Station with views of Mt Fuji and passing trains." },
+    tips: [{ zh: "免費入場。看完風景可直接到同一大樓地庫一樓用膳。", en: "Free entry. Take the lift down to B1 of the same building for lunch." }]
+  },
   fujisanstation: {
     about: { zh: "富士急行線的富士山站，位於富士吉田市。23 日乘富士回遊號在此抵達，24 日由此乘車返回新宿。", en: "Fujisan Station on the Fujikyu line, in Fujiyoshida. The Fuji Excursion arrives here on 23 Dec and leaves from here on 24 Dec." },
     todo: [
@@ -844,10 +848,10 @@ window.PLACE_INFO = {
   honcho: {
     about: { zh: "富士吉田的老街，筆直街道盡頭正對富士山，是常見的明信片景色。", en: "An old street in Fujiyoshida that runs straight towards Mt Fuji, a classic postcard view." },
     todo: [
-      { zh: "在街上拍攝富士山與老店", en: "Photograph Mt Fuji above the old shopfronts" }
+      { zh: "站在人行道上，拍攝富士山與老店招牌", en: "Photograph Mt Fuji above the old shopfronts" }
     ],
     tips: [
-      { zh: "車輛往來頻繁，拍照時留意交通；停留約 20–30 分鐘", en: "It's a working road, so watch for traffic when taking photos; about 20–30 minutes" }
+      { zh: "由下吉田觀光案內所出發，沿本町通步行。請勿走到車道上拍照。", en: "Start at Shimoyoshida Tourist Information Center. Stay on the pavement for photos." }
     ]
   },
   chureito: {
@@ -934,7 +938,7 @@ window.PLACE_INFO = {
       { zh: "旅館晚餐及早餐", en: "Dinner and breakfast at the ryokan" }
     ],
     tips: [
-      { zh: "須向旅館確認房間是否真能看到富士山", en: "We still need to confirm with the hotel that the rooms face Mt Fuji" }
+      { zh: "天氣晴朗時，可從客房或露天浴池眺望富士山。", en: "On clear days you can see Mt Fuji from the room or open-air bath." }
     ]
   },
   blossom: {

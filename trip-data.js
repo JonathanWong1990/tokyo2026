@@ -18,8 +18,8 @@
 //   leg dur:    "80 min", "~40m", "~45–60m" (~ = approx, shown as 約), "2.5h"
 
 window.TRIP = {
-  version: 53,
-  updated: "2026-12-22",
+  version: 54,
+  updated: "2026-12-23",
   status: { zh: "計劃中 · 東京酒店及富士住宿已訂", en: "Still planning · Tokyo hotel and Fuji stay booked" },
   base: "blossom",
   start: "2026-12-20",
@@ -191,15 +191,16 @@ window.TRIP = {
     sakecenter:{ zh: "日本酒資訊中心", en: "Japan Sake and Shochu Information Center", ja: "日本の酒情報館", q: "Japan Sake and Shochu Information Center", url: "https://japansake.or.jp/sake/en/jss/information-center/" },
     oshino:    { zh: "忍野八海", en: "Oshino Hakkai", ja: "忍野八海", q: "Oshino Hakkai" },
     yamanaka:  { zh: "山中湖", en: "Lake Yamanaka", ja: "山中湖", q: "Lake Yamanaka Hirano lakeside" },
-    togawa:    { zh: "吉田うどん とがわ", en: "Yoshida Udon Togawa", ja: "吉田うどん とがわ（Q-STA B1）", q: "吉田うどん とがわ Q-STA", url: "https://q-sta.jp/shop/b101.html" },
+    fujiTerrace: { zh: "富士山站天台觀景台", en: "Fujisan Rooftop Terrace", ja: "富士山駅 Q-STA 6階 展望デッキ", addr: "山梨県富士吉田市上吉田2-5-1", q: "富士山駅 Q-STA 富士山展望デッキ", url: "https://www.q-sta.jp/shop/6f03.html" },
+    togawa:    { addr: "山梨県富士吉田市上吉田2-5-1", zh: "吉田うどん とがわ", en: "Yoshida Udon Togawa", ja: "吉田うどん とがわ（Q-STA B1）", q: "吉田うどん とがわ Q-STA", url: "https://q-sta.jp/shop/b101.html" },
     onda:      { zh: "Pizzeria Onda", en: "Pizzeria Onda", ja: "ピッツェリア オンダ", q: "Pizzeria Onda Kawaguchiko", url: "https://tabelog.com/yamanashi/A1903/A190303/19011964/" },
     sanrokuen: { zh: "山麓園", en: "Sanrokuen", ja: "山麓園", q: "山麓園 河口湖", url: "https://kawaguchiko-sanrokuen.com/" },
     hanaterasu:{ zh: "富士大石 Hana Terrace", en: "Fuji Oishi Hana Terrace", ja: "富士大石ハナテラス", q: "富士大石ハナテラス", url: "https://www.fujioishihanaterasu.com/about/" },
     lawsonkawaguchiko:{ zh: "Lawson 河口湖站前店", en: "Lawson Kawaguchiko Station", ja: "ローソン河口湖駅前店", q: "ローソン河口湖駅前店" },
-    fujisanstation:{ zh: "富士山站", en: "Fujisan Station", ja: "富士山駅", q: "Fujisan Station Fujiyoshida" },
+    fujisanstation:{ zh: "富士山站", en: "Fujisan Station", ja: "富士急行線 富士山駅", kana: "ふじきゅうこうせん ふじさんえき", addr: "山梨県富士吉田市上吉田2-5-1", drop: "駅前の赤い鳥居の近くで降ろしてください。", q: "富士山駅 山梨県富士吉田市上吉田2-5-1" },
     oishi:     { zh: "河口湖大石公園", en: "Oishi Park, Lake Kawaguchi", ja: "河口湖 大石公園", q: "Oishi Park Fujikawaguchiko" },
     bia:       { zh: "美會（Bia）", en: "Bia", ja: "美会", q: "美会 Bia 西麻布", url: "https://tabelog.com/tokyo/A1307/A130701/13270211/" },
-    honcho:    { zh: "富士吉田本町通", en: "Honcho Street, Fujiyoshida", ja: "本町通り 富士吉田", q: "Honcho Street Fujiyoshida" },
+    honcho:    { zh: "富士吉田本町通", en: "Honcho Street, Fujiyoshida", ja: "下吉田観光案内所", kana: "しもよしだ かんこうあんないじょ", addr: "山梨県富士吉田市下吉田1-4-21", drop: "本町二丁目の信号の近くで、安全に降りられる所でお願いします。", q: "下吉田観光案内所 山梨県富士吉田市下吉田1-4-21", url: "https://www.fujiyoshida.net/spot/index.php?p=674" },
     chureito:  { zh: "新倉山淺間公園・忠靈塔", en: "Chureito Pagoda, Arakurayama Sengen Park", ja: "新倉山浅間公園 忠霊塔", q: "Chureito Pagoda" },
     kawaguchiko:{ zh: "河口湖", en: "Lake Kawaguchi", ja: "河口湖", q: "Lake Kawaguchi" },
     fujicharter:{ zh: "富士五湖包車的士", en: "Fuji Five Lakes charter taxi", ja: "富士急山梨ハイヤー", q: "Fuji Q Yamanashi Hire private taxi", url: "https://www.fujiq-taxi.jp/en/plan/info.php?no=29" },
@@ -209,7 +210,7 @@ window.TRIP = {
     dawn:      { zh: "機械人咖啡店 DAWN（日本橋）", en: "Avatar Robot Café DAWN (Nihonbashi)", q: "Avatar Robot Cafe DAWN Nihonbashi", url: "https://dawn2021.orylab.com/en/" },
 
     // Hotels
-    besshosasa:{ zh: "富士山溫泉 別墅然然", en: "Bessho Sasa Hotel", ja: "富士山温泉 別墅然然", addr: "山梨県富士吉田市上吉田東9-1-18", q: "Bessho Sasa Fujiyoshida", url: "https://bessho-sasa.com/" },
+    besshosasa:{ zh: "富士山溫泉 別墅然然", en: "Bessho Sasa Hotel", ja: "ホテル鐘山苑", kana: "ホテル かねやまえん", drop: "別墅然然（べっしょ ささ）に宿泊します。ホテルの正面玄関でお願いします。", addr: "山梨県富士吉田市上吉田東9-1-18", q: "ホテル鐘山苑 山梨県富士吉田市上吉田東9-1-18", url: "https://bessho-sasa.com/" },
     blossom:   { zh: "THE BLOSSOM HIBIYA", en: "THE BLOSSOM HIBIYA", ja: "THE BLOSSOM HIBIYA（ザ ブラッサム 日比谷）", addr: "東京都港区新橋1-1-13", q: "THE BLOSSOM HIBIYA Tokyo", url: "https://www.jrk-hotels.co.jp/en/Hibiya/" },
     sequence:  { zh: "sequence MIYASHITA PARK", en: "sequence MIYASHITA PARK", ja: "sequence MIYASHITA PARK（渋谷 ミヤシタパーク）", q: "sequence MIYASHITA PARK", url: "https://www.sequencehotels.com/miyashita-park/eng/" },
     tokyustay: { zh: "東急 Stay 新宿 Eastside", en: "Tokyu Stay Shinjuku Eastside", ja: "東急ステイ新宿イーストサイド", q: "Tokyu Stay Shinjuku Eastside", url: "https://www.tokyustay.co.jp/chn_tc/hotel/SE/" },
@@ -279,21 +280,16 @@ window.TRIP = {
         { time: { zh: "08:45–09:30", en: "08:45–09:30" }, place: "sawamura", sub: { zh: "早餐；09:30 最後點餐，排隊便外帶", en: "Breakfast; last orders 09:30, take away if there's a queue" } },
         { time: { zh: "10:30 前", en: "Before 10:30" }, name: { zh: "在新宿取兩套車票", en: "Collect both sets of tickets at Shinjuku" }, sub: { zh: "每個方向掃描一個團體 QR 碼，每人印出兩張，即每個方向共八張；24 日那一套放在一起保管", en: "Scan one group QR code per direction; each prints two tickets per person, eight per direction. Keep the 24 Dec set together" }, thumb: "shinjuku", show: { zh: "兩份取票 PDF 第 2 頁的 QR 碼：去程富士回遊 15 號及回程富士回遊 44 號", en: "The QR codes on page 2 of both pickup PDFs: Fuji Excursion 15 out and Fuji Excursion 44 back" } },
         { time: { zh: "10:30–12:17", en: "10:30–12:17" }, name: { zh: "富士回遊 15 號：新宿 → 富士山站", en: "Fuji Excursion 15: Shinjuku → Fujisan Station" }, sub: { zh: "已訂位；10 號月台", en: "Booked; platform 10" }, status: "booked", thumb: "fujisanstation" },
-        { time: { zh: "12:17", en: "12:17" }, place: "fujisanstation", sub: { zh: "抵達", en: "Arrive" } },
-        { type: "branches", mode: "or", head: { zh: "午餐（二選一，不設預約）", en: "Lunch (one of two, no booking)" }, options: [
-          { label: { zh: "首選：富士山站內", en: "Default: inside Fujisan Station" }, items: [
-            { time: { zh: "約 12:30", en: "About 12:30" }, place: "togawa", sub: { zh: "Q-STA 地庫一樓的吉田烏冬", en: "Yoshida udon in Q-STA, basement 1" } }
-          ] },
-          { label: { zh: "另一選擇：河口湖一帶", en: "Alternative: near Kawaguchiko" }, items: [
-            { time: { zh: "約 12:30", en: "About 12:30" }, place: "onda", sub: { zh: "薄餅；須額外乘的士來回", en: "Pizza; needs extra taxi rides" } }
-          ] }
-        ] },
-        { time: { zh: "午餐後", en: "After lunch" }, name: { zh: "前往本町", en: "To Honcho" }, sub: { zh: "乘的士到本町二丁目，或 13:24 往大月方向的普通列車到下吉田（13:30）", en: "Taxi to Honcho 2-chome, or the 13:24 local towards Otsuki to Shimoyoshida (13:30)" }, thumb: "honcho", icon: "taxi" },
-        { time: { zh: "約 13:40–14:10", en: "About 13:40–14:10" }, place: "honcho", sub: { zh: "短暫拍照，約 20–30 分鐘", en: "A short photo stop, 20–30 minutes" } },
-        { time: { zh: "約 14:20–15:50", en: "About 14:20–15:50" }, place: "chureito", sub: { zh: "由本町步行前往；398 級樓梯", en: "Walk from Honcho; 398 steps" } },
-        { time: { zh: "15:54–16:03", en: "15:54–16:03" }, name: { zh: "普通列車返回富士山站", en: "Local train back to Fujisan Station" }, sub: { zh: "取回寄存的行李", en: "Collect any stored bags" }, thumb: "fujisanstation", icon: "map" },
-        { time: { zh: "約 16:00–16:30", en: "About 16:00–16:30" }, place: "besshosasa", sub: { zh: "入住、溫泉及旅館晚餐", en: "Check in, hot spring and ryokan dinner" }, status: "booked" },
-        { type: "note", text: { zh: "23 日不包車。帶輕便行李。到富士山站後致電旅館（0555-22-3168，13:00–18:00）安排免費接送，在紅色鳥居旁等候；如沒有行李寄存在車站，可直接乘的士往旅館。", en: "No charter on 23 Dec; travel light. At Fujisan Station, phone the ryokan (0555-22-3168, 13:00–18:00) for the free shuttle and wait by the red torii. With no bags at the station, a taxi straight to the ryokan also works." } }
+        { time: { zh: "12:17", en: "12:17" }, place: "fujisanstation", sub: { zh: "先找儲物櫃寄存行李，拍下櫃號。回程車票及貴重物品隨身攜帶。", en: "Store bags in station lockers if available. Photograph the locker number. Keep return tickets and valuables with you." } },
+        { time: { zh: "12:30–12:45", en: "12:30–12:45" }, place: "fujiTerrace", sub: { zh: "車站大樓 Q-STA 六樓，免費入場。先看看能否看見富士山。", en: "Free entry on 6F of Q-STA in the station building. Check whether Mt Fuji is visible." } },
+        { time: { zh: "12:45–13:25", en: "12:45–13:25" }, place: "togawa", sub: { zh: "到 Q-STA 地庫一樓吃吉田烏冬，現場入座。", en: "Yoshida udon on B1 of Q-STA. Walk in for lunch." } },
+        { type: "note", text: { zh: "如富士山被雲遮蓋、沒有空櫃或大家想休息，午餐後可略過本町。取齊行李後，13:00 起可致電旅館安排接送。", en: "If Fuji is hidden, lockers are full or everyone wants a rest, skip Honchō. Collect all bags after lunch and call for the hotel shuttle from 13:00." } },
+        { time: { zh: "13:30", en: "13:30" }, name: { zh: "乘的士往下吉田觀光案內所", en: "Taxi to Shimoyoshida Tourist Information Center" }, sub: { zh: "在本町二丁目交通燈附近下車。下車前與司機商量 14:10 回程的上車地點。", en: "Get out near the Honchō 2-chōme lights. Ask the driver about a 14:10 pickup and agree on a meeting point." }, taxiTo: "honcho", thumb: "honcho", optional: true },
+        { time: { zh: "13:40–14:10", en: "13:40–14:10" }, place: "honcho", optional: true, sub: { zh: "在人行道上拍攝富士山與老店招牌。有時間可到西裏小巷走走，再回到約定地點。", en: "Photograph Fuji above the old shop signs from the pavement. Peek into Nishiura if time allows, then return to the pickup point." } },
+        { time: { zh: "14:10–14:25", en: "14:10–14:25" }, name: { zh: "乘的士返回富士山站", en: "Taxi back to Fujisan Station" }, sub: { zh: "先取回儲物櫃內所有行李，再致電旅館。", en: "Empty the lockers before calling the hotel." }, taxiTo: "fujisanstation", thumb: "fujisanstation", optional: true },
+        { time: { zh: "約 14:25", en: "About 14:25" }, name: { zh: "致電旅館安排免費接送", en: "Call for the free hotel shuttle" }, sub: { zh: "13:00–18:00 可致電 0555-22-3168，告知訂房姓名及四位乘客，在站前紅色鳥居旁等候。", en: "Call 0555-22-3168 between 13:00 and 18:00. Give the reservation name and party of four. Wait by the red torii outside the station." }, call: "0555223168", thumb: "fujisanstation" },
+        { time: { zh: "約 14:45", en: "About 14:45" }, place: "besshosasa", sub: { zh: "預計抵達酒店鐘山苑。如房間尚未準備好，可先把行李寄存於前台。入住後到庭園喝抹茶、泡溫泉及享用晚餐。", en: "Estimated arrival at Hotel Kaneyamaen. Leave bags at reception if the rooms are being prepared. After check-in, enjoy garden matcha, the hot springs and dinner." }, status: "booked" },
+        { name: { zh: "備選交通：的士直達旅館", en: "Backup ride to the ryokan" }, sub: { zh: "如未能乘搭接駁車，可乘的士到鐘山苑正門。", en: "If the shuttle is unavailable, take a taxi to the main hotel entrance." }, thumb: "besshosasa", taxiTo: "besshosasa", backup: true, optional: true }
       ] },
     { date: "2026-12-24", who: "all", title: { zh: "包車遊山中湖、忍野八海及大石公園，之後返回東京", en: "Lake Yamanaka, Oshino and Oishi Park by car, then back to Tokyo" },
       items: [

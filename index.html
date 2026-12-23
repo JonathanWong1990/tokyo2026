@@ -400,7 +400,9 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
 }
 .sheet .hint { font-size: var(--s-xs); color: var(--muted); letter-spacing: .06em; }
 .sheet .ja { font-family: "Hiragino Mincho ProN", "Yu Mincho", var(--f-display); font-size: clamp(1.8rem, 9vw, 2.6rem); line-height: 1.35; font-weight: 500; overflow-wrap: anywhere; }
-.sheet .addr { font-family: "Hiragino Sans", "Yu Gothic", var(--f-body); font-size: 1.25rem; line-height: 1.5; }
+.sheet { max-height: 95vh; max-height: 95dvh; overflow-y: auto; overscroll-behavior: contain; }
+.sheet .kana { font-size: 1.1rem; color: var(--muted); }
+.sheet .addr { user-select: text; -webkit-user-select: text; overflow-wrap: anywhere; padding: 12px 0; border-block: 1px solid var(--line); font-weight: 600; font-family: "Hiragino Sans", "Yu Gothic", var(--f-body); font-size: 1.25rem; line-height: 1.5; }
 .sheet .please { font-size: var(--s-lg); }
 .sheet .please small { display: block; font-size: var(--s-xs); color: var(--muted); }
 .sheet .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 6px; }
@@ -441,8 +443,10 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="taxi-ja">
     <div class="hint"><span class="zh">請向司機出示此畫面</span><span class="en">Show this to the driver</span></div>
     <div class="ja" id="taxi-ja" lang="ja"></div>
+    <div class="kana" id="taxi-kana" lang="ja" hidden></div>
     <div class="addr" id="taxi-addr" lang="ja" hidden></div>
-    <div class="please"><span lang="ja">ここまでお願いします。</span><small lang="zh-Hant"><span class="zh">（請帶我們到這裡）</span><span class="en">(Please take us here.)</span></small></div>
+    <div class="please" id="taxi-drop" lang="ja" hidden></div>
+    <div class="please" id="taxi-default"><span lang="ja">ここまでお願いします。</span><small lang="zh-Hant"><span class="zh">（請帶我們到這裡）</span><span class="en">(Please take us here.)</span></small></div>
     <div class="row">
       <a class="sbtn" id="taxi-map" href="#" target="_blank" rel="noopener"><span class="zh">開啟地圖</span><span class="en">Open map</span></a>
       <button class="sbtn primary" type="button" id="taxi-close"><span class="zh">關閉</span><span class="en">Close</span></button>
@@ -450,10 +454,10 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   </div>
 </div>
 
-<script src="ramen.js?v=53"></script>
-<script src="trip-data.js?v=53"></script>
-<script src="place-info.js?v=53"></script>
-<script src="place-img.js?v=53"></script>
+<script src="ramen.js?v=54"></script>
+<script src="trip-data.js?v=54"></script>
+<script src="place-info.js?v=54"></script>
+<script src="place-img.js?v=54"></script>
 <script>
 (function () {
   var T = window.TRIP, INFO = window.PLACE_INFO || {}, IMG = window.PLACE_IMG || {};
@@ -573,15 +577,22 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   function showLine(it) {
     return it.show ? '<span class="show">' + svg('ticket') + '<span><b><span class="zh">出示</span><span class="en">Show</span></b> ' + bi(it.show) + '</span></span>' : '';
   }
+  function rideActions(it) {
+    if (it.taxiTo) return taxiBtn(it.taxiTo);
+    if (it.call) return '<a class="mini" href="tel:' + esc(it.call) + '">' + bi({ zh: '致電旅館', en: 'Call hotel' }) + '</a>';
+    return '';
+  }
   function placeRow(it) {
     var p = T.places[it.place];
     var t = it.time ? '<span class="t">' + bi(it.time) + '</span>' : '';
     var st = it.ramen && ramenById[it.ramen] && ramenById[it.ramen].book ? ramenById[it.ramen].status : it.status;
     var inner = '<span class="w">' + t + '<b>' + (p ? bi(p) : bi(it.name)) + '</b>' + badge(st) + (it.optional ? OPT : '') + (it.sub ? '<small>' + bi(it.sub) + '</small>' : '') + (it.warn ? '<span class="warn-in">' + bi(it.warn) + '</span>' : '') + stopsLine(it) + showLine(it) + '</span>';
     if (!p) {
+      var actions = rideActions(it);
+      if (actions) inner += '<span></span><span class="stops-in" style="grid-column:2/-1">' + actions + '</span>';
       var tid = it.thumb, tim = tid && IMG[tid];
       var th = tim ? '<img class="th" src="' + esc(small(tim)) + '" alt="" loading="lazy">' : '<span class="th ph" aria-hidden="true">' + svg(it.icon || 'map') + '</span>';
-      return '<div class="lrow">' + th + inner + '<span></span></div>';
+      return '<div class="lrow">' + th + inner + (actions ? '' : '<span></span>') + '</div>';
     }
     return '<a class="lrow" href="#/place/' + esc(it.place) + '">' + thumb(it.place) + inner + svg('chev', 'chev') + '</a>';
   }
@@ -707,7 +718,7 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
       if (it.type === 'branches') {
         if (it.mode === 'split') it.options.forEach(function (o) { dayStops(o.items).forEach(function (x) { out.push({ it: x.it, who: o.label }); }); });
         else out = out.concat(dayStops(it.options[0].items));
-      } else if (it.place || it.name) out.push({ it: it });
+      } else if (!it.backup && (it.place || it.name)) out.push({ it: it });
     });
     return out;
   }
@@ -725,6 +736,7 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
       var it = x.it, p = T.places[it.place], cls = k === cur ? 'now' : k === nxt ? 'next' : k < cur ? 'past' : '';
       var tag = k === cur ? bi({ zh: '現在', en: 'Now' }) : k === nxt ? bi({ zh: '下一站', en: 'Next' }) : '';
       var acts = k === nxt && p ? '<div class="acts">' + taxiBtn(it.place) + '<a class="mini" href="' + esc(mapUrl(p)) + '" target="_blank" rel="noopener">' + svg('map') + '<span>' + bi({ zh: '地圖', en: 'Map' }) + '</span></a></div>' : '';
+      if ((k === cur || k === nxt) && (it.taxiTo || it.call)) acts = '<div class="acts">' + rideActions(it) + '</div>';
       return '<li class="' + cls + '"><span class="tm">' + (it.time ? bi(it.time) : '') + '</span><span>' + (tag ? '<span class="tag">' + tag + '</span>' : '') +
         (p ? '<a href="#/place/' + esc(it.place) + '"><b>' + bi(p) + '</b></a>' : '<b>' + bi(it.name) + '</b>') + (it.optional ? OPT : '') +
         (x.who ? '<small style="display:block;color:var(--muted)">' + bi(x.who) + '</small>' : '') + acts + '</span></li>';
@@ -1128,11 +1140,17 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
     var p = T.places[id]; if (!p) return;
     opener = btn || null;
     document.getElementById('taxi-ja').textContent = p.ja;
+    var kana = document.getElementById('taxi-kana');
+    kana.textContent = p.kana || ''; kana.hidden = !p.kana;
+    var drop = document.getElementById('taxi-drop');
+    drop.textContent = p.drop || ''; drop.hidden = !p.drop;
+    document.getElementById('taxi-default').hidden = !!p.drop;
     var ad = document.getElementById('taxi-addr'); ad.textContent = p.addr || ''; ad.hidden = !p.addr;
     document.getElementById('taxi-map').href = mapUrl(p);
     setInert(true); document.body.classList.add('locked');
     taxi.hidden = false;
-    document.getElementById('taxi-close').focus();
+    taxi.querySelector('.sheet').scrollTop = 0;
+    document.getElementById('taxi-close').focus({ preventScroll: true });
   }
   function closeTaxi() { taxi.hidden = true; setInert(false); document.body.classList.remove('locked'); if (opener) opener.focus(); opener = null; }
   document.addEventListener('click', function (ev) { var b = ev.target.closest('[data-taxi]'); if (b) openTaxi(b.dataset.taxi, b); });
