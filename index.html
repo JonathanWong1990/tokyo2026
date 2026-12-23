@@ -454,10 +454,10 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   </div>
 </div>
 
-<script src="ramen.js?v=55"></script>
-<script src="trip-data.js?v=55"></script>
-<script src="place-info.js?v=55"></script>
-<script src="place-img.js?v=55"></script>
+<script src="ramen.js?v=56"></script>
+<script src="trip-data.js?v=56"></script>
+<script src="place-info.js?v=56"></script>
+<script src="place-img.js?v=56"></script>
 <script>
 (function () {
   var T = window.TRIP, INFO = window.PLACE_INFO || {}, IMG = window.PLACE_IMG || {};
@@ -662,6 +662,10 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   // ---------- Screens ----------
   var screens = {};
 
+  function driverLink() {
+    return '<a class="btn primary" style="margin-top:14px;grid-auto-flow:column;justify-content:center;gap:10px" href="fuji-driver.html?v=56">' + svg('taxi') + '<span>' + bi({ zh: '12 月 24 日 · 給司機看（日文／中文）', en: '24 Dec · Show driver (日本語 / 中文)' }) + '</span></a>';
+  }
+
   screens.home = function () {
     var s = parse(T.start), e = parse(T.end), nights = Math.round((e - s) / 864e5);
     var today = inTrip ? todayCard() : '';
@@ -670,6 +674,7 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
       '<div class="meta"><span class="zh">' + md(s) + '–' + md(e) + (T.datesConfirmed ? '' : '（暫定）') + ' · ' + esc(T.people.zh) + '</span>' +
       '<span class="en">' + md(s) + '–' + md(e) + (T.datesConfirmed ? '' : ' (draft)') + ' · ' + esc(T.people.en) + '</span></div>';
     var left = Math.round((s - now) / 864e5);
+    if (todayStr <= '2026-12-24') h += driverLink();
     if (today) h += '<div class="sec" style="margin-top:16px">' + today + '</div>';
     var nr = !inTrip && nextRamen();
     if (nr) h += '<div class="sec" style="margin-top:16px">' + ramenNextCard(nr, true) + '</div>';
@@ -786,6 +791,7 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
     if (!c) return screens.notfound();
     var h = '<div class="title-block"><div class="ja">' + bi(dateLabel(c)) + '</div><h1>' + bi(c.title) + '</h1>' +
       '<div class="facts-row">' + whoTag(c) + '</div></div>';
+    if (date === '2026-12-24') h += driverLink();
     if (c.notes && c.notes.length) h += '<div class="sec stack">' + c.notes.map(function (n) { return '<div class="flag note"><span class="k"><span class="zh">留意</span><span class="en">Note</span></span><span>' + bi(n) + '</span></div>'; }).join('') + '</div>';
     if (c.items && c.items.length) h += '<div class="sec">' + renderItems(c.items) + '</div>';
     if (c.extras && c.extras.length) h += '<div class="sec"><details class="more extras"><summary><span><span class="zh">順道 · 可選</span><span class="en">Nearby · optional</span></span><span class="cnt">' + c.extras.length + ' <span class="zh">項</span><span class="en">' + (c.extras.length === 1 ? 'item' : 'items') + '</span></span></summary><div class="card rows">' + c.extras.map(placeRow).join('') + '</div></details></div>';
