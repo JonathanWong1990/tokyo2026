@@ -18,8 +18,8 @@
 //   leg dur:    "80 min", "~40m", "~45–60m" (~ = approx, shown as 約), "2.5h"
 
 window.TRIP = {
-  version: 56,
-  updated: "2026-12-23",
+  version: 57,
+  updated: "2026-12-27",
   status: { zh: "計劃中 · 東京酒店及富士住宿已訂", en: "Still planning · Tokyo hotel and Fuji stay booked" },
   base: "blossom",
   start: "2026-12-20",
@@ -49,6 +49,12 @@ window.TRIP = {
     azabudaixmas:{ zh: "麻布台之丘聖誕市集", en: "Azabudai Hills Christmas Market", ja: "麻布台ヒルズ クリスマスマーケット", q: "Azabudai Hills Central Plaza" },
     meguro:    { zh: "目黑川燈飾（五反田）", en: "Meguro River lights (Gotanda)", ja: "目黒川みんなのイルミネーション", q: "Gotanda Fureai Mizube Hiroba", url: "https://www.minna-no-illumi.com/" },
     domecity:  { zh: "東京巨蛋城燈飾", en: "Tokyo Dome City lights", ja: "東京ドームシティ", q: "Tokyo Dome City" },
+    nationalartcenter: { zh: "國立新美術館", en: "The National Art Center, Tokyo", ja: "国立新美術館", q: "国立新美術館" },
+    coquille: { zh: "Café COQUILLE", en: "Café COQUILLE", ja: "カフェ コキーユ 国立新美術館", q: "Café COQUILLE 国立新美術館" },
+    irucatoyko: { zh: "入鹿 TOKYO 六本木", en: "Iruca TOKYO Roppongi", ja: "入鹿TOKYO 六本木", q: "入鹿TOKYO 六本木" },
+    tokyomidtown: { zh: "東京中城", en: "Tokyo Midtown", ja: "東京ミッドタウン", q: "Tokyo Midtown Roppongi" },
+    morimuseum: { zh: "森美術館", en: "Mori Art Museum", ja: "森美術館", q: "Mori Art Museum Roppongi Hills" },
+    roppongitsutaya: { zh: "六本木 蔦屋書店", en: "Roppongi Tsutaya Books", ja: "六本木 蔦屋書店", q: "六本木 蔦屋書店" },
     roppongihills:{ zh: "六本木之丘・櫸木坂", en: "Roppongi Hills · Keyakizaka", ja: "六本木ヒルズ けやき坂", q: "Roppongi Hills Keyakizaka" },
     roppongi:  { zh: "六本木・東京中城", en: "Roppongi · Tokyo Midtown", ja: "東京ミッドタウン", q: "Tokyo Midtown Roppongi" },
     daikanyama:{ zh: "代官山", en: "Daikanyama", ja: "代官山駅", q: "Daikanyama T-Site" },
@@ -359,10 +365,16 @@ window.TRIP = {
         { time: { zh: "約 19:45", en: "About 19:45" }, name: { zh: "由新宿出發往 Bia", en: "Leave Shinjuku for Bia" }, sub: { zh: "乘的士或鐵路；19:45 為出發目標，已預留緩衝", en: "Taxi or train; 19:45 is a departure target with buffer built in" }, thumb: "bia", icon: "taxi" },
         { time: { zh: "20:30", en: "20:30" }, place: "bia", sub: { zh: "四人；乃木坂／西麻布一帶", en: "All four; Nogizaka / Nishi-Azabu area" }, status: "booked" }
       ] },
-    { date: "2026-12-27", who: "split", title: { zh: "Ben 與 Christine 回程；John 與 Vanjai 晚餐 mærge", en: "Ben and Christine fly home; John and Vanjai dine at mærge" },
+    { date: "2026-12-27", who: "split", title: { zh: "六本木藝術、購物及晚餐", en: "Roppongi art, shopping and dinner" },
       items: [
-        { type: "note", text: { zh: "Ben 與 Christine 返回香港；John 與 Vanjai 留在東京。", en: "Ben and Christine fly back to Hong Kong; John and Vanjai stay in Tokyo." } },
-        { time: { zh: "晚餐", en: "Dinner" }, place: "maerge", sub: { zh: "John 與 Vanjai；時間待確認", en: "John and Vanjai; time to be confirmed" } }
+        { type: "note", text: { zh: "以下為 John 與 Vanjai 的即日建議行程；Ben 與 Christine 的回程安排照舊。時間可按現場情況調整。", en: "Suggested same-day plan for John and Vanjai. Ben and Christine's departure plans remain as arranged. Adjust timing on the spot." } },
+        { time: { zh: "約 12:00–13:30", en: "About 12:00–13:30" }, place: "nationalartcenter", sub: { zh: "國立新美術館《少女漫畫・Infinity》；今天開放至 18:00，最遲入場 17:30。", en: "National Art Center: Shojo Manga Infinity. Open today until 18:00, last admission 17:30." } },
+        { time: { zh: "約 13:30", en: "About 13:30" }, place: "coquille", sub: { zh: "館內 Café COQUILLE 簡單喝咖啡。", en: "Quick coffee at Café COQUILLE inside the museum." } },
+        { time: { zh: "約 14:00", en: "About 14:00" }, place: "irucatoyko", sub: { zh: "步行至入鹿 TOKYO 六本木排隊；星期日營業至 19:40。等候時間浮動。", en: "Walk to Iruca TOKYO Roppongi and queue. Open Sundays until 19:40. Wait varies." } },
+        { time: { zh: "午餐後", en: "After lunch" }, place: "tokyomidtown", sub: { zh: "東京中城逛伊東屋及設計店。想參觀第三個展覽，可即場決定是否前往三得利美術館。", en: "Browse Itoya and design shops at Tokyo Midtown. Decide on the spot whether to add Suntory Museum as a third exhibition." }, optional: true },
+        { time: { zh: "之後", en: "Afterwards" }, place: "morimuseum", sub: { zh: "森美術館《森万里子：燦燦》。今天 10:00–22:00，最遲 21:30 入場。", en: "Mori Art Museum: Mariko Mori: San San. Open 10:00–22:00 today, last admission 21:30." } },
+        { time: { zh: "順路可選", en: "Optional nearby stop" }, place: "roppongitsutaya", sub: { zh: "六本木蔦屋書店：書籍、漫畫、文具雜貨及咖啡。", en: "Roppongi Tsutaya Books: books, manga, stationery, gifts and coffee." }, optional: true },
+        { time: { zh: "晚餐", en: "Dinner" }, place: "maerge", sub: { zh: "John 與 Vanjai；時間待確認。", en: "John and Vanjai; time to be confirmed." } }
       ] },
     { date: "2026-12-28", who: "jv", title: { zh: "John 與 Vanjai 自由行", en: "John and Vanjai's own day" },
       items: [
