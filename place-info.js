@@ -493,6 +493,16 @@ window.PLACE_INFO = {
       { zh: "由麻布台之丘步行或乘的士約 10 分鐘", en: "About 10 minutes from Azabudai Hills on foot or by taxi" }
     ]
   },
+  meijiseimeikan: {
+    about: { zh: "丸之內的免費重要文化財建築公開參觀，展示古典主義建築與歷史室內空間。", en: "Free public access to this Important Cultural Property in Marunouchi, with classical architecture and historic rooms." },
+    todo: [ { zh: "參觀一、二樓", en: "Visit the first and second floors" } ],
+    tips: [ { zh: "2026 年 12 月 27 日開放 09:30–19:00，最遲 18:30 入場。12 月 28 日星期一全館休館，12 月 29–30 日開放。", en: "Dec 27, 2026 open 09:30–19:00, last entry 18:30. Closed Monday Dec 28. Open Dec 29–30." } ]
+  },
+  itoya_midtown: {
+    about: { zh: "東京中城 Galleria 3 樓的伊東屋文具店。", en: "Itoya stationery shop on Galleria 3F at Tokyo Midtown." },
+    todo: [ { zh: "文具、筆記本及禮品", en: "Stationery, notebooks and gifts" } ],
+    tips: [ { zh: "商場一般營業 11:00–20:00，店舖時間可能不同。", en: "Mall generally 11:00–20:00. Individual shop hours may vary." } ]
+  },
   roppongi: {
     about: { zh: "東京的藝術與設計區：東京中城、六本木之丘，有美術館、設計店及眾多高級餐廳。", en: "Tokyo's art and design district: Tokyo Midtown and Roppongi Hills, with museums, design shops and many fine restaurants." },
     todo: [
