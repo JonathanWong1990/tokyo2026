@@ -454,10 +454,10 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
   </div>
 </div>
 
-<script src="ramen.js?v=58"></script>
-<script src="trip-data.js?v=58"></script>
-<script src="place-info.js?v=58"></script>
-<script src="place-img.js?v=58"></script>
+<script src="ramen.js?v=59"></script>
+<script src="trip-data.js?v=59"></script>
+<script src="place-info.js?v=59"></script>
+<script src="place-img.js?v=59"></script>
 <script>
 (function () {
   var T = window.TRIP, INFO = window.PLACE_INFO || {}, IMG = window.PLACE_IMG || {};
@@ -674,6 +674,7 @@ footer a { color: var(--bronze); display: inline-block; padding-block: 12px; }
       '<div class="meta"><span class="zh">' + md(s) + '–' + md(e) + (T.datesConfirmed ? '' : '（暫定）') + ' · ' + esc(T.people.zh) + '</span>' +
       '<span class="en">' + md(s) + '–' + md(e) + (T.datesConfirmed ? '' : ' (draft)') + ' · ' + esc(T.people.en) + '</span></div>';
     var left = Math.round((s - now) / 864e5);
+    h += '<a class="btn primary" style="margin-top:14px;grid-auto-flow:column;justify-content:center;gap:10px" href="akihabara-cards.html"><span class="zh">秋葉原 · Mew／Mewtwo 卡店及圖片</span><span class="en">Akihabara · Mew / Mewtwo card shops</span></a>';
     if (todayStr <= '2026-12-24') h += driverLink();
     if (today) h += '<div class="sec" style="margin-top:16px">' + today + '</div>';
     var nr = !inTrip && nextRamen();
